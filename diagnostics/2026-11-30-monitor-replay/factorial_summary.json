@@ -1,0 +1,264 @@
+{
+  "status": "PASS",
+  "checks": {
+    "AC_black": true,
+    "AC_gray": true,
+    "AC_right": true,
+    "AC_left": true,
+    "AC_closed_loop": true,
+    "BD_black": true,
+    "BD_gray": true,
+    "BD_right": true,
+    "BD_left": true,
+    "BD_closed_loop": true,
+    "AB_black": true,
+    "AB_pulse": true,
+    "CD_pulse": true,
+    "visual_expected": true,
+    "pulse_expected": true
+  },
+  "condition_totals": {
+    "A_closed_loop": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "A_black": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "A_gray": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "A_right": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "A_left": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "A_pulse": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "A_archive_bright": {
+      "n_frames": 8,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "B_closed_loop": {
+      "n_frames": 2,
+      "total_retina_spikes": 162242,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 3335,
+      "max_retina_rate_p95_hz": 126.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "B_black": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "B_gray": {
+      "n_frames": 2,
+      "total_retina_spikes": 57130,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 3335,
+      "max_retina_rate_p95_hz": 130.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "B_right": {
+      "n_frames": 2,
+      "total_retina_spikes": 57112,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 3335,
+      "max_retina_rate_p95_hz": 130.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "B_left": {
+      "n_frames": 2,
+      "total_retina_spikes": 57130,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 3335,
+      "max_retina_rate_p95_hz": 130.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "B_pulse": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "B_archive_bright": {
+      "n_frames": 8,
+      "total_retina_spikes": 210792,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 3335,
+      "max_retina_rate_p95_hz": 120.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "C_closed_loop": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "C_black": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "C_gray": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "C_right": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "C_left": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "C_pulse": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 13,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "D_closed_loop": {
+      "n_frames": 2,
+      "total_retina_spikes": 162242,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 3335,
+      "max_retina_rate_p95_hz": 126.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "D_black": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "D_gray": {
+      "n_frames": 2,
+      "total_retina_spikes": 57130,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 3335,
+      "max_retina_rate_p95_hz": 130.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "D_right": {
+      "n_frames": 2,
+      "total_retina_spikes": 57112,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 3335,
+      "max_retina_rate_p95_hz": 130.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "D_left": {
+      "n_frames": 2,
+      "total_retina_spikes": 57130,
+      "total_mn9_spikes": 0,
+      "max_frame_spiking_retina": 3335,
+      "max_retina_rate_p95_hz": 130.0,
+      "max_near_ceiling_fraction": 0.0
+    },
+    "D_pulse": {
+      "n_frames": 2,
+      "total_retina_spikes": 0,
+      "total_mn9_spikes": 13,
+      "max_frame_spiking_retina": 0,
+      "max_retina_rate_p95_hz": 0.0,
+      "max_near_ceiling_fraction": 0.0
+    }
+  },
+  "input_record_provenance": {
+    "A_closed_loop": "attempt1_native",
+    "A_black": "attempt1_fixed_prefix",
+    "A_gray": "attempt1_fixed_prefix",
+    "A_right": "attempt1_fixed_prefix",
+    "A_left": "attempt1_fixed_prefix",
+    "A_pulse": "attempt1_fixed_prefix",
+    "A_archive_bright": "attempt1_archive_full_window",
+    "B_closed_loop": "attempt1_native",
+    "B_black": "attempt1_fixed_prefix",
+    "B_gray": "attempt1_fixed_prefix",
+    "B_right": "attempt1_fixed_prefix",
+    "B_left": "attempt1_fixed_prefix",
+    "B_pulse": "short_fixed_input",
+    "B_archive_bright": "short_archive_full_window",
+    "C_closed_loop": "short_native",
+    "C_black": "short_fixed_input",
+    "C_gray": "short_fixed_input",
+    "C_right": "short_fixed_input",
+    "C_left": "short_fixed_input",
+    "C_pulse": "short_fixed_input",
+    "D_closed_loop": "short_native",
+    "D_black": "short_fixed_input",
+    "D_gray": "short_fixed_input",
+    "D_right": "short_fixed_input",
+    "D_left": "short_fixed_input",
+    "D_pulse": "short_fixed_input"
+  },
+  "short_measurement_frames": 2,
+  "initial_attempt": "FAILED wall budget 360 s; raw negative preserved",
+  "historical_bright_compared_arms": [
+    "A",
+    "B"
+  ]
+}

@@ -1,0 +1,612 @@
+{
+  "split": "exploratory validation, no held-out test executed",
+  "seed": 41073,
+  "clock": {
+    "dt_ms": 0.1,
+    "frame_ms": 100.0,
+    "frame_hz_in_brain_time": 10,
+    "warm_black_frames": 3,
+    "measurement_frames": 8
+  },
+  "patterns": {
+    "black": [
+      "3cd595c4e3ce67948f3a4439e122ed7a6239fa57e1ba9ba1ab66c67f02c33dd6",
+      "3cd595c4e3ce67948f3a4439e122ed7a6239fa57e1ba9ba1ab66c67f02c33dd6",
+      "3cd595c4e3ce67948f3a4439e122ed7a6239fa57e1ba9ba1ab66c67f02c33dd6",
+      "3cd595c4e3ce67948f3a4439e122ed7a6239fa57e1ba9ba1ab66c67f02c33dd6",
+      "3cd595c4e3ce67948f3a4439e122ed7a6239fa57e1ba9ba1ab66c67f02c33dd6",
+      "3cd595c4e3ce67948f3a4439e122ed7a6239fa57e1ba9ba1ab66c67f02c33dd6",
+      "3cd595c4e3ce67948f3a4439e122ed7a6239fa57e1ba9ba1ab66c67f02c33dd6",
+      "3cd595c4e3ce67948f3a4439e122ed7a6239fa57e1ba9ba1ab66c67f02c33dd6"
+    ],
+    "gray": [
+      "51b1bcd8874e084ed62d1eac79c34a43a2bf2e2db1081adf1889ac4db04cb808",
+      "51b1bcd8874e084ed62d1eac79c34a43a2bf2e2db1081adf1889ac4db04cb808",
+      "51b1bcd8874e084ed62d1eac79c34a43a2bf2e2db1081adf1889ac4db04cb808",
+      "51b1bcd8874e084ed62d1eac79c34a43a2bf2e2db1081adf1889ac4db04cb808",
+      "51b1bcd8874e084ed62d1eac79c34a43a2bf2e2db1081adf1889ac4db04cb808",
+      "51b1bcd8874e084ed62d1eac79c34a43a2bf2e2db1081adf1889ac4db04cb808",
+      "51b1bcd8874e084ed62d1eac79c34a43a2bf2e2db1081adf1889ac4db04cb808",
+      "51b1bcd8874e084ed62d1eac79c34a43a2bf2e2db1081adf1889ac4db04cb808"
+    ],
+    "right": [
+      "9a0789c5b9879325695b5d9db59249a37df4ed3280479f39b70ecf194404a64f",
+      "b7d9bca868e57ed737bcc04510e8bce90a9425cd50c0dec77a23056692b6b52f",
+      "b2563d4b5b6aca9d0cba6e11db76efa55cd9f1ae38c96528faabe4ed52afbb8a",
+      "790b944a9a2dabb225978d1936141b3754fb2f6b41a60985efcfa99fd0942d57",
+      "bf4e83a185445be7c205a82eed55c71367b9a93a7c3d48edf0c831960d6d2a01",
+      "0cc4ec47bf63749f7e0dbd1b49676d79eefe002da8fc06a3c67a807f1f4af0ee",
+      "07b506655a3def3b49ac0c28ccab99b3eb4b92d4cf79d5f390f653117e82ee9e",
+      "ca8bcd679ba842228430826b71e6901e48a503410881aed4451289d8f7e2c28a"
+    ],
+    "left": [
+      "9a0789c5b9879325695b5d9db59249a37df4ed3280479f39b70ecf194404a64f",
+      "ca8bcd679ba842228430826b71e6901e48a503410881aed4451289d8f7e2c28a",
+      "07b506655a3def3b49ac0c28ccab99b3eb4b92d4cf79d5f390f653117e82ee9e",
+      "0cc4ec47bf63749f7e0dbd1b49676d79eefe002da8fc06a3c67a807f1f4af0ee",
+      "bf4e83a185445be7c205a82eed55c71367b9a93a7c3d48edf0c831960d6d2a01",
+      "790b944a9a2dabb225978d1936141b3754fb2f6b41a60985efcfa99fd0942d57",
+      "b2563d4b5b6aca9d0cba6e11db76efa55cd9f1ae38c96528faabe4ed52afbb8a",
+      "b7d9bca868e57ed737bcc04510e8bce90a9425cd50c0dec77a23056692b6b52f"
+    ],
+    "shuffle": [
+      "790b944a9a2dabb225978d1936141b3754fb2f6b41a60985efcfa99fd0942d57",
+      "b2563d4b5b6aca9d0cba6e11db76efa55cd9f1ae38c96528faabe4ed52afbb8a",
+      "07b506655a3def3b49ac0c28ccab99b3eb4b92d4cf79d5f390f653117e82ee9e",
+      "bf4e83a185445be7c205a82eed55c71367b9a93a7c3d48edf0c831960d6d2a01",
+      "9a0789c5b9879325695b5d9db59249a37df4ed3280479f39b70ecf194404a64f",
+      "b7d9bca868e57ed737bcc04510e8bce90a9425cd50c0dec77a23056692b6b52f",
+      "ca8bcd679ba842228430826b71e6901e48a503410881aed4451289d8f7e2c28a",
+      "0cc4ec47bf63749f7e0dbd1b49676d79eefe002da8fc06a3c67a807f1f4af0ee"
+    ]
+  },
+  "shuffle_phase_order": [
+    3,
+    2,
+    6,
+    4,
+    0,
+    1,
+    7,
+    5
+  ],
+  "rgb": {
+    "gray": 128,
+    "motion_low": 25,
+    "motion_high": 230,
+    "period_px": 64,
+    "phase_delta_px": 8,
+    "shape": [
+      480,
+      640,
+      3
+    ]
+  },
+  "model": {
+    "lamina_bias_equivalent_mv": 12,
+    "sugar": false,
+    "retina": "lattice/upstream",
+    "adapt_tau_frames": 8.0,
+    "adapt_beta": 0.5,
+    "no_vizdoom_or_actions": true
+  },
+  "runs": [
+    {
+      "pattern": "black",
+      "solver": "B",
+      "gain": 1,
+      "pulse": null
+    },
+    {
+      "pattern": "gray",
+      "solver": "B",
+      "gain": 1,
+      "pulse": null
+    },
+    {
+      "pattern": "right",
+      "solver": "B",
+      "gain": 1,
+      "pulse": null
+    },
+    {
+      "pattern": "left",
+      "solver": "B",
+      "gain": 1,
+      "pulse": null
+    },
+    {
+      "pattern": "shuffle",
+      "solver": "B",
+      "gain": 1,
+      "pulse": null
+    },
+    {
+      "pattern": "right",
+      "solver": "A",
+      "gain": 1,
+      "pulse": null
+    },
+    {
+      "pattern": "right",
+      "solver": "B",
+      "gain": 20,
+      "pulse": null
+    },
+    {
+      "pattern": "left",
+      "solver": "B",
+      "gain": 20,
+      "pulse": null
+    },
+    {
+      "pattern": "black",
+      "solver": "B",
+      "gain": 1,
+      "pulse": "pulse_early_target"
+    },
+    {
+      "pattern": "black",
+      "solver": "B",
+      "gain": 1,
+      "pulse": "pulse_early_matched"
+    },
+    {
+      "pattern": "black",
+      "solver": "B",
+      "gain": 1,
+      "pulse": "pulse_late_target"
+    },
+    {
+      "pattern": "black",
+      "solver": "B",
+      "gain": 1,
+      "pulse": "pulse_late_matched"
+    }
+  ],
+  "pulse_targets_graph_index": {
+    "pulse_early_target": 23421,
+    "pulse_early_matched": 55094,
+    "pulse_late_target": 142493,
+    "pulse_late_matched": 2423
+  },
+  "pulse_equivalent_mv": 30,
+  "pulse_duration_ms": 100.0,
+  "cells": {
+    "48": {
+      "body_id": "10059",
+      "type": "DNp20",
+      "superclass": "descending_neuron",
+      "transmitter": "acetylcholine",
+      "out_degree": 35,
+      "in_degree": 147
+    },
+    "146": {
+      "body_id": "10162",
+      "type": "DNp20",
+      "superclass": "descending_neuron",
+      "transmitter": "acetylcholine",
+      "out_degree": 38,
+      "in_degree": 153
+    },
+    "306": {
+      "body_id": "10331",
+      "type": "MN9",
+      "superclass": "cb_motor",
+      "transmitter": "acetylcholine",
+      "out_degree": 158,
+      "in_degree": 278
+    },
+    "332": {
+      "body_id": "10360",
+      "type": "DNa02",
+      "superclass": "descending_neuron",
+      "transmitter": "acetylcholine",
+      "out_degree": 650,
+      "in_degree": 1201
+    },
+    "489": {
+      "body_id": "10527",
+      "type": "DNpe017",
+      "superclass": "descending_neuron",
+      "transmitter": "acetylcholine",
+      "out_degree": 580,
+      "in_degree": 637
+    },
+    "706": {
+      "body_id": "10763",
+      "type": "MDN",
+      "superclass": "descending_neuron",
+      "transmitter": "acetylcholine",
+      "out_degree": 459,
+      "in_degree": 713
+    },
+    "725": {
+      "body_id": "10783",
+      "type": "DNp09",
+      "superclass": "descending_neuron",
+      "transmitter": "acetylcholine",
+      "out_degree": 655,
+      "in_degree": 977
+    },
+    "1087": {
+      "body_id": "11177",
+      "type": "DNp09",
+      "superclass": "descending_neuron",
+      "transmitter": "acetylcholine",
+      "out_degree": 642,
+      "in_degree": 1073
+    },
+    "1196": {
+      "body_id": "11288",
+      "type": "MDN",
+      "superclass": "descending_neuron",
+      "transmitter": "acetylcholine",
+      "out_degree": 439,
+      "in_degree": 714
+    },
+    "1240": {
+      "body_id": "11332",
+      "type": "MDN",
+      "superclass": "descending_neuron",
+      "transmitter": "acetylcholine",
+      "out_degree": 436,
+      "in_degree": 694
+    },
+    "2194": {
+      "body_id": "12348",
+      "type": "MDN",
+      "superclass": "descending_neuron",
+      "transmitter": "acetylcholine",
+      "out_degree": 369,
+      "in_degree": 691
+    },
+    "2423": {
+      "body_id": "12590",
+      "type": "DNg22",
+      "superclass": "descending_neuron",
+      "transmitter": "acetylcholine",
+      "out_degree": 568,
+      "in_degree": 630
+    },
+    "6313": {
+      "body_id": "16892",
+      "type": "MN7",
+      "superclass": "cb_motor",
+      "transmitter": "unclear",
+      "out_degree": 141,
+      "in_degree": 209
+    },
+    "6367": {
+      "body_id": "16949",
+      "type": "MN9",
+      "superclass": "cb_motor",
+      "transmitter": "acetylcholine",
+      "out_degree": 167,
+      "in_degree": 137
+    },
+    "6590": {
+      "body_id": "17199",
+      "type": "DNg82",
+      "superclass": "descending_neuron",
+      "transmitter": "acetylcholine",
+      "out_degree": 232,
+      "in_degree": 375
+    },
+    "19623": {
+      "body_id": "31836",
+      "type": "L2",
+      "superclass": "ol_intrinsic",
+      "transmitter": "acetylcholine",
+      "out_degree": 28,
+      "in_degree": 25
+    },
+    "23421": {
+      "body_id": "36134",
+      "type": "L1",
+      "superclass": "ol_intrinsic",
+      "transmitter": "glutamate",
+      "out_degree": 18,
+      "in_degree": 19
+    },
+    "32178": {
+      "body_id": "46067",
+      "type": "Mi1",
+      "superclass": "ol_intrinsic",
+      "transmitter": "acetylcholine",
+      "out_degree": 174,
+      "in_degree": 75
+    },
+    "37137": {
+      "body_id": "51819",
+      "type": "LPC1",
+      "superclass": "visual_projection",
+      "transmitter": "acetylcholine",
+      "out_degree": 141,
+      "in_degree": 144
+    },
+    "46789": {
+      "body_id": "63261",
+      "type": "vDeltaG",
+      "superclass": "cb_intrinsic",
+      "transmitter": "acetylcholine",
+      "out_degree": 131,
+      "in_degree": 170
+    },
+    "55094": {
+      "body_id": "73455",
+      "type": "Lai",
+      "superclass": "ol_intrinsic",
+      "transmitter": "glutamate",
+      "out_degree": 17,
+      "in_degree": 21
+    },
+    "69204": {
+      "body_id": "91488",
+      "type": "Tm3",
+      "superclass": "ol_intrinsic",
+      "transmitter": "acetylcholine",
+      "out_degree": 145,
+      "in_degree": 96
+    },
+    "73587": {
+      "body_id": "97316",
+      "type": "L3",
+      "superclass": "ol_intrinsic",
+      "transmitter": "acetylcholine",
+      "out_degree": 61,
+      "in_degree": 25
+    },
+    "85974": {
+      "body_id": "114481",
+      "type": "T4c",
+      "superclass": "ol_intrinsic",
+      "transmitter": "acetylcholine",
+      "out_degree": 59,
+      "in_degree": 49
+    },
+    "92623": {
+      "body_id": "124405",
+      "type": "T5d",
+      "superclass": "ol_intrinsic",
+      "transmitter": "acetylcholine",
+      "out_degree": 66,
+      "in_degree": 65
+    },
+    "114897": {
+      "body_id": "178541",
+      "type": "R1-R6",
+      "superclass": "ol_sensory",
+      "transmitter": "histamine",
+      "out_degree": 2,
+      "in_degree": 2
+    },
+    "117681": {
+      "body_id": "192818",
+      "type": "R1-R6",
+      "superclass": "ol_sensory",
+      "transmitter": "histamine",
+      "out_degree": 5,
+      "in_degree": 4
+    },
+    "131957": {
+      "body_id": "523769",
+      "type": "DNa02",
+      "superclass": "descending_neuron",
+      "transmitter": "acetylcholine",
+      "out_degree": 631,
+      "in_degree": 1138
+    },
+    "142493": {
+      "body_id": "555871",
+      "type": "DNpe017",
+      "superclass": "descending_neuron",
+      "transmitter": "acetylcholine",
+      "out_degree": 581,
+      "in_degree": 634
+    },
+    "152049": {
+      "body_id": "809670",
+      "type": "Acc. ti flexor MN",
+      "superclass": "vnc_motor",
+      "transmitter": "glutamate",
+      "out_degree": 37,
+      "in_degree": 313
+    },
+    "152092": {
+      "body_id": "809717",
+      "type": "",
+      "superclass": "vnc_intrinsic",
+      "transmitter": "gaba",
+      "out_degree": 12,
+      "in_degree": 119
+    }
+  },
+  "layer_membership": {
+    "R1_R6_mapped": {
+      "n": 3335,
+      "sha256": "0383c3a014fd79e9450754bd06dfcae02906429ed2e8df27311d56df21daae62"
+    },
+    "R1_R6_unmapped": {
+      "n": 42,
+      "sha256": "445410c4d0089c1da5cbfece37ced58c4b9fd276cf1dad26db6fc87c4deee475"
+    },
+    "L1": {
+      "n": 1776,
+      "sha256": "bf466d149e3176ba723773173bd59c239ad34626218659b39838506b9b1b6eaa"
+    },
+    "L2": {
+      "n": 1779,
+      "sha256": "33e2065bee7b0421fd28c3f03d54acc7496d3afc24cabadf8037dd381eabcccb"
+    },
+    "L3": {
+      "n": 1772,
+      "sha256": "54d4d3c23176aedaf007dc552a11ef26c8920a3793dc5c1ccc0b261219423b2d"
+    },
+    "Mi1": {
+      "n": 1773,
+      "sha256": "c92b69da8194aec0c7e5e8c1be6b680dc9b5eb4961b7b55abadd650d9f3ef030"
+    },
+    "Tm3": {
+      "n": 2054,
+      "sha256": "7b50bf7593011ebf895fc38a9b227452d3595550a224dd36b19f59f4f611610b"
+    },
+    "T4": {
+      "n": 6865,
+      "sha256": "e078bf76aad8820aacc0ff1931229f3a2c200253f9dc5cb37abb4a39baf13c3a"
+    },
+    "T5": {
+      "n": 6720,
+      "sha256": "febe46f93218d080e2d74b084c58092c2f4638d9cd9ee5d251894b668320e042"
+    },
+    "visual_projection": {
+      "n": 9201,
+      "sha256": "0ae2c96bb6bfd38061c96d857413de2b21be52e165889347450419fe668a61ea"
+    },
+    "descending": {
+      "n": 1314,
+      "sha256": "23679c3a5bb42eba66aef51d8e43c53cab435810cc202f4101e0b3eefccdca2e"
+    },
+    "cb_intrinsic": {
+      "n": 32164,
+      "sha256": "970c20eb0fa607c2b33266f6076e3bfcbb16be0c6b4bee48b59ef45526d96a47"
+    },
+    "vnc_intrinsic": {
+      "n": 13161,
+      "sha256": "cdc8cf6558c8bd31bc8bcdc8bd3b661caf34cbb0173f2779f4672addcfcde5c5"
+    },
+    "vnc_motor": {
+      "n": 708,
+      "sha256": "0aa153ea74e104a8c36b541560281464e943401c0c25bc58842f4e875d718f60"
+    },
+    "cb_motor": {
+      "n": 107,
+      "sha256": "f261a4ee6a44cfa1962e5d1490c8d4a7bcac64c2762d5037947628ea9c0d42b5"
+    },
+    "cell_48": {
+      "n": 1,
+      "sha256": "d091d5c7910939f7fe96cc240d69f50b8659c16b9424c3ae2884f9d371c0c70c"
+    },
+    "cell_146": {
+      "n": 1,
+      "sha256": "3b55c7fdef20b2583a104d5abf5d41d3ca5560ab9b4ec093847e05f3ded9807c"
+    },
+    "cell_306": {
+      "n": 1,
+      "sha256": "fffed56a61d93dffce9767674ff2372b5fb60145124be4d0c756cde65135efae"
+    },
+    "cell_332": {
+      "n": 1,
+      "sha256": "56d95ba474327941108d320205f351ea1604babeeb5cdb4319b82058b9d68a1e"
+    },
+    "cell_489": {
+      "n": 1,
+      "sha256": "dc58a82d7ad500806a63d3c2f13a0b7717af99f8980ad51fcf5517fa99999bdf"
+    },
+    "cell_706": {
+      "n": 1,
+      "sha256": "7bb5120da7b12500d4bdef81d2e3d0e5104696df2557c33dd00fa03794fe3f67"
+    },
+    "cell_725": {
+      "n": 1,
+      "sha256": "2d00916a3662951e1491e5ffedb447ded3001ac621a1ca63d0973b34cd3e9b6c"
+    },
+    "cell_1087": {
+      "n": 1,
+      "sha256": "dae44c2d6e68b4a604ecdbea39b35781a528895862a676506e5b6dd5321a8831"
+    },
+    "cell_1196": {
+      "n": 1,
+      "sha256": "1df2efbc31430b6de7d9e8b778ac9def09e4b4de44815252c9b817748054c725"
+    },
+    "cell_1240": {
+      "n": 1,
+      "sha256": "081fcce0eecf8d2246c0974027b0b9c3c33f3dc6e3d2c49f72377967316cd87a"
+    },
+    "cell_2194": {
+      "n": 1,
+      "sha256": "017975939286fe72d16eac1bb5e1121584bd00572ec42509ffd3587a41d530d0"
+    },
+    "cell_2423": {
+      "n": 1,
+      "sha256": "2b1e9b99d7dc58e7f1702b7d63e484111defb6cca15aa6a47bea792050c49fde"
+    },
+    "cell_6313": {
+      "n": 1,
+      "sha256": "c52b38d8852eef22c42c1b706cbfb0f65862cd49a21fb849a968344bc2794e6f"
+    },
+    "cell_6367": {
+      "n": 1,
+      "sha256": "6f00ba5fc5af69d8e8469cf2a3431bcaaed4fee9d0ff44653e6c979f4a69d911"
+    },
+    "cell_6590": {
+      "n": 1,
+      "sha256": "0f111efb498d4748ddc5f13450f0f3fda6b32943d645c920b7a9571839f8107d"
+    },
+    "cell_19623": {
+      "n": 1,
+      "sha256": "a2372dbdf9b3c0e0f117f62bb2a0bc6f803696e2715a9d0f5db6676acb5b5a12"
+    },
+    "cell_23421": {
+      "n": 1,
+      "sha256": "be5c78d41630f65481f5a77f2f856fab993685c63b223b075f6db6e686295571"
+    },
+    "cell_32178": {
+      "n": 1,
+      "sha256": "3887802b4513be745df93730ca1cd8bf4f4699e08d20fd9090a71608758552a6"
+    },
+    "cell_37137": {
+      "n": 1,
+      "sha256": "befc4580fb384c5ad1de4b1838089041710515e8c2096004faf82a5b22edb021"
+    },
+    "cell_46789": {
+      "n": 1,
+      "sha256": "c97cb275eb2cf94d97d515845baf2fa24b013be031935f4e14e27b93e541b52c"
+    },
+    "cell_55094": {
+      "n": 1,
+      "sha256": "4e90dfd40852b462c03178527fa7d639d729f79edd1a0368302e77a540e3585c"
+    },
+    "cell_69204": {
+      "n": 1,
+      "sha256": "ad653b0f5cd772b3bec80266e8ba51310ee1bcadfdf50a6eb75c1d8493378c30"
+    },
+    "cell_73587": {
+      "n": 1,
+      "sha256": "2dca73cd0fa1ee5ddbc591e0a787049bfde8b331dd5466b72a129beb3ee6fc94"
+    },
+    "cell_85974": {
+      "n": 1,
+      "sha256": "b516b9189352c420630a350f17580b879229ae30703a30aff7b570e0edf1fcd2"
+    },
+    "cell_92623": {
+      "n": 1,
+      "sha256": "bb0060410f97c8887f0eed00db8d803fd84eab398bc12b4467bdd765d6664a78"
+    },
+    "cell_114897": {
+      "n": 1,
+      "sha256": "86e1697a224b23f7548520ff911967ea6e4b3ee9e8ca880a28e5e2ff9b4d8900"
+    },
+    "cell_117681": {
+      "n": 1,
+      "sha256": "9a62084b31c8d5496563c9d9a582ce7839ea6ad455b3a26bb61e646dc2953880"
+    },
+    "cell_131957": {
+      "n": 1,
+      "sha256": "5af5110564ad08ecaeb8f34bdbc8e2bf7aa8511a357ff12b3b78b69f6818eaa4"
+    },
+    "cell_142493": {
+      "n": 1,
+      "sha256": "d2d81801d59bc90fa13d36be7e02cf7051f64670a835d6318756a5558e65df79"
+    },
+    "cell_152049": {
+      "n": 1,
+      "sha256": "2f96d1d3f8d2953b42f0ff8691eacebd45505492c557f61f6cd802bba2ae4682"
+    },
+    "cell_152092": {
+      "n": 1,
+      "sha256": "80f5479645be95726f93f46d11f2f4c4eab88e0ba410a204a147f56ae7c6dc54"
+    }
+  },
+  "warm_state_sha256": "d34b0667b170e2a06421f9c501af2801113436b285abfc2bd90fde6fb1b3579d"
+}

@@ -1,0 +1,56 @@
+{
+  "mode": "lattice",
+  "eye_stats": {
+    "left_cells": 1148,
+    "right_cells": 2187,
+    "gain_left": 1.905,
+    "gain_right": 1.0,
+    "nodes": 2048
+  },
+  "symmetry": {
+    "left_drive": 834.281494140625,
+    "right_drive": 834.281494140625,
+    "ratio": 1.0,
+    "pass": true
+  },
+  "coverage": {
+    "nodes": 2048,
+    "nodes_without_cells": 1309,
+    "cells_per_node_min": 0,
+    "max": 19,
+    "all_cells_assigned": true,
+    "pass": true
+  },
+  "direction": {
+    "peak_time_by_third": [
+      8.045454545454545,
+      21.90909090909091,
+      35.59090909090909
+    ],
+    "pass": true,
+    "num_responsive_nodes": 2048
+  },
+  "linearity": {
+    "levels": [
+      0.1,
+      0.2,
+      0.3,
+      0.45,
+      0.6,
+      0.75,
+      0.9
+    ],
+    "mean_response": [
+      0.02702430821955204,
+      0.08641178905963898,
+      0.1711501032114029,
+      0.3246755599975586,
+      0.4764765202999115,
+      0.5981611013412476,
+      0.6912322640419006
+    ],
+    "pass": true,
+    "span": 0.6642079558223486
+  },
+  "all_pass": true
+}

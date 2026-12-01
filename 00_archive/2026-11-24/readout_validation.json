@@ -1,0 +1,344 @@
+{
+  "dose_response": [
+    {
+      "type": "DNp20",
+      "side": "R",
+      "channel": "turn",
+      "own_rate_curve": [
+        73.28,
+        132.67,
+        219.85
+      ],
+      "own_rate_base": 17.67,
+      "delta_channel": 4.711,
+      "baseline_turn": 1.175,
+      "baseline_forward": 0.0,
+      "monotonic": true,
+      "sign_ok": true,
+      "pass": true
+    },
+    {
+      "type": "DNp20",
+      "side": "L",
+      "channel": "turn",
+      "own_rate_curve": [
+        69.96,
+        137.29,
+        213.61
+      ],
+      "own_rate_base": 10.31,
+      "delta_channel": -7.443,
+      "baseline_turn": 1.96,
+      "baseline_forward": 0.0,
+      "monotonic": true,
+      "sign_ok": false,
+      "pass": false
+    },
+    {
+      "type": "DNa02",
+      "side": "R",
+      "channel": "turn",
+      "own_rate_curve": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "own_rate_base": 0.0,
+      "delta_channel": 1.11,
+      "baseline_turn": -0.145,
+      "baseline_forward": 0.0,
+      "monotonic": false,
+      "sign_ok": true,
+      "pass": false
+    },
+    {
+      "type": "DNpe017",
+      "side": "L",
+      "channel": "attack",
+      "own_rate_curve": [
+        56.32,
+        130.31,
+        175.38
+      ],
+      "own_rate_base": 7.51,
+      "delta_channel": 0.0,
+      "baseline_turn": 1.376,
+      "baseline_forward": 0.0,
+      "monotonic": true,
+      "sign_ok": false,
+      "pass": false
+    },
+    {
+      "type": "MDN",
+      "side": "R",
+      "channel": "forward",
+      "own_rate_curve": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "own_rate_base": 0.0,
+      "delta_channel": 0.0,
+      "baseline_turn": -0.629,
+      "baseline_forward": 0.0,
+      "monotonic": false,
+      "sign_ok": false,
+      "pass": false
+    },
+    {
+      "type": "DNp09",
+      "side": "L",
+      "channel": "forward",
+      "own_rate_curve": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "own_rate_base": 0.0,
+      "delta_channel": 0.0,
+      "baseline_turn": -1.17,
+      "baseline_forward": 0.0,
+      "monotonic": false,
+      "sign_ok": false,
+      "pass": false
+    },
+    {
+      "type": "DNp09",
+      "side": "R",
+      "channel": "forward",
+      "own_rate_curve": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "own_rate_base": 0.0,
+      "delta_channel": 0.0,
+      "baseline_turn": -2.384,
+      "baseline_forward": 0.0,
+      "monotonic": false,
+      "sign_ok": false,
+      "pass": false
+    },
+    {
+      "type": "MDN",
+      "side": "L",
+      "channel": "forward",
+      "own_rate_curve": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "own_rate_base": 0.0,
+      "delta_channel": 0.0,
+      "baseline_turn": -1.128,
+      "baseline_forward": 0.0,
+      "monotonic": false,
+      "sign_ok": false,
+      "pass": false
+    },
+    {
+      "type": "MDN",
+      "side": "R",
+      "channel": "forward",
+      "own_rate_curve": [
+        6.45,
+        56.77,
+        193.66
+      ],
+      "own_rate_base": 0.0,
+      "delta_channel": 0.0,
+      "baseline_turn": -0.794,
+      "baseline_forward": 0.0,
+      "monotonic": true,
+      "sign_ok": false,
+      "pass": false
+    },
+    {
+      "type": "MDN",
+      "side": "L",
+      "channel": "forward",
+      "own_rate_curve": [
+        0.0,
+        6.33,
+        182.32
+      ],
+      "own_rate_base": 0.0,
+      "delta_channel": 0.0,
+      "baseline_turn": -1.058,
+      "baseline_forward": 0.0,
+      "monotonic": false,
+      "sign_ok": false,
+      "pass": false
+    },
+    {
+      "type": "DNa02",
+      "side": "L",
+      "channel": "turn",
+      "own_rate_curve": [
+        32.52,
+        45.73,
+        92.06
+      ],
+      "own_rate_base": 0.27,
+      "delta_channel": -3.278,
+      "baseline_turn": -0.722,
+      "baseline_forward": 0.0,
+      "monotonic": true,
+      "sign_ok": false,
+      "pass": false
+    },
+    {
+      "type": "DNpe017",
+      "side": "R",
+      "channel": "attack",
+      "own_rate_curve": [
+        0.0,
+        14.33,
+        127.41
+      ],
+      "own_rate_base": 0.0,
+      "delta_channel": -0.083,
+      "baseline_turn": -1.255,
+      "baseline_forward": 0.0,
+      "monotonic": false,
+      "sign_ok": false,
+      "pass": false
+    }
+  ],
+  "superclass_sweep": [
+    {
+      "group": "ol_sensory",
+      "n_total": 6098,
+      "n_stim": 400,
+      "d_turn": 1.557,
+      "d_forward": 0.0,
+      "d_attack": 0.0,
+      "d_readout_l1": 19.78,
+      "spikes": 149717
+    },
+    {
+      "group": "ol_intrinsic",
+      "n_total": 89403,
+      "n_stim": 400,
+      "d_turn": 2.171,
+      "d_forward": 0.0,
+      "d_attack": 0.0,
+      "d_readout_l1": 24.05,
+      "spikes": 151492
+    },
+    {
+      "group": "visual_projection",
+      "n_total": 9201,
+      "n_stim": 400,
+      "d_turn": 0.162,
+      "d_forward": 0.0,
+      "d_attack": 0.0,
+      "d_readout_l1": 70.53,
+      "spikes": 154510
+    },
+    {
+      "group": "cb_intrinsic",
+      "n_total": 32164,
+      "n_stim": 400,
+      "d_turn": -0.327,
+      "d_forward": 0.0,
+      "d_attack": -0.25,
+      "d_readout_l1": 79.22,
+      "spikes": 151050
+    },
+    {
+      "group": "descending_neuron",
+      "n_total": 1314,
+      "n_stim": 400,
+      "d_turn": 7.944,
+      "d_forward": 0.0,
+      "d_attack": -0.25,
+      "d_readout_l1": 186.0,
+      "spikes": 161058
+    },
+    {
+      "group": "vnc_intrinsic",
+      "n_total": 13161,
+      "n_stim": 400,
+      "d_turn": 2.28,
+      "d_forward": 0.0,
+      "d_attack": -0.25,
+      "d_readout_l1": 18.23,
+      "spikes": 151859
+    },
+    {
+      "group": "vnc_motor",
+      "n_total": 708,
+      "n_stim": 400,
+      "d_turn": 0.374,
+      "d_forward": 0.0,
+      "d_attack": 0.5,
+      "d_readout_l1": 13.81,
+      "spikes": 149952
+    },
+    {
+      "group": "cb_motor",
+      "n_total": 107,
+      "n_stim": 107,
+      "d_turn": 1.429,
+      "d_forward": 0.0,
+      "d_attack": 0.75,
+      "d_readout_l1": 321.36,
+      "spikes": 146053
+    },
+    {
+      "group": "ascending_neuron",
+      "n_total": 1846,
+      "n_stim": 400,
+      "d_turn": -0.31,
+      "d_forward": 0.0,
+      "d_attack": -0.25,
+      "d_readout_l1": 17.06,
+      "spikes": 162093
+    },
+    {
+      "group": "visual_centrifugal",
+      "n_total": 563,
+      "n_stim": 400,
+      "d_turn": 1.035,
+      "d_forward": 0.0,
+      "d_attack": -0.25,
+      "d_readout_l1": 161.2,
+      "spikes": 155929
+    }
+  ],
+  "baseline": {
+    "turn": -1.9443422605390945,
+    "forward": 0.0,
+    "attack": 0.25,
+    "spikes": 144272
+  },
+  "baseline_rates": {
+    "DNp20_R": 0.04,
+    "DNp20_L": 13.14,
+    "MN9_L": 0.9,
+    "DNa02_R": 0.0,
+    "DNpe017_L": 0.33,
+    "MDN_R": 0.0,
+    "DNp09_L": 0.0,
+    "DNp09_R": 0.0,
+    "MDN_L": 0.0,
+    "MN9_R": 0.0,
+    "DNa02_L": 6.29,
+    "DNpe017_R": 0.04
+  },
+  "currents": {
+    "part_a": [
+      15,
+      30,
+      60
+    ],
+    "part_b": 40.0
+  },
+  "protocol": {
+    "neural_ms_per_tic": 100.0,
+    "warmup_tics": 5,
+    "measure_tics": 8,
+    "input": "uniform gray response=0.5, no game"
+  }
+}

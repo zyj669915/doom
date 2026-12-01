@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "root_pid": 36872,
+  "active": true,
+  "started_at_utc": "2026-11-30T11:42:03.425935+00:00",
+  "finished_at_utc": null,
+  "sample_interval_seconds": 2.0,
+  "stop_requested": false,
+  "safety_stop_reasons": [],
+  "sample_errors": [],
+  "write_errors": [],
+  "sample_count": 9,
+  "min_ram_available_bytes": 9409421312,
+  "min_commit_available_bytes": 9650876416,
+  "peak_tree_rss_bytes": 481660928,
+  "peak_tree_private_commit_bytes": 484683776,
+  "peak_children_snapshot_count": 2,
+  "peak_children_snapshot_rss_bytes": 13160448,
+  "peak_children_snapshot_private_commit_bytes": 7442432,
+  "main_lifetime_peak_working_set_bytes": 483901440,
+  "main_lifetime_peak_pagefile_usage_bytes": 485629952,
+  "children_seen_pid_count": 2,
+  "active_ram_reserve_bytes": 3221225472,
+  "active_commit_reserve_bytes": 536870912,
+  "latest": {
+    "timestamp_utc": "2026-11-30T11:42:21.110922+00:00",
+    "root_pid": 36872,
+    "ok": true,
+    "errors": [],
+    "ram_available_bytes": 9427492864,
+    "commit_available_bytes": 9675202560,
+    "process_tree": {
+      "root_pid": 36872,
+      "sampled_process_count": 1,
+      "children_snapshot_count": 0,
+      "child_pids": [],
+      "rss_bytes": 481660928,
+      "private_commit_bytes": 484679680,
+      "children_snapshot_rss_bytes": 0,
+      "children_snapshot_private_commit_bytes": 0,
+      "main_process": {
+        "pid": 36872,
+        "rss_bytes": 481660928,
+        "private_commit_bytes": 484679680,
+        "peak_working_set_bytes": 483901440,
+        "peak_pagefile_usage_bytes": 485629952
+      },
+      "processes": [
+        {
+          "pid": 36872,
+          "rss_bytes": 481660928,
+          "private_commit_bytes": 484679680,
+          "peak_working_set_bytes": 483901440,
+          "peak_pagefile_usage_bytes": 485629952
+        }
+      ]
+    },
+    "measurement_limitations": [
+      "主进程 PeakWorkingSetSize/PeakPagefileUsage 是操作系统记录的整个进程生命周期峰值，包含监视器启动前的用量。",
+      "进程树 RSS/private commit 总量及其峰值仅来自离散快照，不是整个进程树的精确生命周期峰值。",
+      "children_snapshot_count 是本次快照中递归发现的后代数；累计已见 PID 不能代表全部曾启动的子进程数，PID 也可能复用。",
+      "采样间隔内启动并退出的短命后代，以及父进程退出后脱离当前进程树的后代，可能无法观测。",
+      "各进程内存读取并非同时发生；RSS 相加可能重复计入共享页，不能当作独占物理内存。",
+      "子进程各自的生命周期峰值不能相加当作进程树同时峰值；系统资源门禁与安全停止以全系统可用量为准。",
+      "commit_available 使用 GlobalMemoryStatusEx.ullAvailPageFile，受调用进程与系统提交限制约束，并非页面文件剩余磁盘空间。"
+    ],
+    "ram_total_bytes": 33846259712,
+    "commit_limit_bytes": 45120548864,
+    "ram_available": 9427492864,
+    "commit_available": 9675202560
+  },
+  "measurement_limitations": [
+    "主进程 PeakWorkingSetSize/PeakPagefileUsage 是操作系统记录的整个进程生命周期峰值，包含监视器启动前的用量。",
+    "进程树 RSS/private commit 总量及其峰值仅来自离散快照，不是整个进程树的精确生命周期峰值。",
+    "children_snapshot_count 是本次快照中递归发现的后代数；累计已见 PID 不能代表全部曾启动的子进程数，PID 也可能复用。",
+    "采样间隔内启动并退出的短命后代，以及父进程退出后脱离当前进程树的后代，可能无法观测。",
+    "各进程内存读取并非同时发生；RSS 相加可能重复计入共享页，不能当作独占物理内存。",
+    "子进程各自的生命周期峰值不能相加当作进程树同时峰值；系统资源门禁与安全停止以全系统可用量为准。",
+    "commit_available 使用 GlobalMemoryStatusEx.ullAvailPageFile，受调用进程与系统提交限制约束，并非页面文件剩余磁盘空间。"
+  ],
+  "publication": "immutable_snapshot",
+  "snapshot_directory": "D:\\doom\\diagnostics\\2026-11-30-monitor-replay\\replay_resource_trace.samples",
+  "failures": [],
+  "updated_at_utc": "2026-11-30T11:42:21.132271+00:00",
+  "last_published": {
+    "sequence": 8,
+    "path": "D:\\doom\\diagnostics\\2026-11-30-monitor-replay\\replay_resource_trace.samples\\000008.json",
+    "sample_count": 8,
+    "sample_utc": "2026-11-30T11:42:19.067915+00:00"
+  },
+  "sequence": 9,
+  "snapshot_path": "D:\\doom\\diagnostics\\2026-11-30-monitor-replay\\replay_resource_trace.samples\\000009.json"
+}

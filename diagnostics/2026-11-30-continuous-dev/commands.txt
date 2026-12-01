@@ -1,0 +1,24 @@
+PowerShell. Main repository D:\doom. Run directory D:\doom\diagnostics\2026-11-30-continuous-dev.
+Executable D:\fly\doomfly\.venv-neural\Scripts\python.exe. All compute used -I -B -X utf8.
+
+$run = 'D:\doom\diagnostics\2026-11-30-continuous-dev'
+$py = 'D:\fly\doomfly\.venv-neural\Scripts\python.exe'
+& $py -I -B -X utf8 "$run\guard.py" audit_pair
+& $py -I -B -X utf8 "$run\guard.py" path_capture
+& $py -I -B -X utf8 "$run\guard.py" local_dynamics
+& $py -I -B -X utf8 "$run\guard.py" game_pilot
+& $py -I -B -X utf8 "$run\training_smoke.py"
+& $py -I -B -X utf8 "$run\guard.py" arena_pilot
+& $py -I -B -X utf8 "$run\guard.py" arena_diagnostic
+& $py -I -B -X utf8 "$run\assess.py"
+& $py -I -B -X utf8 "$run\guard.py" arena_verified
+& $py -I -B -X utf8 "$run\guard.py" topology_probe
+& $py -I -B -X utf8 "$run\seal.py"
+
+arena_pilot failure is historical evidence, not a dependency to repeat.
+Each run is captured as <job>.log and runs\<job>\process.json; never reuse output
+directories. For reproduction, copy root source/config files and copies\ into a
+fresh diagnostic tree, retain the existing parent run paths as read-only, and
+use that fresh folder in $run. Before sealing, capture git raw --porcelain statuses
+for the three roots with the new output tree excluded. No installation or C++ build.
+

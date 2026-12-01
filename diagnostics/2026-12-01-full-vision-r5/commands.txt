@@ -1,0 +1,46 @@
+R5 executed commands (PowerShell; Python = R4 CAOS venv, no reinstall)
+PY=D:\doom\diagnostics\2026-12-01-external-model-r4\CAOS_FlyCNS\.venv\Scripts\python.exe
+R5=D:\doom\diagnostics\2026-12-01-full-vision-r5
+
+0) env reuse
+  & $PY -c "import numpy,vizdoom,PIL;print(numpy.__version__,vizdoom.__version__)"
+1) disk + existing data scan
+  Get-PSDrive D | Select-Object Used,Free
+  Get-ChildItem D:\ -Recurse -Filter "syn-points*" -ErrorAction SilentlyContinue
+2) HEAD check, then small tables with curl -L -C -
+  curl.exe -sI <syn-points-url>            # Content-Length: 13061489098
+  curl.exe -L -C - -o raw\body-annotations.feather <url>
+  curl.exe -L -C - -o raw\body-neurotransmitters.feather <url>
+  curl.exe -L -C - -o raw\connectome-weights.feather <url>
+3) syn-points: single stream to 4.24 GB, then 8 parallel Range segments
+  curl.exe -L -r 0-6444560497 -o raw\seg_0.bin <url>
+  curl.exe -L -r 6444560498-7547381930 -o raw\seg_1.bin <url>
+  ... seg_2..seg_7
+  # seg_1 stalled at 129 MB; killed duplicate curl PIDs, deleted partial, re-ran same range
+  & $PY join_syn.py
+  Get-FileHash raw\*.feather -Algorithm SHA256
+  # syn c16b1b63186c4d4f28939decea7444451f0f5f6f7ef1bb5dab5b2a7058f8f284 = lock
+4) official compile
+  & $PY compile_official.py      # 166700 / 25582938 / 124177617, 54.0 s
+5) official eye geometry
+  & $PY build_eyes_official.py   # 879 / 892 columns
+6) official optic lobe
+  & $PY run_visual_r5.py         # 104334 units, 4873 stand-in, 10768 lit
+7) R4 left/right bridge diagnostic
+  & $PY audit_left_right.py
+8) Doom bridge, calibration, closed loop
+  & $PY visual_bridge_r5.py
+  & $PY calibrate_readout.py
+  & $PY doom_loop_r5.py --target -18 --policy neural
+  ... +18/-24/+24/-30/+30 neural
+  ... ideal / black / zero / shuffle / centroid
+9) E2 whole brain 100 ms
+  & $PY run_hybrid_r5.py --stim flash_all --frames 20
+  ... left_eye, right_eye, grey
+10) performance
+  & $PY bench_gpu.py
+11) torch install attempt (timeout, not installed)
+  python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+12) packaging
+  & $PY make_manifest.py
+  Compress-Archive -Path $R5\* -DestinationPath $R5\REVIEW_PACKAGE_R5.zip

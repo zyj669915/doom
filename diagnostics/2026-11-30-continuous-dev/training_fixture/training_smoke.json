@@ -1,0 +1,31 @@
+{
+  "status": "VERIFIED",
+  "gate_rejections": {
+    "empty": "Internal plasticity admission blocked by forward",
+    "forward_alone": "Internal plasticity admission blocked by attack"
+  },
+  "splits": {
+    "development": [
+      40991,
+      40997
+    ],
+    "validation": [
+      41027,
+      41037
+    ],
+    "test": [
+      41101,
+      41113,
+      41123,
+      41141
+    ]
+  },
+  "test_never_opened": true,
+  "real_weight_updates": 0,
+  "toy_rule": {
+    "paired_reward": 0.003678794411714424,
+    "zero_reward": 0.0,
+    "reward_before_event": 0.0,
+    "negative_reward": -0.003678794411714424
+  }
+}

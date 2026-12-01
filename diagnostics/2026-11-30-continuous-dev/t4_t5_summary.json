@@ -1,0 +1,32 @@
+{
+  "t4": {
+    "unique_n": 12,
+    "candidate_source_type_coverage": {
+      "mi1": 12,
+      "tm3": 12,
+      "mi4": 12,
+      "mi9": 12,
+      "ct1": 12
+    },
+    "total_spikes_across_selected_records": 0,
+    "median_step_delta_mv": {
+      "on": 0.0,
+      "off": 0.0
+    },
+    "motion_peak_to_peak_max_mv": 0.0
+  },
+  "t5": {
+    "unique_n": 12,
+    "candidate_source_type_coverage": {
+      "l2": 12,
+      "tm1": 12,
+      "tm2": 12
+    },
+    "total_spikes_across_selected_records": 0,
+    "median_step_delta_mv": {
+      "on": 0.0,
+      "off": 0.0
+    },
+    "motion_peak_to_peak_max_mv": 0.0434417724609375
+  }
+}

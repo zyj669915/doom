@@ -1,0 +1,22 @@
+[
+  {
+    "stimulus": "right_0",
+    "cells": 24,
+    "exact_v_g_drive_ref_spike_active": true
+  },
+  {
+    "stimulus": "right_8",
+    "cells": 24,
+    "exact_v_g_drive_ref_spike_active": true
+  },
+  {
+    "stimulus": "left_0",
+    "cells": 24,
+    "exact_v_g_drive_ref_spike_active": true
+  },
+  {
+    "stimulus": "left_8",
+    "cells": 24,
+    "exact_v_g_drive_ref_spike_active": true
+  }
+]

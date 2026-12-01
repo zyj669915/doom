@@ -1,0 +1,290 @@
+{
+  "status": "PASS",
+  "csr_vs_normalized": {
+    "declared_rows": 25582938,
+    "extra_normalized_rows": 0,
+    "endpoint_mismatches": 0,
+    "weight_mismatches": 0,
+    "unmatched_csr_edges": 0
+  },
+  "snapshot_hashes": {
+    "edges.arrow": {
+      "runtime": {
+        "bytes": 307621282,
+        "sha256": "842b762c9427c794eaedd453178aa034727a5084850a91fdcc4d3fffe09f5b7e",
+        "links": 1,
+        "file_id": 844424930262587,
+        "device": 3471472186
+      },
+      "snapshot": {
+        "bytes": 307621282,
+        "sha256": "842b762c9427c794eaedd453178aa034727a5084850a91fdcc4d3fffe09f5b7e",
+        "links": 1,
+        "file_id": 1688849860585961,
+        "device": 3471472186
+      },
+      "match": true
+    },
+    "neurons.feather": {
+      "runtime": {
+        "bytes": 7417802,
+        "sha256": "ad4d4ed9990a31c75069a8d714bc3410f74fad268fbdd009ab3eb1c9501b1e80",
+        "links": 1,
+        "file_id": 844424930229185,
+        "device": 3471472186
+      },
+      "snapshot": {
+        "bytes": 7417802,
+        "sha256": "ad4d4ed9990a31c75069a8d714bc3410f74fad268fbdd009ab3eb1c9501b1e80",
+        "links": 1,
+        "file_id": 1125899907164656,
+        "device": 3471472186
+      },
+      "match": true
+    },
+    "neuron_ids.npy": {
+      "runtime": {
+        "bytes": 1333728,
+        "sha256": "ddfa789213c8c5066400c026b65c112c267781c2e3ab380a39dd437866e704d6",
+        "links": 1,
+        "file_id": 844424930253250,
+        "device": 3471472186
+      },
+      "snapshot": {
+        "bytes": 1333728,
+        "sha256": "ddfa789213c8c5066400c026b65c112c267781c2e3ab380a39dd437866e704d6",
+        "links": 1,
+        "file_id": 1125899907164670,
+        "device": 3471472186
+      },
+      "match": true
+    },
+    "report.json": {
+      "runtime": {
+        "bytes": 3984,
+        "sha256": "3fdc08563a78c842771962ee9a8ae5a8fe674efe3b34277c1b18862ecb7e9d5a",
+        "links": 1,
+        "file_id": 844424930292804,
+        "device": 3471472186
+      },
+      "snapshot": {
+        "bytes": 3984,
+        "sha256": "3fdc08563a78c842771962ee9a8ae5a8fe674efe3b34277c1b18862ecb7e9d5a",
+        "links": 1,
+        "file_id": 844424930454016,
+        "device": 3471472186
+      },
+      "match": true
+    }
+  },
+  "layer_pairs": {
+    "R1_R6_mapped->L1": {
+      "edges": 3276,
+      "contacts": 103258,
+      "positive_contacts": 0,
+      "negative_contacts": 103258,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "R1_R6_mapped->L2": {
+      "edges": 3276,
+      "contacts": 107493,
+      "positive_contacts": 0,
+      "negative_contacts": 107493,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "R1_R6_mapped->L3": {
+      "edges": 3071,
+      "contacts": 23445,
+      "positive_contacts": 0,
+      "negative_contacts": 23445,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "L1->Mi1": {
+      "edges": 2026,
+      "contacts": 142185,
+      "positive_contacts": 0,
+      "negative_contacts": 142185,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "L1->Tm3": {
+      "edges": 12802,
+      "contacts": 151537,
+      "positive_contacts": 0,
+      "negative_contacts": 151537,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "L1->T4": {
+      "edges": 3,
+      "contacts": 3,
+      "positive_contacts": 0,
+      "negative_contacts": 3,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "L1->T5": {
+      "edges": 0,
+      "contacts": 0,
+      "positive_contacts": 0,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "L2->Mi1": {
+      "edges": 1047,
+      "contacts": 2099,
+      "positive_contacts": 2099,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "L2->Tm3": {
+      "edges": 490,
+      "contacts": 877,
+      "positive_contacts": 877,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "L2->T4": {
+      "edges": 0,
+      "contacts": 0,
+      "positive_contacts": 0,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "L2->T5": {
+      "edges": 0,
+      "contacts": 0,
+      "positive_contacts": 0,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "L3->Mi1": {
+      "edges": 2578,
+      "contacts": 35651,
+      "positive_contacts": 35651,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "L3->Tm3": {
+      "edges": 199,
+      "contacts": 267,
+      "positive_contacts": 267,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "L3->T4": {
+      "edges": 0,
+      "contacts": 0,
+      "positive_contacts": 0,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "L3->T5": {
+      "edges": 0,
+      "contacts": 0,
+      "positive_contacts": 0,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "Mi1->T4": {
+      "edges": 46060,
+      "contacts": 426354,
+      "positive_contacts": 426354,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "Mi1->T5": {
+      "edges": 2,
+      "contacts": 3,
+      "positive_contacts": 3,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "Tm3->T4": {
+      "edges": 38159,
+      "contacts": 193530,
+      "positive_contacts": 193530,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "Tm3->T5": {
+      "edges": 1103,
+      "contacts": 1629,
+      "positive_contacts": 1629,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "T4->visual_projection": {
+      "edges": 112554,
+      "contacts": 556900,
+      "positive_contacts": 556900,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "T4->descending": {
+      "edges": 117,
+      "contacts": 135,
+      "positive_contacts": 135,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "T5->visual_projection": {
+      "edges": 121720,
+      "contacts": 621916,
+      "positive_contacts": 621916,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 2,
+      "unknown_sign_contacts": 10
+    },
+    "T5->descending": {
+      "edges": 126,
+      "contacts": 144,
+      "positive_contacts": 144,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0
+    },
+    "visual_projection->descending": {
+      "edges": 28999,
+      "contacts": 291793,
+      "positive_contacts": 248736,
+      "negative_contacts": 43057,
+      "unknown_sign_edges": 215,
+      "unknown_sign_contacts": 1031
+    },
+    "descending->vnc_intrinsic": {
+      "edges": 246077,
+      "contacts": 1718761,
+      "positive_contacts": 1227934,
+      "negative_contacts": 490827,
+      "unknown_sign_edges": 21645,
+      "unknown_sign_contacts": 60895
+    },
+    "descending->vnc_motor": {
+      "edges": 17645,
+      "contacts": 229565,
+      "positive_contacts": 157917,
+      "negative_contacts": 71648,
+      "unknown_sign_edges": 1103,
+      "unknown_sign_contacts": 4493
+    }
+  }
+}

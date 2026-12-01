@@ -1,0 +1,71 @@
+{
+ "model": 0,
+ "units": 104334,
+ "real_units": 95925,
+ "stand_ins": 4873,
+ "photoreceptors_lit": 10768,
+ "classes": 278,
+ "classes_mapped": 57,
+ "units_mapped": 78464,
+ "flyvis_types_without_malecns_class": [
+  "Am",
+  "Mi11",
+  "Mi12",
+  "Mi3",
+  "Tm28"
+ ],
+ "connections": 9067239,
+ "synapses": 37968452.0,
+ "connections_transferred": 2044347,
+ "synapses_transferred_fraction": 0.3126554119193482,
+ "flyvis_pairs_covered": 556,
+ "flyvis_drive_covered_fraction": 0.9456642439713281,
+ "count_ratio_median_weighted_by_drive": 1.076077824605676,
+ "sign_disagreements_fraction_of_transferred": 0.059850896154126476,
+ "transferred_synapses_capped_fraction": 0.6777773172734121,
+ "default_tau_s": 0.019839420914649963,
+ "stand_in_rule": {
+  "R1-R6": {
+   "columns_complete": 240,
+   "stand_ins": 1712,
+   "median_synapses_onto": {
+    "C3": 1.0,
+    "L1": 211.5,
+    "L2": 221.0,
+    "L3": 37.5,
+    "T1": 6.0
+   }
+  },
+  "R7": {
+   "columns_complete": 1177,
+   "stand_ins": 1506,
+   "median_synapses_onto": {
+    "L3": 6.0,
+    "Mi9": 1.0,
+    "R8": 9.0
+   }
+  },
+  "R8": {
+   "columns_complete": 1320,
+   "stand_ins": 1655,
+   "median_synapses_onto": {
+    "C2": 1.0,
+    "L1": 10.0,
+    "L3": 4.0,
+    "Mi1": 9.0,
+    "Mi4": 15.0,
+    "Mi9": 2.0,
+    "R7": 29.0,
+    "R7R8": 1.0,
+    "Tm20": 11.0
+   }
+  }
+ },
+ "ct1_compartments": {
+  "compartments": 3536,
+  "connections_moved": 41557,
+  "connections_left_on_whole_ct1": 0,
+  "M10": 1767,
+  "Lo1": 1769
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "arm_fixes": {"A": [], "B": ["gain"], "C": ["wakeup"], "D": ["gain","wakeup"]},
+  "frame_ms": 100,
+  "dt_ms": 0.1,
+  "warm_black_frames": 3,
+  "measurement_frames": 8,
+  "retina_gain": 20,
+  "lamina_bias_mv_equivalent": 12,
+  "game_seed": 41027,
+  "mapping_seed": 42031,
+  "shuffle_seed": 42043,
+  "column_split_pair_counts": {"calibration": 2, "validation": 2, "heldout": 4},
+  "resource_budgets": {"oracle": [0.5, 0.75, 180], "factorial": [1.5, 2.0, 360], "factorial_short": [1.5, 2.0, 360], "mapping": [1.5, 2.0, 90], "replay": [1.5, 2.0, 900]},
+  "oracle_atol_mv": 0.002,
+  "replay_minimum_increment_mv": 0.2,
+  "replay_alignment_lags_ms": [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150],
+  "architecture": "read-only production graph, CPU Numba, Brian2 full micrograph"
+}
+

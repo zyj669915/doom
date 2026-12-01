@@ -1,0 +1,56 @@
+--- a/column_replay.py
++++ b/column_replay.py
+@@ -9,6 +9,7 @@
+ 
+ from prepare_copies import CONFIG, GRAPH, load_arm, write_json
+ from factorial import black, digest, grating, gray
++from continuation_inputs import load_static
+ 
+ brain_module = load_arm("D", "brain")
+ retina_class = load_arm("D", "retina").Retina
+@@ -199,7 +200,7 @@
+ 
+ 
+ def capture(brain, retina, snapshot, warm_adapt, frames, target_idx, target_slot, l1_idx,
+-            l1_slot, w, n, columns, check):
++            l1_slot, w, n, columns, check, partial):
+     restore(brain, snapshot)
+     retina.adapt[:] = warm_adapt
+     retina.last_node.fill(0)
+@@ -225,6 +226,12 @@
+                        weights=[p["contact_count"] for p in c["retina"]])) for c in columns])
+             true_r1.append([int(count[[p["index"] for p in c["retina"]]].sum()) for c in columns])
+             offset += FRAME_STEPS
++    except BaseException:
++        if offset:
++            npz(partial, background=bg[:offset], l1=l1[:offset], state=state[:offset],
++                discrete=discrete[:offset], optical=np.array(optical), r1_spikes=np.array(true_r1),
++                initial_v=initial_v, initial_g=initial_g, initial_ref=initial_ref)
++        raise
+     finally:
+         brain_module.advance = production_advance
+     if offset != TOTAL or not np.isfinite(state).all():
+@@ -405,10 +412,14 @@
+     trace_closed = True
+     static_data = static_result = None
+     for label, frames in inputs.items():
+-        data = capture(brain, retina, snapshot, adapt, frames, targets, tslot, l1, lslot,
+-                       weights, edges, columns, check)
+-        cert["stimuli"][label] = {"frame_sha256": [digest(frame) for frame in frames],
+-                                  "background_sha256": digest(data["background"])}
++        hashes = [digest(frame) for frame in frames]
++        if label == "static_gray":
++            data, source = load_static(cert, hashes, raw / "input_layout.npz")
++            cert["reused_static_capture"] = source
++        else:
++            data = capture(brain, retina, snapshot, adapt, frames, targets, tslot, l1, lslot,
++                           weights, edges, columns, check, raw / f"{label}_partial.npz")
++        cert["stimuli"][label] = {"frame_sha256": hashes, "background_sha256": digest(data["background"])}
+         npz(raw / f"{label}_capture.npz", **data)
+         a = run_replay(data, data["l1"], weights, edges)
+         parity = compare_trace(data, a)
+@@ -470,3 +481,4 @@
+ 
+ 
+ 
++

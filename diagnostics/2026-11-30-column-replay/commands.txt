@@ -1,0 +1,34 @@
+Workspace D:\doom, PowerShell. All run output under diagnostics\2026-11-30-column-replay.
+
+$run = 'D:\doom\diagnostics\2026-11-30-column-replay'
+$prev = 'D:\doom\diagnostics\2026-11-30-lif-oracle'
+$py = 'D:\fly\doomfly\.venv-neural\Scripts\python.exe'
+
+git -C D:\doom status --porcelain=v1 --untracked-files=all -- . ':(exclude)diagnostics/2026-11-30-column-replay'
+git -C D:\fly\doomfly status --porcelain=v1 --untracked-files=all -- .
+git -C D:\doomfly status --porcelain=v1 --untracked-files=all -- .
+Get-Content -Encoding utf8 "$prev\candidate-stimbrain.patch"
+Get-Content -Encoding utf8 'D:\doom\00_archive\2026-11-24\propagation_diagnosis.md'
+rg -n 'gain|step_0.8|advance' D:\doom\code\live D:\doom\00_archive\2026-11-24
+& $py -I -B -X utf8 "$prev\verify_artifacts.py"
+& $py -I -B -X utf8 "$run\prepare_copies.py"
+& $py -I -B -X utf8 "$run\guard.py" oracle
+& $py -I -B -X utf8 "$run\guard.py" factorial
+& $py -I -B -X utf8 "$run\guard.py" mapping
+& $py -I -B -X utf8 "$run\guard.py" factorial_short
+& $py -I -B -X utf8 "$run\guard.py" replay
+& $py -I -B -X utf8 "$run\verify_run.py"
+& $py -I -B -X utf8 "$run\make_manifest.py"
+
+Commands originally captured stderr/stdout into the corresponding job log. Each run used the preserved preflight and resource monitor. Use a fresh subdirectory under the diagnostic tree with --out if reproducing after the record is sealed. For the timed-first-run path the fallback requires that directory's factorial.log, factorial_resource_trace.json and partial factorial_results.csv. Protect all captured files. First-attempt exit and partial samples stay available.
+
+
+Replay attempt 1 captured static gray, then the overly broad motion coverage check fired.
+The raw replay directory and replay.* / replay_* JSON were archived under replay_attempt1/
+within the current run, using Python Path.resolve checks and same-volume rename.
+After revision, guard.py replay ran again within the remaining original 900-second wall window.
+The monitor requested safety stop on Windows atomic JSON replacement. No further graph execution.
+Stopped replay consolidation, including preservation of two recoverable offline errors:
+  & $py -I -B -X utf8 "$run\summarize_stopped_replay.py" *> "$run\replay_summary_final.log"
+The offline step reads captured files only and writes static/instrument rows and explicit
+UNVERIFIED entries for the motion rows.

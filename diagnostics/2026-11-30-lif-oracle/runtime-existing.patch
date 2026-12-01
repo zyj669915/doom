@@ -1,0 +1,95 @@
+diff --git a/doom/build_kernel.py b/doom/build_kernel.py
+index ea56ce3..f4a4e02 100644
+--- a/doom/build_kernel.py
++++ b/doom/build_kernel.py
+@@ -9,7 +9,7 @@ def main():
+     out.parent.mkdir(parents=True,exist_ok=True)
+     temporary=out.with_suffix(out.suffix+'.partial')
+     source=ROOT/'doom/kernel.cpp'
+-    command=['clang++','-O3','-std=c++17','-shared','-fPIC',str(source),'-o',str(temporary)]
++    command=['g++','-O3','-std=c++17','-shared','-fPIC',str(source),'-o',str(temporary)]
+     subprocess.run(command,check=True)
+     record={'kernel_source_sha256':hashlib.sha256(source.read_bytes()).hexdigest(),
+       'binary_sha256':hashlib.sha256(temporary.read_bytes()).hexdigest(),
+diff --git a/doom_learning_v6/brain.py b/doom_learning_v6/brain.py
+index d55aef7..8c451c1 100644
+--- a/doom_learning_v6/brain.py
++++ b/doom_learning_v6/brain.py
+@@ -24,7 +24,7 @@ def build():
+         if record['source_sha256']==sha and record['binary_sha256']==hashlib.sha256(LIBRARY.read_bytes()).hexdigest():return record
+     LIBRARY.parent.mkdir(parents=True,exist_ok=True)
+     temp=LIBRARY.with_suffix(LIBRARY.suffix+'.partial')
+-    subprocess.run(['clang++','-O3','-std=c++17','-shared','-fPIC',str(SOURCE),'-o',str(temp)],check=True)
++    subprocess.run(['g++','-O3','-std=c++17','-shared','-fPIC',str(SOURCE),'-o',str(temp)],check=True)
+     temp.replace(LIBRARY)
+     record={'model':MODEL,'source_sha256':sha,'binary_sha256':hashlib.sha256(LIBRARY.read_bytes()).hexdigest(),
+             'flags':['-O3','-std=c++17','-shared','-fPIC']}
+diff --git a/outputs/doom/malecns_v1/manifest.json b/outputs/doom/malecns_v1/manifest.json
+index fdddc0f..c7639b5 100644
+--- a/outputs/doom/malecns_v1/manifest.json
++++ b/outputs/doom/malecns_v1/manifest.json
+@@ -9,6 +9,18 @@
+   "projection_confidence_median": 1.0,
+   "projection_below_80_percent": 15,
+   "readouts": [
++    {
++      "index": 48,
++      "id": "10059",
++      "type": "DNp20",
++      "side": "R"
++    },
++    {
++      "index": 146,
++      "id": "10162",
++      "type": "DNp20",
++      "side": "L"
++    },
+     {
+       "index": 306,
+       "id": "10331",
+@@ -21,6 +33,12 @@
+       "type": "DNa02",
+       "side": "R"
+     },
++    {
++      "index": 489,
++      "id": "10527",
++      "type": "DNpe017",
++      "side": "L"
++    },
+     {
+       "index": 706,
+       "id": "10763",
+@@ -69,24 +87,6 @@
+       "type": "DNa02",
+       "side": "L"
+     },
+-    {
+-      "index": 48,
+-      "id": "10059",
+-      "type": "DNp20",
+-      "side": "R"
+-    },
+-    {
+-      "index": 146,
+-      "id": "10162",
+-      "type": "DNp20",
+-      "side": "L"
+-    },
+-    {
+-      "index": 489,
+-      "id": "10527",
+-      "type": "DNpe017",
+-      "side": "L"
+-    },
+     {
+       "index": 142493,
+       "id": "555871",
+@@ -114,6 +114,6 @@
+   "uncertain_sign_neurons": 3718,
+   "retina_model": "R1-R6 luminance-only. Column inferred from all contacts onto annotated L1/L2/L3; modal column. Experimental overlapping viewport projection, not calibrated retinal angles.",
+   "visual_dynamics": "Photoreceptors and lamina are graded in vivo. This experiment uses an explicit LIF proxy, low-pass luminance drive and tonic lamina current; it is not validated fly vision.",
+-  "motor_interface": "Experimental visual-neuron BCI: DNp20 R-L turns; DNpe017 summed rate moves forward and its spikes press attack. Chosen interface, not natural fly actions. Biological-role readouts retained as comparison.",
++  "motor_interface": "Two fixed readout modes: biological-role comparison (DNa02 turn; DNp09/MDN motion; MN9 attack) and explicit visual-neuron BCI (DNp20 R-L turns; DNpe017 summed rate moves forward; DNpe017 spikes press attack). BCI gains are chosen engineering mappings, not natural fly behaviors. No aiming, target coordinates, auto-fire, stuck recovery, or game policy.",
+   "training": "No synaptic plasticity. Optional score-contingent sugar input is stimulation, not learning."
+ }

@@ -1,0 +1,19 @@
+# R3 commands actually executed (PowerShell, Windows client)
+# workdir: D:\doom\diagnostics\2026-11-30-visual-dynamics-r3
+
+$out="D:\doom\diagnostics\2026-11-30-visual-dynamics-r3"; cd $out; $env:PYTHONPATH=$out
+$py="D:\fly\doomfly\.venv-neural\Scripts\python.exe"
+
+& $py -B guard.py t22_working_point
+& $py -B guard.py t23_local
+& $py -B guard.py t26_information
+& $py -B guard.py t27_actuator
+
+Copy-Item runs\t22_working_point\propagation_budget.csv .\propagation_budget.csv
+
+# results were summarized with python json/csv reads (see manifest hashes)
+# packaging:
+Compress-Archive -Path .\*.md,.\*.csv,.\*.py,.\configs,.\runs -DestinationPath .\REVIEW_PACKAGE_R3.zip
+
+# reproduction of game actuator check (contained in t27_actuator.py):
+#   PanelNative + pack_wad left/right, 14 tic horizon, dead time 7

@@ -1,0 +1,65 @@
+Run 2026-11-30-lif-oracle · PowerShell · D:\doom
+Production sources and original assets stayed read-only.
+
+Audit commands and inputs
+  Get-Content -Raw -Encoding UTF8 -LiteralPath 'C:\Users\1\.codex\attachments\068e1cbf-6ec9-40a4-b0b1-4918e48dfc46\Pasted text.txt'
+  git show HEAD:AGENTS.md
+  git show HEAD:program.md
+  git show HEAD:code/flyrl_stage/resources.py
+  git show HEAD:configs_stage/near_turn_three_arm_v1.json
+  git -C <each root> rev-parse HEAD
+  git -C <each root> status --porcelain=v1 --untracked-files=all -- . ':(exclude)diagnostics'
+  git -C <each root> diff --name-status HEAD
+  git -C <each root> diff --diff-filter=M HEAD
+  git -C D:\doom diff --check HEAD -- README.md
+  rg --files --hidden -g AGENTS.md -g program.md
+  Get-Content -Encoding UTF8 <listed sources, archived reports and JSON>
+  rg -n <claims, state transitions, stimulus/readout clock, source identifiers> <paths in inventory and claims>
+  pdftotext -layout D:\fly\reference\papers\Lappalainen2024-Nature-fly-visual.pdf -
+  pdftotext -layout D:\fly\reference\papers\Shiu2024-Nature-fly-brain-model.pdf -
+  Web lookups are listed in methods_sources.md.
+  No prepare/build_kernel command ran.
+
+Primary execution order and fixed budgets
+  cd D:\doom
+  $run = 'D:\doom\diagnostics\2026-11-30-lif-oracle'
+  $py = 'D:\fly\doomfly\.venv-neural\Scripts\python.exe'
+  & $py -I -B -X utf8 -c "import sys; sys.path.insert(0,r'D:\doom\code'); from live.loop import main; main(['--help'])"
+  & $py -I -B -X utf8 -c "import vizdoom; print(vizdoom.DoomGame().get_ticrate())"
+  A UTF-8 re-capture of help used contextlib.redirect_stdout to live-help-utf8.log,
+  preserving the original PowerShell-captured live-help.log.
+  & $py -I -B -X utf8 -c "import sys,json; sys.path.insert(0,sys.argv[1]); from legacy_resources import gate; print(json.dumps({k:gate(*v) for k,v in {'full':(1.5,2.0),'micro':(.5,.75)}.items()},indent=2,ensure_ascii=False))" $run
+  & $py -I -B -X utf8 "$run\guarded_run.py" solver
+  & $py -I -B -X utf8 "$run\guarded_run.py" assets
+  & $py -I -B -X utf8 "$run\guarded_run.py" smoke
+  & $py -I -B -X utf8 "$run\guarded_run.py" replay
+  & $py -I -B -X utf8 "$run\guarded_run.py" csr
+  & $py -I -B -X utf8 "$run\guarded_run.py" crossmatch
+  git apply --check -- "$run\candidate-stimbrain.patch"
+  & $py -I -B -X utf8 "$run\summarize.py" --metrics-only
+  & $py -I -B -X utf8 "$run\verify_artifacts.py"
+  & $py -I -B -X utf8 "$run\summarize.py"
+
+The primary executions redirected native stdout/stderr into <job>.log.
+The guard runs the old resource gate once per job and starts its monitor.
+On rejected admission or a safety stop, preserve logs and stop the affected job.
+Smoke invokes the real live CLI as --no-view --ticks 2 --log <out>\live_smoke.csv.
+It adds a read-only resource check at the frame boundary in an isolated process.
+
+Reproduce measured files without touching this record
+  $rep = Join-Path $run ('reproduction-' + (Get-Date -Format 'yyyyMMdd-HHmmss'))
+  New-Item -ItemType Directory -Path $rep -ErrorAction Stop | Out-Null
+  foreach ($job in @('solver', 'assets', 'smoke', 'replay', 'csr', 'crossmatch')) {
+    & $py -I -B -X utf8 "$run\guarded_run.py" $job --out $rep *> "$rep\$job.log"
+    if ($LASTEXITCODE -ne 0) { throw "Stopped $job; see $rep\$job.log" }
+    if ($job -eq 'solver') {
+      $s = Get-Content -Raw "$rep\solver_summary.json" | ConvertFrom-Json
+      if ($s.status_B -ne 'PASS') { throw 'Oracle B failed; full graph runs blocked' }
+    }
+  }
+  & $py -I -B -X utf8 "$run\verify_artifacts.py" $rep
+
+Use fresh output directories for reproduction. A FAIL in the original A is expected
+and does not stop comparison of verified B. B failure blocks later full-graph use.
+Raw files open exclusively. Numba cache and ViZDoom automatically generated ini
+are confined to the diagnostic tree.

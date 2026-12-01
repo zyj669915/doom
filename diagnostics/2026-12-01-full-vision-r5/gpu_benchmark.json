@@ -1,0 +1,16 @@
+{
+ "gpu": {
+  "nvidia_smi": false,
+  "cuda": false,
+  "device": "Intel Arc Graphics (integrated)",
+  "torch_installed": false,
+  "torch_error": "No module named 'torch'"
+ },
+ "graded_step_ms": 81.66,
+ "bridge_ms": 4.31,
+ "tic_100ms_s": 1.657,
+ "tics_per_s": 0.6,
+ "training_estimate_1e5_tic_s": 165700,
+ "hybrid_100ms_s": 18.6,
+ "note": "no NVIDIA GPU; CAOS HybridTorch needs torch(CUDA); WebGPU engine is browser TS, not measured"
+}

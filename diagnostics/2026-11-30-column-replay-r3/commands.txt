@@ -1,0 +1,50 @@
+Workspace D:\doom, PowerShell 7. Isolated copy: D:\doom\diagnostics\2026-11-30-column-replay-r3
+Old sealed run D:\doom\diagnostics\2026-11-30-column-replay was read only, never written.
+
+$o = 'D:\doom\diagnostics\2026-11-30-column-replay'
+$n = 'D:\doom\diagnostics\2026-11-30-column-replay-r3'
+$py = 'D:\fly\doomfly\.venv-neural\Scripts\python.exe'
+
+# 0) Read-only diagnosis of the sealed failure (no writes)
+Get-ChildItem -LiteralPath $o -Force
+Get-Content -LiteralPath "$o\replay.log"
+Get-Content -LiteralPath "$o\replay_resource_trace.json"
+Get-Content -LiteralPath "$o\legacy_resources.py", "$o\guard.py", "$o\column_replay.py"
+Get-Content -LiteralPath "$o\replay_verdict.md", "$o\NEXT_DECISION.md", "$o\commands.txt", "$o\config.json"
+Get-Volume -DriveLetter D
+(Get-Acl -LiteralPath $o).Access
+Get-MpPreference | Select-Object EnableControlledFolderAccess,DisableRealtimeMonitoring
+Get-MpComputerStatus | Select-Object RealTimeProtectionEnabled,BehaviorMonitorEnabled
+Get-CimInstance -Namespace root/SecurityCenter2 -ClassName AntiVirusProduct
+Get-CimInstance Win32_Service | Where-Object { $_.Name -match '360|QQPCMgr|Tencent|Huorong|Baidu|Nutstore|Sync|WSearch' }
+Get-Item -LiteralPath "$o\replay_resource_trace.json" | Select-Object Attributes,CreationTime,LastWriteTime
+Get-ChildItem -LiteralPath $o -Filter '.*.tmp' -Force -Recurse
+fltmc filters              # 0x80070005，需管理员，未深入
+
+# 1) Isolated copy + prerequisite PASS artifacts
+New-Item -ItemType Directory -Path $n -Force
+Copy-Item -LiteralPath "$o\config.json","$o\column_replay.py","$o\factorial.py","$o\prepare_copies.py",
+  "$o\legacy_resources.py","$o\guard.py","$o\oracle_regression.json","$o\factorial_summary.json",
+  "$o\column_mapping.json" -Destination $n
+Copy-Item -LiteralPath "$o\copies" -Destination "$n\copies" -Recurse
+
+# 2) Patch the monitor inside the copy, emit monitor.patch (originals re-copied first)
+Copy-Item -LiteralPath "$o\legacy_resources.py","$o\guard.py" -Destination $n -Force
+& $py -I -B -X utf8 "$n\apply_monitor_patch.py"
+& $py -I -B -X utf8 -c "import py_compile; py_compile.compile(r'$n\legacy_resources.py', doraise=True); py_compile.compile(r'$n\guard.py', doraise=True); print('compile ok')"
+
+# 3) Lightweight monitor behaviour / fault-mode tests (7 cases, ~5 s)
+& $py -I -B -X utf8 "$n\monitor_tests.py" 2>&1 | Tee-Object -FilePath "$n\monitor_tests.log"
+
+# 4) Single authorised replay run under the original gate and 900 s budget
+& $py -I -B -X utf8 "$n\guard.py" replay *> "$n\replay.log"
+# exit=3, status UNVERIFIED (coverage gate: mi1 3/4 qualified heldout pairs)
+"exit=$LASTEXITCODE" | Out-File -LiteralPath "$n\replay.exitcode.txt"
+
+# 5) Offline descriptive post-processing from the sealed npz (adds no new simulation)
+& $py -I -B -X utf8 "$n\postprocess_replay.py"
+
+Notes:
+- 未改变 3 GiB / 512 MiB 安全余量、1.5/2.0 GiB 预算、900 s 上限、覆盖门槛或留出柱。
+- 旧目录最后写入时间仍为 2026-11-30 18:57:08，本轮未触及其任何文件。
+- 本轮未执行 NEXT_DECISION.md 的审计，也未合并补丁到生产代码。

@@ -1,0 +1,22 @@
+{
+ "source_note": "built from doomfly graph.npz + release annotations, NOT the official compiled release",
+ "neurons": 166700,
+ "edges": 25582938,
+ "synapses": 124177617,
+ "sign_counts": {
+  "exc": 104261,
+  "inh": 59262,
+  "none": 3177
+ },
+ "columns": 1771,
+ "columns_left": 879,
+ "columns_right": 892,
+ "neurons_with_column": 27055,
+ "neurons_with_soma": 139662,
+ "types": 11752,
+ "superclasses": 27,
+ "weight_scale": 0.275,
+ "count_max": 2591,
+ "missing_annotation_type": 2194,
+ "arrays": "D:\\doom\\diagnostics\\2026-12-01-external-model-r4\\r4_lite_graph.npz"
+}

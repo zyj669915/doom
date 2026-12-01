@@ -1,0 +1,238 @@
+{
+ "package": "MaleCNS x ViZDoom round 3 (T22-T27)",
+ "generated_utc": "2026-11-30T15:45:19.836874Z",
+ "root": "D:\\doom\\diagnostics\\2026-11-30-visual-dynamics-r3",
+ "file_count": 43,
+ "files": [
+  {
+   "path": "ACTUATOR_VALIDATION.md",
+   "bytes": 2026,
+   "sha256": "a1cbeb4100210534d83c6477580d268505de6c3910a6c2ce4a53a58491449721"
+  },
+  {
+   "path": "CAUSAL_REPLAY_RESULTS.md",
+   "bytes": 2889,
+   "sha256": "17b139c88a7593aa331692f99e457dc6ac5a6c5875706447d2a3e672ca9126f6"
+  },
+  {
+   "path": "DYNAMICS_CALIBRATION.md",
+   "bytes": 2038,
+   "sha256": "a80492f6c3b787e32101a96387ad6c7621de7f82ae7c8e3745bfe615e70a67fe"
+  },
+  {
+   "path": "GAMEPLAY_BENCHMARK.md",
+   "bytes": 1838,
+   "sha256": "c675c09965cbba30d82421928b26f8dc0bd4203f1e768ca1245cf99374dedcbd"
+  },
+  {
+   "path": "HYBRID_MODEL_RESULTS.md",
+   "bytes": 2433,
+   "sha256": "d6cdaf4990a2217271980270ed1a00d7c3f645364cff000372f05f66fcb950cf"
+  },
+  {
+   "path": "MODEL_CANDIDATES.md",
+   "bytes": 2030,
+   "sha256": "40b697c1735265165a8f5661c8f3f8ef4b19d9e873514226feffa2d5ce98aa93"
+  },
+  {
+   "path": "NEURAL_INFORMATION_AUDIT.md",
+   "bytes": 2242,
+   "sha256": "a61cc950d46c1af4c2612e320cb52f74154428bad8cabd31054f4aed69bdc4cf"
+  },
+  {
+   "path": "NEXT_DECISION.md",
+   "bytes": 2135,
+   "sha256": "279d242fb72d4380404547cee6ada4c45032f4f524e1fd489e7c35d0e5501291"
+  },
+  {
+   "path": "TASK_STATUS.md",
+   "bytes": 2606,
+   "sha256": "97d3781013c67ea16156294c71bc4c8d99b8019cf6a9e4944dcdddbe686246aa"
+  },
+  {
+   "path": "TRAINING_READINESS.md",
+   "bytes": 1783,
+   "sha256": "746c8b818b2be2dbca3e0eb99fb5998c12da75ea293af6c34a84a378467bd9a9"
+  },
+  {
+   "path": "WORKING_POINT_AUDIT.md",
+   "bytes": 4436,
+   "sha256": "d9e15edef8bd58c7c337e85f258ffb9ef9c0d8f37b4ff71639d429bd62def65f"
+  },
+  {
+   "path": "arena_pilot.py",
+   "bytes": 4640,
+   "sha256": "b679b8a60f9e29f816ef662436f69eaef52beaf4ea76b6a3e1d5c2f0f65de300"
+  },
+  {
+   "path": "commands.txt",
+   "bytes": 806,
+   "sha256": "a2a3fb1830b367f512189af693b26ba86992e92c56708f07af8859284519b3cd"
+  },
+  {
+   "path": "configs/dynamics_calibration.json",
+   "bytes": 1234,
+   "sha256": "a85710909c8b2abf21d4f516021c24d60dcd06a164e13d140fef58c54f31570e"
+  },
+  {
+   "path": "game_pilot.py",
+   "bytes": 11404,
+   "sha256": "11b74b1423904778cd00561dca643d08750502c5d3139eea28c677025d58ec65"
+  },
+  {
+   "path": "guard.py",
+   "bytes": 2131,
+   "sha256": "1fe17865d68b90cd32e0a2db8eae3861b090b1b076fbdc1c6b2bae84b1ffad28"
+  },
+  {
+   "path": "learning_infra.py",
+   "bytes": 2585,
+   "sha256": "a96c6c09b764288fc4ce2e3338ea23acebe308110b09ee44591147e5d51d25da"
+  },
+  {
+   "path": "propagation_budget.csv",
+   "bytes": 611,
+   "sha256": "9e43b4dea3cf54c840d09a351df2bf9b6abb46394569fe63850878fd341af1f9"
+  },
+  {
+   "path": "runs/t22_working_point/gate.json",
+   "bytes": 2419,
+   "sha256": "f6c8d5252dd1b4864c5a27789bf04edb7377849b06e4d153495f36e002ffd8ee"
+  },
+  {
+   "path": "runs/t22_working_point/process.json",
+   "bytes": 4999,
+   "sha256": "892b9d5783f5e139ae60d1d0d44b4c4f54531fdc995a26babf6e70df509fe181"
+  },
+  {
+   "path": "runs/t22_working_point/propagation_budget.csv",
+   "bytes": 611,
+   "sha256": "9e43b4dea3cf54c840d09a351df2bf9b6abb46394569fe63850878fd341af1f9"
+  },
+  {
+   "path": "runs/t22_working_point/t22_features.npz",
+   "bytes": 403724,
+   "sha256": "e2e12033ccf302f3ff070523a05cb0a9ad8731426a44e8785283e551cf811aa4"
+  },
+  {
+   "path": "runs/t22_working_point/working_point.json",
+   "bytes": 6200,
+   "sha256": "516a256ce410dbc2858e767ede92c1e106391a4ce38ef7bd14534384c3fc7c4f"
+  },
+  {
+   "path": "runs/t23_local/calibration.csv",
+   "bytes": 1988,
+   "sha256": "8497047d38fa3d318ccc4d0bd938d6f225e27873598819dd615dd594365311c9"
+  },
+  {
+   "path": "runs/t23_local/causal_replay.csv",
+   "bytes": 911,
+   "sha256": "d815f60826b93987e5aa49d88d63398321ef8cb5c06493793bf40e4ece796cd2"
+  },
+  {
+   "path": "runs/t23_local/gate.json",
+   "bytes": 2419,
+   "sha256": "9d66e015a3866955b3976997dea8d887f6d7df4fc7a2b22aeddcb6e8607ea168"
+  },
+  {
+   "path": "runs/t23_local/hybrid_results.csv",
+   "bytes": 513,
+   "sha256": "de3def001e3bc5e5cb5f57ae1e5c80be15fc46c601cd85006a07f913fb9dadb9"
+  },
+  {
+   "path": "runs/t23_local/local_summary.json",
+   "bytes": 1094,
+   "sha256": "5bd81588a5cf697c27386b36008728115885ad0574a8a4b5296b4aa0f47c2b1f"
+  },
+  {
+   "path": "runs/t23_local/process.json",
+   "bytes": 4985,
+   "sha256": "5bccb9c9de7bc34f221d73ddb33b4cf2aeb89f6c475c80be4921b713ad7cb1cb"
+  },
+  {
+   "path": "runs/t26_information/gate.json",
+   "bytes": 2415,
+   "sha256": "bc3e09c7aaecb8134bf04232c0cc5e4b0e21c53c19bea397563a92e8938fc0cd"
+  },
+  {
+   "path": "runs/t26_information/neural_information.json",
+   "bytes": 1216,
+   "sha256": "7735b8e0cb213ac26d63d1731331754eab9c93c95efba0dd024cccbf1ae7295d"
+  },
+  {
+   "path": "runs/t26_information/process.json",
+   "bytes": 4979,
+   "sha256": "57757d1dc80a1bd72591cddfd4dcbe7f6e119ae4921641de78fd305835dbc41f"
+  },
+  {
+   "path": "runs/t27_actuator/actuator_validation.json",
+   "bytes": 1238,
+   "sha256": "9760857ec9aab93ffcc994d2b1b136ef525a7e5633b712bfbbf0e41a6085e552"
+  },
+  {
+   "path": "runs/t27_actuator/gate.json",
+   "bytes": 2419,
+   "sha256": "9bb78fa2f479481b7c3134fe1efb980f2dbe4d8b60a1c89fda0be68671982856"
+  },
+  {
+   "path": "runs/t27_actuator/process.json",
+   "bytes": 4986,
+   "sha256": "c96af51a9c55fce1a132515cc47b4126a1cb4ff682250ae498722e3f92a471a8"
+  },
+  {
+   "path": "shared.py",
+   "bytes": 1147,
+   "sha256": "cd45b4cffec222172a0cc95e90cb3bb30e6c05d9c573ad64e63adbd201eaee77"
+  },
+  {
+   "path": "t14_retina.py",
+   "bytes": 8086,
+   "sha256": "7b9e1b516d369c74ea21079d9ce72cf21ef777d9d3bb617056a2482e410ddd3f"
+  },
+  {
+   "path": "t15_openloop.py",
+   "bytes": 7646,
+   "sha256": "005b91b1b5cf57bfaf0e6c9fecb871d1326c4c79f7a0ec9cabf9b8131f04e5b8"
+  },
+  {
+   "path": "t22_working_point.py",
+   "bytes": 8755,
+   "sha256": "119fa45ad4151508ce1cc152b79088494f813c4ca2158076431f19e159debdee"
+  },
+  {
+   "path": "t23_local.py",
+   "bytes": 10128,
+   "sha256": "1a936b4a41e28551182b4e5d8677c7900d287ed4712fd27cdf72b34e0a70bfd4"
+  },
+  {
+   "path": "t26_information.py",
+   "bytes": 3463,
+   "sha256": "2ca44b0bb58664e070d8a29765029e1763153f48bc9efbe96f8eb753d21c049c"
+  },
+  {
+   "path": "t27_actuator.py",
+   "bytes": 4462,
+   "sha256": "37354058053f2ca4eb8b7518b6ac0f0eae08f872d78f88acdd8cb5bae2269234"
+  },
+  {
+   "path": "training_gate_v2.py",
+   "bytes": 1978,
+   "sha256": "9fcfd3415f39c32d88892667b5ea17b432b6a5e889b12585c6f626f05f31b166"
+  }
+ ],
+ "jobs": {
+  "t22_working_point": "COMPLETED",
+  "t23_local": "COMPLETED (also T24/T25)",
+  "t26_information": "COMPLETED",
+  "t27_actuator": "COMPLETED"
+ },
+ "not_run": [
+  "T25 ON/OFF step polarity",
+  "full-brain validation of local candidates",
+  "readout training",
+  "closed-loop gameplay",
+  "long training",
+  "1 ms synaptic timing"
+ ],
+ "compute_seconds": 63.1
+}

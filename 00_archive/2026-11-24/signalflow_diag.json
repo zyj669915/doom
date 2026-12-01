@@ -1,0 +1,46 @@
+{
+  "layers": [
+    "ol_sensory",
+    "ol_intrinsic",
+    "visual_projection",
+    "cb_intrinsic",
+    "descending_neuron",
+    "vnc_intrinsic",
+    "vnc_motor",
+    "vnc_efferent",
+    "cb_motor"
+  ],
+  "baseline": {
+    "ol_sensory": 34.5673991472614,
+    "ol_intrinsic": 1.890797847946937,
+    "visual_projection": 0.0097815454841865,
+    "cb_intrinsic": 0.0,
+    "descending_neuron": 0.08143074581430745,
+    "vnc_intrinsic": 0.0009877668870146646,
+    "vnc_motor": 0.0,
+    "vnc_efferent": 0.0,
+    "cb_motor": 0.0
+  },
+  "inject_fwd": {
+    "ol_sensory": 34.89996720236143,
+    "ol_intrinsic": 1.8884041922530563,
+    "visual_projection": 0.0097815454841865,
+    "cb_intrinsic": 0.0,
+    "descending_neuron": 0.13318112633181126,
+    "vnc_intrinsic": 0.049996200896588405,
+    "vnc_motor": 0.1751412429378531,
+    "vnc_efferent": 0.0,
+    "cb_motor": 0.0
+  },
+  "inject_fwd_att": {
+    "ol_sensory": 35.08773368317481,
+    "ol_intrinsic": 1.8888627898392671,
+    "visual_projection": 0.009672861645473319,
+    "cb_intrinsic": 0.0,
+    "descending_neuron": 0.1293759512937595,
+    "vnc_intrinsic": 0.04946432641896512,
+    "vnc_motor": 0.17372881355932204,
+    "vnc_efferent": 0.0,
+    "cb_motor": 0.0
+  }
+}

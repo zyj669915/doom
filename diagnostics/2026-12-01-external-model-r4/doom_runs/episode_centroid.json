@@ -1,0 +1,158 @@
+[
+ {
+  "policy": "centroid",
+  "target_y": 112,
+  "final_error_deg": 8.27,
+  "success": false,
+  "rows": [
+   {
+    "tic": 1,
+    "turn": 0.0,
+    "error_deg": 18.43
+   },
+   {
+    "tic": 2,
+    "turn": 0.0,
+    "error_deg": 18.43
+   },
+   {
+    "tic": 3,
+    "turn": 0.0,
+    "error_deg": 18.43
+   },
+   {
+    "tic": 4,
+    "turn": 0.0,
+    "error_deg": 18.43
+   },
+   {
+    "tic": 5,
+    "turn": 0.0,
+    "error_deg": 18.43
+   },
+   {
+    "tic": 6,
+    "turn": 0.0,
+    "error_deg": 18.43
+   },
+   {
+    "tic": 7,
+    "turn": 0.0,
+    "error_deg": 18.43
+   },
+   {
+    "tic": 8,
+    "turn": -2.03,
+    "error_deg": 16.41
+   },
+   {
+    "tic": 9,
+    "turn": -1.78,
+    "error_deg": 14.62
+   },
+   {
+    "tic": 10,
+    "turn": -1.58,
+    "error_deg": 13.04
+   },
+   {
+    "tic": 11,
+    "turn": -1.4,
+    "error_deg": 11.63
+   },
+   {
+    "tic": 12,
+    "turn": -1.25,
+    "error_deg": 10.37
+   },
+   {
+    "tic": 13,
+    "turn": -1.11,
+    "error_deg": 9.26
+   },
+   {
+    "tic": 14,
+    "turn": -0.98,
+    "error_deg": 8.27
+   }
+  ]
+ },
+ {
+  "policy": "centroid",
+  "target_y": -112,
+  "final_error_deg": -8.4,
+  "success": false,
+  "rows": [
+   {
+    "tic": 1,
+    "turn": 0.0,
+    "error_deg": -18.43
+   },
+   {
+    "tic": 2,
+    "turn": 0.0,
+    "error_deg": -18.43
+   },
+   {
+    "tic": 3,
+    "turn": 0.0,
+    "error_deg": -18.43
+   },
+   {
+    "tic": 4,
+    "turn": 0.0,
+    "error_deg": -18.43
+   },
+   {
+    "tic": 5,
+    "turn": 0.0,
+    "error_deg": -18.43
+   },
+   {
+    "tic": 6,
+    "turn": 0.0,
+    "error_deg": -18.43
+   },
+   {
+    "tic": 7,
+    "turn": 0.0,
+    "error_deg": -18.43
+   },
+   {
+    "tic": 8,
+    "turn": 2.01,
+    "error_deg": -16.43
+   },
+   {
+    "tic": 9,
+    "turn": 1.77,
+    "error_deg": -14.66
+   },
+   {
+    "tic": 10,
+    "turn": 1.56,
+    "error_deg": -13.1
+   },
+   {
+    "tic": 11,
+    "turn": 1.4,
+    "error_deg": -11.71
+   },
+   {
+    "tic": 12,
+    "turn": 1.24,
+    "error_deg": -10.48
+   },
+   {
+    "tic": 13,
+    "turn": 1.09,
+    "error_deg": -9.38
+   },
+   {
+    "tic": 14,
+    "turn": 0.98,
+    "error_deg": -8.4
+   }
+  ]
+ }
+]

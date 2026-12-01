@@ -1,0 +1,493 @@
+{
+  "run_id": "2026-11-30-column-replay",
+  "parent_run": "D:\\doom\\diagnostics\\2026-11-30-lif-oracle",
+  "parent_manifest_sha256": "7513ab2b98fad60f6c57ce23c5cc4800c8034ab3767247dd72a864964e6de6e7",
+  "parent_artifact_count": 77,
+  "protected_data": {
+    "D:\\fly\\doomfly\\outputs\\doom\\malecns_v1\\graph.npz": {
+      "size_bytes": 250157214,
+      "file_id": 562949953628159,
+      "links": 1,
+      "sha256": "f4d41f011e97e510761d011634891b1c082f61f91463eb586ee9cf8c6371b1d1",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\doomfly\\outputs\\doom\\malecns_v1\\manifest.json": {
+      "size_bytes": 3544,
+      "file_id": 562949953474070,
+      "links": 1,
+      "sha256": "3541b59424bb163d4c7cdf17505ec75ced4d25a6215dd4560551259201e1910a",
+      "historical_sha256_match": true
+    },
+    "D:\\doom\\data-reference\\manifest.json": {
+      "size_bytes": 3544,
+      "file_id": 562949953833674,
+      "links": 1,
+      "sha256": "3541b59424bb163d4c7cdf17505ec75ced4d25a6215dd4560551259201e1910a",
+      "historical_sha256_match": true
+    },
+    "D:\\doomfly\\outputs\\doom\\malecns_v1\\manifest.json": {
+      "size_bytes": 3395,
+      "file_id": 562949953833062,
+      "links": 1,
+      "sha256": "27d386088b03071566c4d21f438b154e1c2ab0169cab95473d585163b26dba2c",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\normalized\\neurons.feather": {
+      "sha256": "ad4d4ed9990a31c75069a8d714bc3410f74fad268fbdd009ab3eb1c9501b1e80",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\normalized\\report.json": {
+      "sha256": "3fdc08563a78c842771962ee9a8ae5a8fe674efe3b34277c1b18862ecb7e9d5a",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\source.lock.json": {
+      "size_bytes": 870,
+      "file_id": 1407374883625824,
+      "links": 1,
+      "sha256": "25b1b841a7425e5c4c0784a0f81b40289b5fb819a0078f2b0d6d371c239ca637",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\brain-snapshot\\v0-original\\malecns_v1\\source.lock.json": {
+      "size_bytes": 870,
+      "file_id": 2251799814005650,
+      "links": 1,
+      "sha256": "25b1b841a7425e5c4c0784a0f81b40289b5fb819a0078f2b0d6d371c239ca637",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\annotations.feather": {
+      "size_bytes": 14483314,
+      "file_id": 844424930298437,
+      "links": 2,
+      "sha256": "2177e246113e4cfbf1e7772ec37c6da1955ff22e8063d0b1f833101f99a9a3b2",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\neurotransmitters.feather": {
+      "size_bytes": 43282834,
+      "file_id": 562949953578186,
+      "links": 1,
+      "sha256": "95c9289220663abeb3409f3ad9e5a7f8a53f8093f5139d15502cd08da8879621",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\brain-snapshot\\v0-original\\malecns_v1\\annotations.feather": {
+      "size_bytes": 14483314,
+      "file_id": 1688849860584126,
+      "links": 1,
+      "sha256": "2177e246113e4cfbf1e7772ec37c6da1955ff22e8063d0b1f833101f99a9a3b2",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\brain-snapshot\\v0-original\\malecns_v1\\neurotransmitters.feather": {
+      "size_bytes": 43282834,
+      "file_id": 1688849860584298,
+      "links": 1,
+      "sha256": "95c9289220663abeb3409f3ad9e5a7f8a53f8093f5139d15502cd08da8879621",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\edges.feather": {
+      "size_bytes": 1051241946,
+      "file_id": 562949953587782,
+      "links": 2,
+      "historical_expected_sha256": "e35da783d1c686b2b58b3b87cd6a403ae43bfcfba8bff28e08ef752c1a56afc1",
+      "sha256_recomputed": false,
+      "same_file_identity_and_size": true
+    },
+    "D:\\fly\\brain-snapshot\\v0-original\\malecns_v1\\edges.feather": {
+      "size_bytes": 1051241946,
+      "file_id": 4785074604401408,
+      "links": 1,
+      "historical_expected_sha256": "e35da783d1c686b2b58b3b87cd6a403ae43bfcfba8bff28e08ef752c1a56afc1",
+      "sha256_recomputed": false,
+      "same_file_identity_and_size": true
+    },
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\normalized\\edges.arrow": {
+      "sha256": "842b762c9427c794eaedd453178aa034727a5084850a91fdcc4d3fffe09f5b7e",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\brain-snapshot\\v0-original\\malecns_v1\\normalized\\edges.arrow": {
+      "sha256": "842b762c9427c794eaedd453178aa034727a5084850a91fdcc4d3fffe09f5b7e",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\brain-snapshot\\v0-original\\malecns_v1\\normalized\\neurons.feather": {
+      "sha256": "ad4d4ed9990a31c75069a8d714bc3410f74fad268fbdd009ab3eb1c9501b1e80",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\normalized\\neuron_ids.npy": {
+      "sha256": "ddfa789213c8c5066400c026b65c112c267781c2e3ab380a39dd437866e704d6",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\brain-snapshot\\v0-original\\malecns_v1\\normalized\\neuron_ids.npy": {
+      "sha256": "ddfa789213c8c5066400c026b65c112c267781c2e3ab380a39dd437866e704d6",
+      "historical_sha256_match": true
+    },
+    "D:\\fly\\brain-snapshot\\v0-original\\malecns_v1\\normalized\\report.json": {
+      "sha256": "3fdc08563a78c842771962ee9a8ae5a8fe674efe3b34277c1b18862ecb7e9d5a",
+      "historical_sha256_match": true
+    }
+  },
+  "worktrees": {
+    "main": {
+      "head": "f5dd96bb38b3b765db50ee836e47cf2656fd11e5",
+      "matches_before": true,
+      "status_count": 320
+    },
+    "runtime": {
+      "head": "71ecf53d78eaffaf1a57ed7b0ccf5d458abc9f33",
+      "matches_before": true,
+      "status_count": 893
+    },
+    "upstream": {
+      "head": "71ecf53d78eaffaf1a57ed7b0ccf5d458abc9f33",
+      "matches_before": true,
+      "status_count": 0
+    }
+  },
+  "source_hashes": {
+    "D:\\fly\\doomfly\\doom\\engine.py": {
+      "sha256": "f6c13b29b5b8407eb4b0720f80f752e28c303f8734f2d78f3cafd84594bef1d3",
+      "historical_match": true
+    },
+    "D:\\fly\\doomfly\\doom\\game.py": {
+      "sha256": "3e4262b44d1caa0d6d37023771a7bf5d7127cc76bc20e699cf01560b6d0ae17a",
+      "historical_match": true
+    },
+    "D:\\fly\\doomfly\\doom\\prepare.py": {
+      "sha256": "863c0c2cf8b9d407ba0b0eb0027bbc8d8a530f9fd9573ca25f1ddebc338b4bfe",
+      "historical_match": true
+    },
+    "D:\\doom\\code\\live\\loop.py": {
+      "sha256": "4db5f075a9ced4da0998898272d89c92c64bfb87c6587c9ae5d8a00a259f4683",
+      "historical_match": true
+    },
+    "D:\\doom\\code\\live\\brain.py": {
+      "sha256": "cc4f8671d6891b0057cbd589ad35b05c934b6aaab6471400f4c1eef3e60f29d7",
+      "historical_match": true
+    },
+    "D:\\doom\\code\\live\\retina.py": {
+      "sha256": "eed1ade5db57fccabfda4bd41758f549619ee57c659480e295233b01a2fac36b",
+      "historical_match": true
+    },
+    "D:\\doom\\code\\live\\discover_readout.py": {
+      "sha256": "70ee6238aa60680aff1cb88a9681001f76ff1f89e6df2ecf18f2093f9dbc3b23",
+      "historical_match": true
+    },
+    "D:\\doom\\code\\live\\readout.py": {
+      "sha256": "4cd6dd7baa3189f8795fc21ae203df54348d468a4de1d1d5f53dc82eccf6c1b0",
+      "historical_match": true
+    },
+    "D:\\doom\\code\\live\\visual_control.py": {
+      "sha256": "fcbbf85ca64946e5bbd1586468cee36a4c686c6318c2adaf2b4ca398ee7a772d",
+      "historical_match": true
+    }
+  },
+  "statuses": {
+    "oracle": "PASS",
+    "factorial_short": "PASS",
+    "mapping": "PASS",
+    "replay_technical": "UNVERIFIED",
+    "factorial_first": "FAILED (360 s wall timer)",
+    "production_change": "isolated copies only"
+  },
+  "resources": {
+    "oracle": {
+      "allowed": true,
+      "stop_requested": false,
+      "started_at_utc": "2026-11-30T10:40:22.953940+00:00",
+      "finished_at_utc": "2026-11-30T10:41:12.514440+00:00",
+      "peak_tree_rss_bytes": 210026496,
+      "peak_tree_private_commit_bytes": 173424640,
+      "min_ram_available_bytes": 8390942720,
+      "min_commit_available_bytes": 9894219776,
+      "sample_count": 24
+    },
+    "factorial": {
+      "allowed": true,
+      "stop_requested": false,
+      "started_at_utc": "2026-11-30T10:42:40.914988+00:00",
+      "finished_at_utc": "2026-11-30T10:48:41.433495+00:00",
+      "peak_tree_rss_bytes": 596262912,
+      "peak_tree_private_commit_bytes": 559554560,
+      "min_ram_available_bytes": 7998939136,
+      "min_commit_available_bytes": 9464709120,
+      "sample_count": 125
+    },
+    "factorial_short": {
+      "allowed": true,
+      "stop_requested": false,
+      "started_at_utc": "2026-11-30T10:49:05.133446+00:00",
+      "finished_at_utc": "2026-11-30T10:51:45.180216+00:00",
+      "peak_tree_rss_bytes": 624869376,
+      "peak_tree_private_commit_bytes": 587882496,
+      "min_ram_available_bytes": 7969820672,
+      "min_commit_available_bytes": 9396621312,
+      "sample_count": 52
+    },
+    "mapping": {
+      "allowed": true,
+      "stop_requested": false,
+      "started_at_utc": "2026-11-30T10:48:50.613788+00:00",
+      "finished_at_utc": "2026-11-30T10:48:55.752144+00:00",
+      "peak_tree_rss_bytes": 360951808,
+      "peak_tree_private_commit_bytes": 348786688,
+      "min_ram_available_bytes": 8310304768,
+      "min_commit_available_bytes": 9726947328,
+      "sample_count": 4
+    },
+    "replay": {
+      "allowed": true,
+      "stop_requested": true,
+      "started_at_utc": "2026-11-30T10:53:51.543448+00:00",
+      "finished_at_utc": "2026-11-30T10:54:05.166525+00:00",
+      "peak_tree_rss_bytes": 379080704,
+      "peak_tree_private_commit_bytes": 356687872,
+      "min_ram_available_bytes": 8426221568,
+      "min_commit_available_bytes": 9699803136,
+      "sample_count": 8
+    }
+  },
+  "config": {
+    "arm_fixes": {
+      "A": [],
+      "B": [
+        "gain"
+      ],
+      "C": [
+        "wakeup"
+      ],
+      "D": [
+        "gain",
+        "wakeup"
+      ]
+    },
+    "frame_ms": 100,
+    "dt_ms": 0.1,
+    "warm_black_frames": 3,
+    "measurement_frames": 8,
+    "retina_gain": 20,
+    "lamina_bias_mv_equivalent": 12,
+    "game_seed": 41027,
+    "mapping_seed": 42031,
+    "shuffle_seed": 42043,
+    "column_split_pair_counts": {
+      "calibration": 2,
+      "validation": 2,
+      "heldout": 4
+    },
+    "resource_budgets": {
+      "oracle": [
+        0.5,
+        0.75,
+        180
+      ],
+      "factorial": [
+        1.5,
+        2.0,
+        360
+      ],
+      "factorial_short": [
+        1.5,
+        2.0,
+        360
+      ],
+      "mapping": [
+        1.5,
+        2.0,
+        90
+      ],
+      "replay": [
+        1.5,
+        2.0,
+        900
+      ]
+    },
+    "oracle_atol_mv": 0.002,
+    "replay_minimum_increment_mv": 0.2,
+    "replay_alignment_lags_ms": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150
+    ],
+    "architecture": "read-only production graph, CPU Numba, Brian2 full micrograph"
+  },
+  "clock_timezone": "Asia/Shanghai",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "dependencies": {
+    "numpy": "1.26.4",
+    "numba": "0.61.2",
+    "brian2": "2.5.1",
+    "vizdoom": "1.3.0",
+    "pyarrow": "20.0.0"
+  },
+  "wall_scope": "same inherited resource guard; distinct explicit wall caps per diagnostic job",
+  "reporting_unit": "Micrograph or paired bilateral column, two spatial blocks at holdout",
+  "replay_interpretation": "Comparable offered background; accepted load depends on refractory state",
+  "artifacts_sha256": {
+    "arm_A.patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "arm_B.patch": "71394bf1cc592d650f10b8714635f07acf18576db771975f725d49e23659ac0f",
+    "arm_C.patch": "65b9c5a1444fde882b0a17e041516d0470abcd207ac19b45940913dc625b35d1",
+    "arm_D.patch": "04dc6d8cf9a89e4ab3d0d7cf30af9f5a8e7314f720fb6cf71058e91e22813ab1",
+    "baseline_verification.log": "3679b2b94648e6c403981c4f9bd70ac3c0de75db7e464177a7bb5b8dbb97e295",
+    "column_mapping.json": "fd7da500d9164a89dba1a73f3f21d11a6c6162f3c33387b02b13dd22a203e7ca",
+    "column_mapping.py": "4c12b821eff0eb3c28cfec2bf9109a35d40b820048254a6bfa2aee7310712ed5",
+    "column_mapping_audit.md": "f551f5250ec97499044d2b8dd9baf1779631e0c220a6dfbe5bc32e64a7714780",
+    "column_replay.py": "49a130073538c9ab54661b5b07509012be1b4da055891b5ec7975713ce44eaab",
+    "commands.txt": "3461fd6277b48c4f5bb80e726908871450ec9f07cec07ba9bc63f5a0b71b55a1",
+    "config.json": "4a609ba1ceca85ca73663696f2a3f00e6228ec04d27113576205f33616034761",
+    "factorial.log": "59680831626aee43424f742e77f8f30cd5d678d3e26e0fd5ec838e6731705a7f",
+    "factorial.py": "7bd6eb0f24e7c77524cfa814c9de54a59aa483ec7df955b02ef5006ad35734b2",
+    "factorial_attempt1_results.csv": "57e78d928c01a0fee73e5b7c8e6bac6e33525ffc6a3b74be10ab690ae8a6e421",
+    "factorial_gate.json": "0c8bf20806379bd30071ec1f46f02688ec5fdbc29ea682095e032464f745f4c4",
+    "factorial_resource_trace.json": "3f68c9bced0d116648c9bfa5c7e9132eb14e15fb288de29d1d36ca3260afa935",
+    "factorial_results.csv": "613342d73e8d3ac66c329107220e1c2bee07016ddfa14c8d40cd5af1b0a7608e",
+    "factorial_short.log": "86cd672274ad354727c6c132ee61609fecd5b4070ef9752ba33be81a9acb73ea",
+    "factorial_short.py": "c92d0c375b30b343f21e954b5b25b1a9ba6f8882b2b08bc372d2559f5c2ec0d7",
+    "factorial_short_gate.json": "73818001e40779c39e367cea5e2afb7fc7a9fded23ab6b8b0723b15b675f1a23",
+    "factorial_short_plan.md": "48750ec7415836eb51c586a3d84938dd53db0117859a88f0e6826e37bf5a8145",
+    "factorial_short_resource_trace.json": "e72bbc43966bbfe35be374ae45fbebc00c7808cc1332767d235dce93dad18faa",
+    "factorial_summary.json": "e95c60b445425eafacf3a9e6fdc44bd8cb11d795faf05aeba1289fd7d119b47f",
+    "guard.py": "3f14255be92d70d411ac25447ac3ca2f05d11c54a700085a46de4bcbf8057269",
+    "L3-F_PROTOCOL.md": "6f9f4293844fc958d7d17237cfe1bf827767b2a5eed378513c91f5c08755ec0e",
+    "legacy_resources.py": "2c1315317270c41da6a3b341c0df158e125a4221640baabb763c910c9f18d58b",
+    "main-before.txt": "db32b8f0d79542812faae6a91817bc3e550e11e366d776f7d4c61dc69e840b9d",
+    "make_manifest.py": "e4865f8eff5dacfc66b776b6c790c144d70a015a50bdb0a6797809b0db64c509",
+    "mapping.log": "19547b47d1fcf641688aa4244c26179731b5c90366c7130bc8a1a1cdee79ec33",
+    "mapping_gate.json": "408d837416bac773bc9830abb44e7ebac18513eeab8c36a617926a1b4ecfde5b",
+    "mapping_resource_trace.json": "1cb33cfd6ef7034dc2703d6aa13914cb85416d0b0057d072d350817d265f4a16",
+    "NEXT_DECISION.md": "5e8e57b85e2a3dc07a70250b40bd9ee2b0eed9a0f0f844b812561952c7901975",
+    "oracle.log": "014ea935a4dc8e69e7933a19456ebf4225d9037a93c5dd2a6812122744e4af9f",
+    "oracle_gate.json": "6521c0efe87b1fe267b59b356655cd69019e895903916bb68653a57328173b80",
+    "oracle_regression.json": "2ecbd13d7c80b3207482a6c0316f7e1c0043a9698dbed9a38b4d0248277f9dfe",
+    "oracle_regression.py": "afd71cb05ccf125e5a526e01d9cae12b64df3e66ef74d7cbb09e3adabd26a3db",
+    "oracle_resource_trace.json": "89b37fdbf17e94a150605aca0cc4de927329425537edf4e88885333242d3867b",
+    "oracle_trace.csv": "a9dca3d2bfcb3a2bc926db54b40e57e74940929aee545439de6df4ce8aae56a0",
+    "PATCH_REGRESSION.md": "d54921fe771bbb3e6c6357840a6bd54c4dfecfc8dedf09695f740cd6995b1c57",
+    "prepare_copies.py": "9111726cf230b2e40097acf4a2e057536b14cc9fbfd2da0d0662169f37851cb4",
+    "regression_plan.md": "441daedd6b6525ea4109b91a460a77f291879e8b0db9d163ede9a81debc21ace",
+    "replay.log": "76018b7e1d1d1907842cae1c3ae6890633c16157061af163c83275026dc02252",
+    "replay_gate.json": "6233254f599964ad36ce94b1212c18fc45e165aff198a71913e29948280f08a8",
+    "replay_postprocess_attempt_partial.csv": "4593645696df9b922812cf172af5c5aa4ad2566c6d62c504d8d130457a0f7dfb",
+    "replay_postprocess_attempt_partial.json": "61c09df78284ac1fa734482733e4d916e975fce21de363e08ebe54d2394234a9",
+    "replay_protocol.md": "58ac92e96c7f0aaeacfa3e393819d63abe633bbd734e24b465d2c1408c8a4976",
+    "replay_resource_trace.json": "95d05a9f0ae6aab1b71f8813ca501611819011f0a53afe7bcf34288876e6e01f",
+    "replay_results.csv": "4593645696df9b922812cf172af5c5aa4ad2566c6d62c504d8d130457a0f7dfb",
+    "replay_summary.json": "9b4c2dfb8531cc49cb83d17a3b15077f876238a474e5466c66e3fabcd70e0ff4",
+    "replay_summary.log": "c0c06942e7b2a790bd43c9368040d5022a818563b2b8c1a2eb2ded4616c83ccc",
+    "replay_summary_final.log": "52ce2756837e8270061ce3371fbd676e46c66df570ed502a0e0af031468f236d",
+    "replay_summary_repaired.log": "c61e6ca86564e608ff29e060004635cb68077c19b6f83e02f56d16565a6bc35d",
+    "replay_verdict.md": "9f3a7b21f3f93949d20c92928db360566ff0eb8b082cf77c4f3ccdb385ac1dca",
+    "runtime-before.txt": "d4458686bf4363108f6f8672293c25a5acf083e995a212dc9bb1e215c7e3ee06",
+    "summarize_stopped_replay.py": "29f2373a46bdc53517bf6da72a14d082c9e5d9329b5308945a2e4f8518f30b43",
+    "verification.log": "746c1f42e5c10f6734173039de9cf5743f6200f2f6d90c48ec52800e6ebdc586",
+    "verify_run.py": "81a4f79dfeb1dff7727d07b509d5e07d1e899b8fe1fe4933843c71d804eb4eb0",
+    "_vizdoom.ini": "cb2ae44838f500eac075d319b597732f59d801c38fd0901c38b35369f27e3923",
+    "copies\\arm_A\\live\\brain.py": "cc4f8671d6891b0057cbd589ad35b05c934b6aaab6471400f4c1eef3e60f29d7",
+    "copies\\arm_A\\live\\loop.py": "4db5f075a9ced4da0998898272d89c92c64bfb87c6587c9ae5d8a00a259f4683",
+    "copies\\arm_A\\live\\readout.py": "4cd6dd7baa3189f8795fc21ae203df54348d468a4de1d1d5f53dc82eccf6c1b0",
+    "copies\\arm_A\\live\\retina.py": "eed1ade5db57fccabfda4bd41758f549619ee57c659480e295233b01a2fac36b",
+    "copies\\arm_A\\live\\vnc_cpg.py": "ffa25137da0ebfe49fefd40f0b108651d842923a2ec8dd1e2d46a73a382f35c5",
+    "copies\\arm_A\\live\\__init__.py": "26ba75dad952aa36e32db031618d5b94735381c2b7a6aa10b6345b83819d43f0",
+    "copies\\arm_B\\live\\brain.py": "cc4f8671d6891b0057cbd589ad35b05c934b6aaab6471400f4c1eef3e60f29d7",
+    "copies\\arm_B\\live\\loop.py": "85d0ef125f4e1e2820a60014d254be0447cf1b7eb0000c5ed9fb0f288957f242",
+    "copies\\arm_B\\live\\readout.py": "4cd6dd7baa3189f8795fc21ae203df54348d468a4de1d1d5f53dc82eccf6c1b0",
+    "copies\\arm_B\\live\\retina.py": "eed1ade5db57fccabfda4bd41758f549619ee57c659480e295233b01a2fac36b",
+    "copies\\arm_B\\live\\vnc_cpg.py": "ffa25137da0ebfe49fefd40f0b108651d842923a2ec8dd1e2d46a73a382f35c5",
+    "copies\\arm_B\\live\\__init__.py": "26ba75dad952aa36e32db031618d5b94735381c2b7a6aa10b6345b83819d43f0",
+    "copies\\arm_C\\live\\brain.py": "c6eff98c2abad6d3674d64486cbb70eb8d965aad4e7397823bdbd7372e987f6e",
+    "copies\\arm_C\\live\\loop.py": "4db5f075a9ced4da0998898272d89c92c64bfb87c6587c9ae5d8a00a259f4683",
+    "copies\\arm_C\\live\\readout.py": "4cd6dd7baa3189f8795fc21ae203df54348d468a4de1d1d5f53dc82eccf6c1b0",
+    "copies\\arm_C\\live\\retina.py": "eed1ade5db57fccabfda4bd41758f549619ee57c659480e295233b01a2fac36b",
+    "copies\\arm_C\\live\\vnc_cpg.py": "ffa25137da0ebfe49fefd40f0b108651d842923a2ec8dd1e2d46a73a382f35c5",
+    "copies\\arm_C\\live\\__init__.py": "26ba75dad952aa36e32db031618d5b94735381c2b7a6aa10b6345b83819d43f0",
+    "copies\\arm_D\\live\\brain.py": "c6eff98c2abad6d3674d64486cbb70eb8d965aad4e7397823bdbd7372e987f6e",
+    "copies\\arm_D\\live\\loop.py": "85d0ef125f4e1e2820a60014d254be0447cf1b7eb0000c5ed9fb0f288957f242",
+    "copies\\arm_D\\live\\readout.py": "4cd6dd7baa3189f8795fc21ae203df54348d468a4de1d1d5f53dc82eccf6c1b0",
+    "copies\\arm_D\\live\\retina.py": "eed1ade5db57fccabfda4bd41758f549619ee57c659480e295233b01a2fac36b",
+    "copies\\arm_D\\live\\vnc_cpg.py": "ffa25137da0ebfe49fefd40f0b108651d842923a2ec8dd1e2d46a73a382f35c5",
+    "copies\\arm_D\\live\\__init__.py": "26ba75dad952aa36e32db031618d5b94735381c2b7a6aa10b6345b83819d43f0",
+    "factorial_raw\\A_archive_bright.npz": "1f4524f0795d589422ac61c369763e4cfc2f9a84ee5dab07f352a40cf19f61e3",
+    "factorial_raw\\A_black.npz": "70c260c2644febe5d8f2375a32fe77b2c67ca5d6f53718d1daa091989abf0dbf",
+    "factorial_raw\\A_closed_loop.npz": "bd43c01f36da67c57cdc599ddcd9d78d0a7693acbc1976202061812a1799c5cf",
+    "factorial_raw\\A_gray.npz": "e4e49700375d6063a1f0fec2e07d374df8de172a05090df458c010d2800e5951",
+    "factorial_raw\\A_left.npz": "4e5ed5bc228f048e32b349852f4e53bda0e58a300293fdecc2399dd87565c9da",
+    "factorial_raw\\A_pulse.npz": "70c260c2644febe5d8f2375a32fe77b2c67ca5d6f53718d1daa091989abf0dbf",
+    "factorial_raw\\A_right.npz": "6fe558cf1fe4d556ac02a9f3ee91ff96d3fb25a7e01036978bab23a60ca1ce05",
+    "factorial_raw\\B_black.npz": "e0627bc9024ecb9c88981ea983ab83bb2d11e214738bd8325562874fb4e2682d",
+    "factorial_raw\\B_closed_loop.npz": "acbc1d874241d3736bc469a91ea281533cb4a0ad5773dd78d07775105c7b0e3a",
+    "factorial_raw\\B_gray.npz": "9a1135753e095d20935d179343068c164faa6638efadd75b4ff2dfc0ff699dd0",
+    "factorial_raw\\B_left.npz": "89c5bcb2f00a5bcb111501e82029dddcde6f88f511984364f7db9897a8a0c91f",
+    "factorial_raw\\B_right.npz": "ac7b74c8c23aeabb05c81863c3535ace944adf54737cf7a7cb25a867d86f9c1f",
+    "factorial_short_raw\\factorial_raw\\B_archive_bright.npz": "f31e37415cf46404e56bc536b63ae3d1343b6f68e1ca8736f3fad04b241829f3",
+    "factorial_short_raw\\factorial_raw\\B_pulse.npz": "12c233a8d68a3c036db10353a0d4ac9e48429b08bfa3676405f445f313ff73f8",
+    "factorial_short_raw\\factorial_raw\\C_black.npz": "dfe7f5a3ab1e201b015d9977ea0d371c163e663d7ae558aba4310d03bb4f51ce",
+    "factorial_short_raw\\factorial_raw\\C_closed_loop.npz": "bd43c01f36da67c57cdc599ddcd9d78d0a7693acbc1976202061812a1799c5cf",
+    "factorial_short_raw\\factorial_raw\\C_gray.npz": "b1d6e2af05c429e792f7caa1a7786f1fef7df52877fdb62c88f55b1c91b1707e",
+    "factorial_short_raw\\factorial_raw\\C_left.npz": "7d75a5adc8adfac8d3dfc0cc1ec012ca995c715554681f57bef75b3e775354bc",
+    "factorial_short_raw\\factorial_raw\\C_pulse.npz": "dfe7f5a3ab1e201b015d9977ea0d371c163e663d7ae558aba4310d03bb4f51ce",
+    "factorial_short_raw\\factorial_raw\\C_right.npz": "79b0029b9514457661ea1f19b37857ec073f1df566275774195ee564cb372ff2",
+    "factorial_short_raw\\factorial_raw\\D_black.npz": "12c233a8d68a3c036db10353a0d4ac9e48429b08bfa3676405f445f313ff73f8",
+    "factorial_short_raw\\factorial_raw\\D_closed_loop.npz": "acbc1d874241d3736bc469a91ea281533cb4a0ad5773dd78d07775105c7b0e3a",
+    "factorial_short_raw\\factorial_raw\\D_gray.npz": "c3105dec9c2dbd498f476aa66743c7680f6ddccffb8758c058e0fda8f3a9889d",
+    "factorial_short_raw\\factorial_raw\\D_left.npz": "b52e9a2a35d3cbe79b708d8bba065f02dfe4e3c99c33cb5968d792a157b5abe8",
+    "factorial_short_raw\\factorial_raw\\D_pulse.npz": "12c233a8d68a3c036db10353a0d4ac9e48429b08bfa3676405f445f313ff73f8",
+    "factorial_short_raw\\factorial_raw\\D_right.npz": "138b8026aa6a7498b8fbbdc1c85922ded93e2a64e39866baa10a6e7f469fdddf",
+    "factorial_short_raw\\loop_logs\\C_closed_loop.csv": "d2da8101da9bac64a880976c239d2d0016cf13653fd5166fd81417806892108d",
+    "factorial_short_raw\\loop_logs\\D_closed_loop.csv": "eadb7729c3d2b58f23957b246fca21ea5de2ca0cd525e7c859b795f81fc69bfd",
+    "loop_logs\\A_archive_bright.csv": "c56f4c75f80c719032edd8036ee7efbd8b79de87cbe8535036feaf55e027c09d",
+    "loop_logs\\A_black.csv": "b623cf5905b684afdedd634701e5567c26de2b2e755d793efa35a9728c8392c4",
+    "loop_logs\\A_closed_loop.csv": "d2da8101da9bac64a880976c239d2d0016cf13653fd5166fd81417806892108d",
+    "loop_logs\\A_gray.csv": "b623cf5905b684afdedd634701e5567c26de2b2e755d793efa35a9728c8392c4",
+    "loop_logs\\A_left.csv": "b623cf5905b684afdedd634701e5567c26de2b2e755d793efa35a9728c8392c4",
+    "loop_logs\\A_pulse.csv": "b623cf5905b684afdedd634701e5567c26de2b2e755d793efa35a9728c8392c4",
+    "loop_logs\\A_right.csv": "b623cf5905b684afdedd634701e5567c26de2b2e755d793efa35a9728c8392c4",
+    "loop_logs\\B_black.csv": "b623cf5905b684afdedd634701e5567c26de2b2e755d793efa35a9728c8392c4",
+    "loop_logs\\B_closed_loop.csv": "eadb7729c3d2b58f23957b246fca21ea5de2ca0cd525e7c859b795f81fc69bfd",
+    "loop_logs\\B_gray.csv": "32a50b04952101f8fd692570a4e44dc3659e6d8f73f18c2ed980252657faf0ae",
+    "loop_logs\\B_left.csv": "1b59b01d57857480a06ff7b041745e206a41c6f3a1059f6f0f9bdcd354f35368",
+    "loop_logs\\B_pulse.csv": "ce51875338a187605f7d2823bc8b6d6c5758d43c6a90b1a72b7e132d28a404e7",
+    "loop_logs\\B_right.csv": "426e9f8e032e3312c93109163a7a7342a3334e4b9559f78c07654ebaaca9b717",
+    "numba_cache\\2026-11-30-column-replay_94b2119cf476bbc318844559d7532f05384fab34\\column_replay.integrate_offered-60.py311.1.nbc": "81ad00e9aec1fa75a2a8991f6629f59cdbfa93e98f0595b846c7f2a2b75ba20f",
+    "numba_cache\\2026-11-30-column-replay_94b2119cf476bbc318844559d7532f05384fab34\\column_replay.integrate_offered-60.py311.nbi": "bef697f6ee5ccb102bc2040d9e2e4d61722f9509bb788b130724c90e6a1b988a",
+    "numba_cache\\2026-11-30-column-replay_94b2119cf476bbc318844559d7532f05384fab34\\column_replay.record_advance-25.py311.1.nbc": "2bb4dda816b5ed2510e177b686fd24818cb754c21c2848e263e43fad9a0e7ead",
+    "numba_cache\\2026-11-30-column-replay_94b2119cf476bbc318844559d7532f05384fab34\\column_replay.record_advance-25.py311.nbi": "1e3e7dfe4478b3d7e1d4b9561e3f2f0f8ab9e434b86d40ab9b70459b6cfe0835",
+    "numba_cache\\doom_b6329138b1d6abfd49f1cb204d1372be05201829\\engine.advance-13.py311.1.nbc": "6b68e4c3ffe60533805ea00a1c61e039331fe2cdc2df9b9845d67b3f058be951",
+    "numba_cache\\doom_b6329138b1d6abfd49f1cb204d1372be05201829\\engine.advance-13.py311.2.nbc": "ba9dea57293524d8e4e34fbdedeb6d30b2cfa40086655abfb5b751db099cee9b",
+    "numba_cache\\doom_b6329138b1d6abfd49f1cb204d1372be05201829\\engine.advance-13.py311.nbi": "3249359168494b03eccb678789a5a7bf2c9830d50e3cc7eee5634558f94d8f53",
+    "oracle_graphs\\coincident_refractory.npz": "b401757894826514bd88089dad245d92f62d0ce9fc1636721e350277eba8784d",
+    "oracle_graphs\\exc_event.npz": "e8b18759cdbcdaa3e55cf16bbdbfc4b8d2342126efc5857547fba087ab5011d4",
+    "oracle_graphs\\heldout20_41083.npz": "4fc1e10443632e01661962be48e65b27911dfb2c4e9bfad060a2ed19585c6964",
+    "oracle_graphs\\heldout20_41093.npz": "6f8e213138eb58309935c62c9e6d27e90714df3096dc1c77b3e4dcf27e2887dc",
+    "oracle_graphs\\heldout20_41103.npz": "3ebb65076d6466fb8a69bc228492ff37fef53ff12a4f69c8fc588e765a7f8f92",
+    "oracle_graphs\\inactive_subthreshold.npz": "e2e7b93fce82779c14e9a6f4462e1e9c772e0746e3c09e28c7d2d400eda2cdbd",
+    "oracle_graphs\\inactive_suprathreshold.npz": "e2e7b93fce82779c14e9a6f4462e1e9c772e0746e3c09e28c7d2d400eda2cdbd",
+    "oracle_graphs\\inh_event.npz": "c270ffc06c57badefb24d0a465b2fb18eed9156579ccc5424041a07e9dadc5ac",
+    "oracle_graphs\\initial_synaptic_state.npz": "e2e7b93fce82779c14e9a6f4462e1e9c772e0746e3c09e28c7d2d400eda2cdbd",
+    "oracle_graphs\\initial_voltage.npz": "e2e7b93fce82779c14e9a6f4462e1e9c772e0746e3c09e28c7d2d400eda2cdbd",
+    "oracle_graphs\\late_drive.npz": "e2e7b93fce82779c14e9a6f4462e1e9c772e0746e3c09e28c7d2d400eda2cdbd",
+    "oracle_graphs\\mixed20.npz": "30bb839309e66c734383b7f141a7bbaafd6982213c7d3471e0b933ec6840ea95",
+    "oracle_graphs\\negative_release_restart.npz": "e2e7b93fce82779c14e9a6f4462e1e9c772e0746e3c09e28c7d2d400eda2cdbd",
+    "oracle_graphs\\rest.npz": "e2e7b93fce82779c14e9a6f4462e1e9c772e0746e3c09e28c7d2d400eda2cdbd",
+    "oracle_graphs\\restart_after_idle.npz": "67e9b7a3ba23ae01656d241e0a92bb534cda5a23160a566d0a219092ee230c83",
+    "oracle_graphs\\simultaneous_ei.npz": "9fa5343bc16ef1e99c37bec4e9d8cf6680903e90f0bb51854999b3138b172159",
+    "replay_attempt1\\replay.log": "48950ea215807ca7e23664dddaaa66098bc8abd88a679d19a8b4d443e1d40cde",
+    "replay_attempt1\\replay_gate.json": "455880cc0e86dfda4a1dde7a0ce75be3604a4208a2a6e41c6a5c3526670e846d",
+    "replay_attempt1\\replay_resource_trace.json": "443131014a92bf5d386744e3eea988ce17d0a1d932abaff2677521c6bc911780",
+    "replay_attempt1\\replay_summary.json": "a5e7f039e73ae09cc8eb2a21df145b9e6ec78d979a7c36773f2c10d99ebebe86",
+    "replay_attempt1\\replay_raw\\columns.json": "84c209554c4f63fbfb6121f96dfd5ab5226c53afefde79f256ff377a0afac56d",
+    "replay_attempt1\\replay_raw\\input_layout.npz": "7d54fe52b152edc3fc47eec564e89e43f59a461ff2111afb2acb108e6908fdc0",
+    "replay_attempt1\\replay_raw\\instrument_E.npz": "c0ef3dd9bae9058b536fe7f3fc2abb9a6d950f37b325aba1953f7bcee36d4ab2",
+    "replay_attempt1\\replay_raw\\static_gray_capture.npz": "4ceab4cf555023c3605f0046504f0e678e3c3e592ab533d90078478e70924c80",
+    "replay_raw\\instrument_E.npz": "c0ef3dd9bae9058b536fe7f3fc2abb9a6d950f37b325aba1953f7bcee36d4ab2"
+  }
+}

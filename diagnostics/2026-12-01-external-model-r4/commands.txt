@@ -1,0 +1,42 @@
+@echo off
+REM ===== R4 实际执行命令（PowerShell，Git 不在 PATH） =====
+REM 0 资源
+Get-PSDrive D
+Get-CimInstance Win32_OperatingSystem | Select-Object TotalVisibleMemorySize,FreePhysicalMemory
+Get-CimInstance Win32_Processor | Select-Object Name,NumberOfCores,NumberOfLogicalProcessors
+Get-CimInstance Win32_VideoController | Select-Object Name,AdapterRAM
+python --version
+D:\Git\cmd\git.exe --version
+
+REM 1 下载（先清代理，全局代理 127.0.0.1:7897 已失效）
+$env:HTTP_PROXY=""; $env:HTTPS_PROXY=""; $env:ALL_PROXY=""
+Set-Location D:\doom\diagnostics
+New-Item -ItemType Directory -Force -Path .\2026-12-01-external-model-r4 | Out-Null
+Set-Location .\2026-12-01-external-model-r4
+D:\Git\cmd\git.exe -c http.proxy= -c https.proxy= clone --depth 1 https://github.com/fsantibanezleal/CAOS_FlyCNS.git
+Set-Location CAOS_FlyCNS
+D:\Git\cmd\git.exe rev-parse HEAD
+D:\Git\cmd\git.exe status --short
+
+REM 2 独立环境
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip --version
+.\.venv\Scripts\python.exe -m pip install -e ".[dev,release]"
+.\.venv\Scripts\python.exe -m pip install pillow vizdoom
+.\.venv\Scripts\python.exe -m pip freeze
+.\.venv\Scripts\python.exe -m pip check
+
+REM 3 官方测试
+.\.venv\Scripts\python.exe -m pytest --collect-only -q
+.\.venv\Scripts\python.exe -m pytest tests/test_graded.py tests/test_flyvis_ensemble.py -q
+.\.venv\Scripts\python.exe -m pytest tests/test_graded_parity.py -q
+
+REM 4 构图与视叶
+Set-Location ..
+.\.venv\Scripts\python.exe build_lite_graph.py
+.\.venv\Scripts\python.exe build_optic_lobe.py
+.\.venv\Scripts\python.exe run_graded_visual.py
+.\.venv\Scripts\python.exe run_hybrid.py --frames 60 --bridge-gain 100
+.\.venv\Scripts\python.exe offline_target_test.py
+.\.venv\Scripts\python.exe doom_caos_loop.py --policy neural --target-deg 18.4
+.\.venv\Scripts\python.exe doom_caos_loop.py --policy centroid --target-deg 18.4

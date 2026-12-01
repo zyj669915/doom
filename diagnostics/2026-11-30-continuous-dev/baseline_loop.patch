@@ -1,0 +1,11 @@
+--- a/code/live/loop.py
++++ b/code/live/loop.py
+@@ -129,7 +129,7 @@
+                 if idx:
+                     brain.add_stim(idx, cur)
+             counts, _ = brain.step(resp, neural_ms, retina_gain=retina_gain,
+-                                   retina_gain_vec=retina.rgain)
++                                   retina_gain_vec=retina_gain * retina.rgain)
+             action = readout.decode(counts, neural_ms / 1000.0)
+             obs = game.observation()
+             game.act(action)

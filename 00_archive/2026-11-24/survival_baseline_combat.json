@@ -1,0 +1,125 @@
+{
+  "arms": [
+    "zero",
+    "random",
+    "injected"
+  ],
+  "max_ticks": 400,
+  "neural_ms": 100.0,
+  "scenario": "combat_survival",
+  "results": {
+    "zero": [
+      {
+        "episode": 0,
+        "survive_ticks": 182,
+        "kills": 0,
+        "spikes": 0,
+        "wall_s": 88.8
+      },
+      {
+        "episode": 1,
+        "survive_ticks": 182,
+        "kills": 0,
+        "spikes": 0,
+        "wall_s": 80.9
+      },
+      {
+        "episode": 2,
+        "survive_ticks": 182,
+        "kills": 0,
+        "spikes": 0,
+        "wall_s": 82.2
+      }
+    ],
+    "random": [
+      {
+        "episode": 0,
+        "survive_ticks": 191,
+        "kills": 0,
+        "spikes": 5105120,
+        "wall_s": 85.7
+      },
+      {
+        "episode": 1,
+        "survive_ticks": 315,
+        "kills": 0,
+        "spikes": 8420578,
+        "wall_s": 139.1
+      },
+      {
+        "episode": 2,
+        "survive_ticks": 271,
+        "kills": 2,
+        "spikes": 7244688,
+        "wall_s": 120.8
+      }
+    ],
+    "injected": [
+      {
+        "episode": 0,
+        "survive_ticks": 400,
+        "kills": 2,
+        "spikes": 55005009,
+        "wall_s": 384.7
+      },
+      {
+        "episode": 1,
+        "survive_ticks": 400,
+        "kills": 2,
+        "spikes": 55005009,
+        "wall_s": 386.1
+      },
+      {
+        "episode": 2,
+        "survive_ticks": 400,
+        "kills": 2,
+        "spikes": 55005009,
+        "wall_s": 386.9
+      }
+    ]
+  },
+  "summary": {
+    "zero": {
+      "mean_survive_ticks": 182.0,
+      "mean_kills": 0.0,
+      "survive_list": [
+        182,
+        182,
+        182
+      ],
+      "kills_list": [
+        0,
+        0,
+        0
+      ]
+    },
+    "random": {
+      "mean_survive_ticks": 259.0,
+      "mean_kills": 0.67,
+      "survive_list": [
+        191,
+        315,
+        271
+      ],
+      "kills_list": [
+        0,
+        0,
+        2
+      ]
+    },
+    "injected": {
+      "mean_survive_ticks": 400.0,
+      "mean_kills": 2.0,
+      "survive_list": [
+        400,
+        400,
+        400
+      ],
+      "kills_list": [
+        2,
+        2,
+        2
+      ]
+    }
+  }
+}

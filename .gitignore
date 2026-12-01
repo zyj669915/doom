@@ -48,6 +48,18 @@ _vizdoom.ini
 # 实验循环的本地快日志（不入 git；正式记录在 docs/experiments.md）
 results.tsv
 
-# 自转循环产物：best 快照里的 checkpoint 与训练日志都是大文件，不入库
-best/
-logs/
+# R5 大型原始数据与编译产物（不入库）
+diagnostics/**/raw/
+diagnostics/**/compiled/
+diagnostics/**/CAOS_FlyCNS/
+diagnostics/**/.venv*/
+diagnostics/**/__pycache__/
+*.bin
+
+# 诊断大数据不入库
+diagnostics/**/*.csv
+diagnostics/**/*.npy
+diagnostics/**/*.npz
+diagnostics/**/*.feather
+diagnostics/**/*.bin
+diagnostics/**/*.wad

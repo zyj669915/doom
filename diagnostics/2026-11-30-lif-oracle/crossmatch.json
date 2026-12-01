@@ -1,0 +1,342 @@
+{
+  "R1-R6": {
+    "flywireType": {
+      "R1-6": 3377
+    },
+    "hemibrainType": {
+      "<missing>": 3377
+    },
+    "mancType": {
+      "<missing>": 3377
+    },
+    "dimorphism": {
+      "<missing>": 3377
+    },
+    "n": 3377,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "L1": {
+    "flywireType": {
+      "L1": 1776
+    },
+    "hemibrainType": {
+      "<missing>": 1776
+    },
+    "mancType": {
+      "<missing>": 1776
+    },
+    "dimorphism": {
+      "<missing>": 1776
+    },
+    "n": 1776,
+    "both_hex_coords": 1767,
+    "unique_hex_coords_both_eyes": 892
+  },
+  "L2": {
+    "flywireType": {
+      "L2": 1779
+    },
+    "hemibrainType": {
+      "<missing>": 1779
+    },
+    "mancType": {
+      "<missing>": 1779
+    },
+    "dimorphism": {
+      "<missing>": 1779
+    },
+    "n": 1779,
+    "both_hex_coords": 1767,
+    "unique_hex_coords_both_eyes": 892
+  },
+  "L3": {
+    "flywireType": {
+      "L3": 1772
+    },
+    "hemibrainType": {
+      "<missing>": 1772
+    },
+    "mancType": {
+      "<missing>": 1772
+    },
+    "dimorphism": {
+      "<missing>": 1772
+    },
+    "n": 1772,
+    "both_hex_coords": 892,
+    "unique_hex_coords_both_eyes": 892
+  },
+  "Mi1": {
+    "flywireType": {
+      "Mi1": 1773
+    },
+    "hemibrainType": {
+      "<missing>": 1773
+    },
+    "mancType": {
+      "<missing>": 1773
+    },
+    "dimorphism": {
+      "<missing>": 1773
+    },
+    "n": 1773,
+    "both_hex_coords": 1762,
+    "unique_hex_coords_both_eyes": 891
+  },
+  "Tm3": {
+    "flywireType": {
+      "Tm3": 2054
+    },
+    "hemibrainType": {
+      "<missing>": 2054
+    },
+    "mancType": {
+      "<missing>": 2054
+    },
+    "dimorphism": {
+      "<missing>": 2054
+    },
+    "n": 2054,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "T4a": {
+    "flywireType": {
+      "T4a": 1684
+    },
+    "hemibrainType": {
+      "<missing>": 1684
+    },
+    "mancType": {
+      "<missing>": 1684
+    },
+    "dimorphism": {
+      "<missing>": 1684
+    },
+    "n": 1684,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "T4b": {
+    "flywireType": {
+      "T4b": 1690
+    },
+    "hemibrainType": {
+      "<missing>": 1690
+    },
+    "mancType": {
+      "<missing>": 1690
+    },
+    "dimorphism": {
+      "<missing>": 1690
+    },
+    "n": 1690,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "T4c": {
+    "flywireType": {
+      "T4c": 1778
+    },
+    "hemibrainType": {
+      "<missing>": 1778
+    },
+    "mancType": {
+      "<missing>": 1778
+    },
+    "dimorphism": {
+      "<missing>": 1778
+    },
+    "n": 1778,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "T4d": {
+    "flywireType": {
+      "T4d": 1709
+    },
+    "hemibrainType": {
+      "<missing>": 1709
+    },
+    "mancType": {
+      "<missing>": 1709
+    },
+    "dimorphism": {
+      "<missing>": 1709
+    },
+    "n": 1709,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "T5a": {
+    "flywireType": {
+      "T5a": 1664
+    },
+    "hemibrainType": {
+      "<missing>": 1664
+    },
+    "mancType": {
+      "<missing>": 1664
+    },
+    "dimorphism": {
+      "<missing>": 1664
+    },
+    "n": 1664,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "T5b": {
+    "flywireType": {
+      "T5b": 1715
+    },
+    "hemibrainType": {
+      "<missing>": 1715
+    },
+    "mancType": {
+      "<missing>": 1715
+    },
+    "dimorphism": {
+      "<missing>": 1715
+    },
+    "n": 1715,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "T5c": {
+    "flywireType": {
+      "T5c": 1720
+    },
+    "hemibrainType": {
+      "<missing>": 1720
+    },
+    "mancType": {
+      "<missing>": 1720
+    },
+    "dimorphism": {
+      "<missing>": 1720
+    },
+    "n": 1720,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "T5d": {
+    "flywireType": {
+      "T5d": 1620
+    },
+    "hemibrainType": {
+      "<missing>": 1620
+    },
+    "mancType": {
+      "<missing>": 1620
+    },
+    "dimorphism": {
+      "<missing>": 1620
+    },
+    "n": 1620,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "DNa02": {
+    "flywireType": {
+      "DNa02": 2
+    },
+    "hemibrainType": {
+      "DNa02": 2
+    },
+    "mancType": {
+      "DNa02": 2
+    },
+    "dimorphism": {
+      "<missing>": 2
+    },
+    "n": 2,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "DNp20": {
+    "flywireType": {
+      "DNp20": 2
+    },
+    "hemibrainType": {
+      "DNp20": 2
+    },
+    "mancType": {
+      "DNp20": 2
+    },
+    "dimorphism": {
+      "<missing>": 2
+    },
+    "n": 2,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "DNpe017": {
+    "flywireType": {
+      "DNpe017": 2
+    },
+    "hemibrainType": {
+      "hb1406000196": 2
+    },
+    "mancType": {
+      "DNxn142": 2
+    },
+    "dimorphism": {
+      "potentially sexually dimorphic": 2
+    },
+    "n": 2,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "DNp09": {
+    "flywireType": {
+      "DNp09": 2
+    },
+    "hemibrainType": {
+      "DNp09": 2
+    },
+    "mancType": {
+      "DNp09": 2
+    },
+    "dimorphism": {
+      "<missing>": 2
+    },
+    "n": 2,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "MDN": {
+    "flywireType": {
+      "MDN": 4
+    },
+    "hemibrainType": {
+      "MDN": 4
+    },
+    "mancType": {
+      "MDN": 4
+    },
+    "dimorphism": {
+      "<missing>": 4
+    },
+    "n": 4,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  },
+  "MN9": {
+    "flywireType": {
+      "CB0701": 2
+    },
+    "hemibrainType": {
+      "<missing>": 2
+    },
+    "mancType": {
+      "<missing>": 2
+    },
+    "dimorphism": {
+      "<missing>": 2
+    },
+    "n": 2,
+    "both_hex_coords": 0,
+    "unique_hex_coords_both_eyes": 0
+  }
+}

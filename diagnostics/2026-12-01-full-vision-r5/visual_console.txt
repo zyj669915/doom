@@ -1,0 +1,6 @@
+lobe 104334 edges 9067239 sec 3.2
+grey 0 4.9
+flash_all 48291 4.9
+left_eye 23216 4.9
+right_eye 25077 4.8
+dark 50617 4.9

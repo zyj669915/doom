@@ -1,0 +1,18 @@
+{
+  "schema": "male_cns_local_dynamics_v1",
+  "task": "T24_type_shared_calibration",
+  "applies_to": "independent local diagnostic copy only; official connectome, frozen snapshots and production defaults untouched",
+  "target": {"index": 2585, "id": "12764", "region": "visual_projection"},
+  "presyn": {"count": 60, "weight_sum": 58.025, "selection": "top |w|*activity, frozen full-brain capture"},
+  "declared_range": {
+    "gain": [0.5, 1.0, 2.0, 4.0],
+    "tau_m_ms": [4.0, 8.0, 16.0],
+    "vrest_mV": [-60.0, -52.0, -45.0]
+  },
+  "declared_budget": {"grid_points": 36, "wall_seconds": 240, "ram_gib": 1.5},
+  "failure_conditions": ["saturation_fraction > 0.2", "non-finite membrane", "no selectivity gain over frozen LIF"],
+  "selected_by_spike_count": {"gain": 4.0, "tau_m_ms": 4.0, "vrest_mV": -45.0, "spikes_plus30": 253, "spikes_minus30": 252, "selectivity_mV": -0.0047},
+  "selected_by_selectivity": {"gain": 0.5, "tau_m_ms": 16.0, "vrest_mV": -45.0, "spikes_plus30": 106, "spikes_minus30": 104, "selectivity_mV": -0.4463},
+  "verdict": "type-shared calibration raises rate up to 1.76x but does not create position selectivity; parameter file is separate from connectome weights",
+  "is_internal_synaptic_learning": false
+}

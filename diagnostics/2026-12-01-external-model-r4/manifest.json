@@ -1,0 +1,294 @@
+{
+  "round": "R4",
+  "date": "2026-12-01",
+  "generated": "2026-12-01T19:28:21",
+  "caos_commit": "2026-12-01 commit a9814adeb56749a972274c1ec0803166e0a990a4\n\nFreeGB\n------\n569.10",
+  "status_counts": {
+    "PASS": 9,
+    "FAIL": 3,
+    "UNVERIFIED": 2,
+    "BLOCKED": 2,
+    "NOT_RUN": 7
+  },
+  "headline": {
+    "vp_spikes_300ms_flash": 4097,
+    "descending": 1933,
+    "vnc_motor": 1581,
+    "grey_total_spikes": 0,
+    "doom_neural_final_err_deg": [
+      24.33,
+      -12.51
+    ],
+    "doom_centroid_final_err_deg": [
+      8.27,
+      -8.4
+    ]
+  },
+  "files": [
+    {
+      "path": "CAOS_CODE_MAP.md",
+      "bytes": 3442,
+      "sha256": "c46fe89c5b0e47289e91a684500005d7862c2f6a2634e9a660aee52d7305505f"
+    },
+    {
+      "path": "DATA_MAPPING_AUDIT.md",
+      "bytes": 2970,
+      "sha256": "28d3ba49a083b4f68288d39d8b9388696762a744bcec715346808ff9c799da9a"
+    },
+    {
+      "path": "DOOM_INTEGRATION.md",
+      "bytes": 2816,
+      "sha256": "7d094daec59e34aaee5390ed8d890a472e04a877c18f4f98fcd703a8a850335b"
+    },
+    {
+      "path": "DYNAMICS_COMPARISON.md",
+      "bytes": 2305,
+      "sha256": "5e4fc0b0a2eadc1b5f7946ab51a90579bd03b3728b4de5c16d58c9f62f3fa1eb"
+    },
+    {
+      "path": "EXTERNAL_MODEL_REVIEW.md",
+      "bytes": 2595,
+      "sha256": "986c0ee477ea75d02540c4eb332b6d0bdfb443cf5dece5b34beef31f2a3310ce"
+    },
+    {
+      "path": "FLYGM_ARCHITECTURE.md",
+      "bytes": 2480,
+      "sha256": "01e4e92c3deda313739a5a2ba2c0d9cffd07cd5747b22a2bea26ff42184c1dc6"
+    },
+    {
+      "path": "GAMEPLAY_BENCHMARK.md",
+      "bytes": 1692,
+      "sha256": "bdff71eaf8c4ae65ddf169d8d7862eb39567a420b3270bd16b3866576d1aa9e5"
+    },
+    {
+      "path": "NEXT_DECISION.md",
+      "bytes": 1905,
+      "sha256": "2e6f8181aa76f983d0e6f17972373655c03070757e312e76de57a53008a9320b"
+    },
+    {
+      "path": "TASK_STATUS.md",
+      "bytes": 2442,
+      "sha256": "b94244d5803a58678bf8a6c761e106c54e05d9ac79d69d504a9b02274e4e3898"
+    },
+    {
+      "path": "TRAINING_READINESS.md",
+      "bytes": 1859,
+      "sha256": "f02a08e36718e4a9135da31c90c33114bf0f77749044777c427bce4281fdaceb"
+    },
+    {
+      "path": "VISUAL_REPRODUCTION.md",
+      "bytes": 3114,
+      "sha256": "3a07cb03bc8e8cc48b68bbf359a90282d9721c4628883db73cfb46bca45461f9"
+    },
+    {
+      "path": "WHOLE_CNS_PROPAGATION.md",
+      "bytes": 2213,
+      "sha256": "5f4c1dc836d6b8aae38ebb02ff36d5f154d83b5d0292db4d7a43b8494d0d0b55"
+    },
+    {
+      "path": "_vizdoom.ini",
+      "bytes": 11550,
+      "sha256": "0a767b6bc2b29e7daa4ced3de20effea07a8cb171941ab8e33788eb7a9c54472"
+    },
+    {
+      "path": "arena_pilot.py",
+      "bytes": 4640,
+      "sha256": "b679b8a60f9e29f816ef662436f69eaef52beaf4ea76b6a3e1d5c2f0f65de300"
+    },
+    {
+      "path": "build_lite_graph.py",
+      "bytes": 7101,
+      "sha256": "90573bccb797da1c4588c39946e311a7aea85eb449fd28d0b50e74cda4b2e71e"
+    },
+    {
+      "path": "build_optic_lobe.py",
+      "bytes": 2936,
+      "sha256": "70ce68ef496696068c05c5517e154d1643e8b222f5b55d19b3dadef12ddcd829"
+    },
+    {
+      "path": "caos_backend.py",
+      "bytes": 887,
+      "sha256": "afcce5fe467e5aa57bc7f589919fd093fdd20607b0a585d7a43bff853ec54355"
+    },
+    {
+      "path": "commands.txt",
+      "bytes": 1897,
+      "sha256": "77c0121a7fec7a933926b7ff5340bd5e5000778b35b2cdb55d1a5b33b64440f1"
+    },
+    {
+      "path": "dependency_check.txt",
+      "bytes": 31,
+      "sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf"
+    },
+    {
+      "path": "doom_caos_loop.py",
+      "bytes": 5412,
+      "sha256": "b5e3563d6f3cd4b687125290a926d187a5a8d116bc861334c17a0d39e77826c9"
+    },
+    {
+      "path": "doom_runs/episode_centroid.json",
+      "bytes": 2241,
+      "sha256": "17614847bf77496f39d700b0c2a90afaa1ca2c3bdb91ce4e9bce8ae3cfabbc32"
+    },
+    {
+      "path": "doom_runs/episode_neural.json",
+      "bytes": 2240,
+      "sha256": "dcddd75093ad8259586010e3cd896a348f5d86dbc67f96595c142b72648f6915"
+    },
+    {
+      "path": "environment.txt",
+      "bytes": 1625,
+      "sha256": "4ff2053c93f7962353d4729881221cb0ace61c53da4221318aeb1b7951a92624"
+    },
+    {
+      "path": "game_pilot.py",
+      "bytes": 11404,
+      "sha256": "11b74b1423904778cd00561dca643d08750502c5d3139eea28c677025d58ec65"
+    },
+    {
+      "path": "git_commit.txt",
+      "bytes": 88,
+      "sha256": "a00437bd8919e50274e7f8d9f3340b91e42fbbfd186a243d75fa173162e92010"
+    },
+    {
+      "path": "graded_visual_report.json",
+      "bytes": 2885,
+      "sha256": "89496de490e1b7b5ca8d445290cef835b31fcdcb11640f8c5f40ed7686fef30d"
+    },
+    {
+      "path": "hybrid_runs/dark_60f_b100.json",
+      "bytes": 1429,
+      "sha256": "68201c38102406eab65a3905ade19a27f98775ae17808d506c2c66819b118ea0"
+    },
+    {
+      "path": "hybrid_runs/dark_60f_b100_spikes.npz",
+      "bytes": 18094,
+      "sha256": "0c96ceba239ea99d69f56fb9a21b4e171d3cf2b0373a22868cb3aafc4682160e"
+    },
+    {
+      "path": "hybrid_runs/flash_all_20f_b100.json",
+      "bytes": 1422,
+      "sha256": "9766d410d2a7110755f543fd8cf3e3c8112cf40264d8aa72e7e2ff4fbbd13f03"
+    },
+    {
+      "path": "hybrid_runs/flash_all_20f_b100_spikes.npz",
+      "bytes": 4297,
+      "sha256": "0adaabb004d1cf34c90d5f2fd811aef5cc2bbd926f7e4759394f0dbd84b1bddf"
+    },
+    {
+      "path": "hybrid_runs/flash_all_60f_b100.json",
+      "bytes": 1440,
+      "sha256": "8d96df0acbf3a20b339268e880a24715ea6c3c26fc64f8b354af6a8f918fa18f"
+    },
+    {
+      "path": "hybrid_runs/flash_all_60f_b100_spikes.npz",
+      "bytes": 21914,
+      "sha256": "d14ecd2922cbbd302664b707202fc0b026ce0f3bea5941103aab3a7a4015cadf"
+    },
+    {
+      "path": "hybrid_runs/grey_60f_b100.json",
+      "bytes": 1397,
+      "sha256": "fe5317106f03af151dccc56fde8d3c8f3029bd704e08af7d65755447587023b3"
+    },
+    {
+      "path": "hybrid_runs/grey_60f_b100_spikes.npz",
+      "bytes": 374,
+      "sha256": "b57ef35ae195e1636f4e2a20aa3bd631cbc04c4798f21d7420c72b6e415ce64e"
+    },
+    {
+      "path": "hybrid_runs/left_eye_60f_b100.json",
+      "bytes": 1423,
+      "sha256": "245a47470c8781477bb3fee6b0f4d13ad2f6efb5b31d71a3683f87ad03a733c3"
+    },
+    {
+      "path": "hybrid_runs/left_eye_60f_b100_spikes.npz",
+      "bytes": 5591,
+      "sha256": "38459b135181000bace911a373499673fc6a723f3c6a7690def31ee79e3f4cdf"
+    },
+    {
+      "path": "hybrid_runs/right_eye_60f_b100.json",
+      "bytes": 1439,
+      "sha256": "e6b42840133732c72baeefeedf2ee3b52b687c6c44e30862ee76b8d2709a6cc4"
+    },
+    {
+      "path": "hybrid_runs/right_eye_60f_b100_spikes.npz",
+      "bytes": 21188,
+      "sha256": "d79ef92b63eba23f7dadf436396cb836a2acb83c99dabee5105fa03eb0d781ad"
+    },
+    {
+      "path": "installation_log.txt",
+      "bytes": 10139,
+      "sha256": "a9357e7c3072d5842c9a612d9ccefbc72aa77c40d771cab310b2349757e166eb"
+    },
+    {
+      "path": "left_panel.wad",
+      "bytes": 1447,
+      "sha256": "0958562d1bf298561b7ffd7ea2ec4694556109284a156da659870453b55db118"
+    },
+    {
+      "path": "make_bundle.py",
+      "bytes": 2116,
+      "sha256": "58939fff52784e2631b88f22ffae93dd0cad32b77f417faeb5e91e17323fcef1"
+    },
+    {
+      "path": "neural_readout.py",
+      "bytes": 616,
+      "sha256": "494a072b98e94ab8b71631b4b06a4b38d4f54609a0504dfe913f2916ec3c1fdb"
+    },
+    {
+      "path": "offline_target_test.py",
+      "bytes": 2660,
+      "sha256": "2903479e5029ff9fc7918139ded1254d953388c63b87358bf6c3278a7303c4a2"
+    },
+    {
+      "path": "optic_lobe_report.json",
+      "bytes": 1326,
+      "sha256": "cc62d53196dce4c998a8c463ab46a9abfa4a5a5c32543b77ff979821e8ba3270"
+    },
+    {
+      "path": "pip_freeze.txt",
+      "bytes": 422,
+      "sha256": "ee6af994d191aa090cab50451974cfbf758189b684875b7a10a99ecfa0de7f8c"
+    },
+    {
+      "path": "r4_lite_graph.json",
+      "bytes": 587,
+      "sha256": "24fccaefdcfcbf562aa45a81ec695c14f186fbd2488f5fd82582e552bff1b86c"
+    },
+    {
+      "path": "render_panel.py",
+      "bytes": 3204,
+      "sha256": "6cd6b4e340e80a43dee80df7db8550bcd38890d966a4bdc5a5d8e8425b25615f"
+    },
+    {
+      "path": "right_panel.wad",
+      "bytes": 1449,
+      "sha256": "d27c07da4bf9be000c64f147aad5b7bb3eb28ea33476c47a9eed1f54ff17e9be"
+    },
+    {
+      "path": "run_graded_visual.py",
+      "bytes": 3171,
+      "sha256": "28cfa9239a1dfa3230b9847d27a40e4b7da278e091c606d6a27d6a2146f8761d"
+    },
+    {
+      "path": "run_hybrid.py",
+      "bytes": 4799,
+      "sha256": "e349e234d721ffa5b182e633a71bf2754fc32f2b84314d4bbb5f55445eb02df5"
+    },
+    {
+      "path": "shared.py",
+      "bytes": 1147,
+      "sha256": "cd45b4cffec222172a0cc95e90cb3bb30e6c05d9c573ad64e63adbd201eaee77"
+    },
+    {
+      "path": "target_test/target_test.json",
+      "bytes": 977,
+      "sha256": "de239d06f302b63ef04911598e36db10d6ab706050889b37ad244fda553c6e85"
+    },
+    {
+      "path": "visual_bridge.py",
+      "bytes": 2478,
+      "sha256": "6df305faf4a6dada762293ae6004c74f4f4c33518655c0d6345e39355d399122"
+    }
+  ]
+}

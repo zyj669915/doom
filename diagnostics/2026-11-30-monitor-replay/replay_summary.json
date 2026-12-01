@@ -1,0 +1,153 @@
+{
+  "positive_control": {
+    "status": "PASS",
+    "l1_ticks": [
+      18
+    ],
+    "background_e_ticks": [
+      18
+    ],
+    "production_max_abs_mv": 1.7739812143702238e-05,
+    "replay_max_abs_mv": 1.7739812143702238e-05
+  },
+  "prerequisites": {
+    "oracle": "PASS",
+    "factorial": "PASS",
+    "mapping": "PASS"
+  },
+  "natural_comparisons": {
+    "static_gray": {
+      "max_abs_v_mv": 3.814697265625e-06,
+      "max_abs_g_mv": 1.9073486328125e-06,
+      "discrete_equal": true,
+      "pass": true
+    },
+    "right_0": {
+      "max_abs_v_mv": 3.814697265625e-06,
+      "max_abs_g_mv": 1.9073486328125e-06,
+      "discrete_equal": true,
+      "pass": true
+    },
+    "right_8": {
+      "max_abs_v_mv": 3.814697265625e-06,
+      "max_abs_g_mv": 1.9073486328125e-06,
+      "discrete_equal": true,
+      "pass": true
+    },
+    "left_0": {
+      "max_abs_v_mv": 3.814697265625e-06,
+      "max_abs_g_mv": 1.9073486328125e-06,
+      "discrete_equal": true,
+      "pass": true
+    },
+    "left_8": {
+      "max_abs_v_mv": 3.814697265625e-06,
+      "max_abs_g_mv": 1.9073486328125e-06,
+      "discrete_equal": true,
+      "pass": true
+    }
+  },
+  "stimuli": {
+    "static_gray": {
+      "frame_sha256": [
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb",
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb",
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb",
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb",
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb",
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb",
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb",
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb"
+      ],
+      "background_sha256": "813f02dbfd91f2ff405870a839984028ef9eac990e353162747843b0702ccd08",
+      "l1_targets_with_offered_events": 30
+    },
+    "right_0": {
+      "frame_sha256": [
+        "9a0789c5b9879325695b5d9db59249a37df4ed3280479f39b70ecf194404a64f",
+        "b2563d4b5b6aca9d0cba6e11db76efa55cd9f1ae38c96528faabe4ed52afbb8a",
+        "bf4e83a185445be7c205a82eed55c71367b9a93a7c3d48edf0c831960d6d2a01",
+        "07b506655a3def3b49ac0c28ccab99b3eb4b92d4cf79d5f390f653117e82ee9e",
+        "9a0789c5b9879325695b5d9db59249a37df4ed3280479f39b70ecf194404a64f",
+        "b2563d4b5b6aca9d0cba6e11db76efa55cd9f1ae38c96528faabe4ed52afbb8a",
+        "bf4e83a185445be7c205a82eed55c71367b9a93a7c3d48edf0c831960d6d2a01",
+        "07b506655a3def3b49ac0c28ccab99b3eb4b92d4cf79d5f390f653117e82ee9e"
+      ],
+      "background_sha256": "6724ba676bad8ad54015a7f78d2bf0400974e3bd4aef30d5d1ccfa62626c7cf6",
+      "l1_targets_with_offered_events": 30,
+      "a_b_c_l1_offer_invariant": true
+    },
+    "right_8": {
+      "frame_sha256": [
+        "b7d9bca868e57ed737bcc04510e8bce90a9425cd50c0dec77a23056692b6b52f",
+        "790b944a9a2dabb225978d1936141b3754fb2f6b41a60985efcfa99fd0942d57",
+        "0cc4ec47bf63749f7e0dbd1b49676d79eefe002da8fc06a3c67a807f1f4af0ee",
+        "ca8bcd679ba842228430826b71e6901e48a503410881aed4451289d8f7e2c28a",
+        "b7d9bca868e57ed737bcc04510e8bce90a9425cd50c0dec77a23056692b6b52f",
+        "790b944a9a2dabb225978d1936141b3754fb2f6b41a60985efcfa99fd0942d57",
+        "0cc4ec47bf63749f7e0dbd1b49676d79eefe002da8fc06a3c67a807f1f4af0ee",
+        "ca8bcd679ba842228430826b71e6901e48a503410881aed4451289d8f7e2c28a"
+      ],
+      "background_sha256": "cf6c0433b1b04c49e51960b5959c2019e023e3e1a8bdaa86dc696c564d4c8f01",
+      "l1_targets_with_offered_events": 30,
+      "a_b_c_l1_offer_invariant": true
+    },
+    "left_0": {
+      "frame_sha256": [
+        "9a0789c5b9879325695b5d9db59249a37df4ed3280479f39b70ecf194404a64f",
+        "07b506655a3def3b49ac0c28ccab99b3eb4b92d4cf79d5f390f653117e82ee9e",
+        "bf4e83a185445be7c205a82eed55c71367b9a93a7c3d48edf0c831960d6d2a01",
+        "b2563d4b5b6aca9d0cba6e11db76efa55cd9f1ae38c96528faabe4ed52afbb8a",
+        "9a0789c5b9879325695b5d9db59249a37df4ed3280479f39b70ecf194404a64f",
+        "07b506655a3def3b49ac0c28ccab99b3eb4b92d4cf79d5f390f653117e82ee9e",
+        "bf4e83a185445be7c205a82eed55c71367b9a93a7c3d48edf0c831960d6d2a01",
+        "b2563d4b5b6aca9d0cba6e11db76efa55cd9f1ae38c96528faabe4ed52afbb8a"
+      ],
+      "background_sha256": "265b463bd2535ea2a7b06f12c61fa6aa87e999dab2587f311a3f0cce8cfef9f4",
+      "l1_targets_with_offered_events": 30,
+      "a_b_c_l1_offer_invariant": true
+    },
+    "left_8": {
+      "frame_sha256": [
+        "b7d9bca868e57ed737bcc04510e8bce90a9425cd50c0dec77a23056692b6b52f",
+        "ca8bcd679ba842228430826b71e6901e48a503410881aed4451289d8f7e2c28a",
+        "0cc4ec47bf63749f7e0dbd1b49676d79eefe002da8fc06a3c67a807f1f4af0ee",
+        "790b944a9a2dabb225978d1936141b3754fb2f6b41a60985efcfa99fd0942d57",
+        "b7d9bca868e57ed737bcc04510e8bce90a9425cd50c0dec77a23056692b6b52f",
+        "ca8bcd679ba842228430826b71e6901e48a503410881aed4451289d8f7e2c28a",
+        "0cc4ec47bf63749f7e0dbd1b49676d79eefe002da8fc06a3c67a807f1f4af0ee",
+        "790b944a9a2dabb225978d1936141b3754fb2f6b41a60985efcfa99fd0942d57"
+      ],
+      "background_sha256": "d6eec66ce21a520f6e93b1fd1a402299504f7e77d01c0f652c28d5df618c27e1",
+      "l1_targets_with_offered_events": 30,
+      "a_b_c_l1_offer_invariant": true
+    }
+  },
+  "n_l1_sources": 73,
+  "n_targets": 32,
+  "warm_state_sha256": "d34b0667b170e2a06421f9c501af2801113436b285abfc2bd90fde6fb1b3579d",
+  "shuffle_hash": "b293b8ddaa3aaca927def394acf1ea0ae26d2faecf3261a5db046e2bf948f6e8",
+  "seed": 42043,
+  "reused_static_capture": {
+    "path": "D:\\doom\\diagnostics\\2026-11-30-column-replay\\replay_attempt1\\replay_raw\\static_gray_capture.npz",
+    "sha256": "4ceab4cf555023c3605f0046504f0e678e3c3e592ab533d90078478e70924c80",
+    "parent_warm_state_sha256": "d34b0667b170e2a06421f9c501af2801113436b285abfc2bd90fde6fb1b3579d",
+    "layout_verified": true,
+    "frames_verified": true
+  },
+  "eligible_motion_holdout_pairs": {
+    "mi1": [
+      4,
+      5,
+      7
+    ],
+    "tm3": [
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "status": "UNVERIFIED",
+  "reason": "fewer than four motion-delivery-qualified heldout pairs for a target type"
+}

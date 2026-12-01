@@ -1,0 +1,1542 @@
+{
+  "columns": [
+    {
+      "eye": "L",
+      "hex": [
+        14,
+        27
+      ],
+      "l1": 2737,
+      "mi1": 57261,
+      "tm3": 143349,
+      "t4_shared_example": 69574,
+      "t4_label": "T4b",
+      "t4_shared_count": 10,
+      "mi1_t4_count": 27,
+      "tm3_t4_count": 15,
+      "l1_mi1_contacts": 71,
+      "l1_tm3_contacts": 32,
+      "l1_tm3_runner_up": 11,
+      "l1_body_id": 12925,
+      "mi1_body_id": 76128,
+      "tm3_body_id": 566493,
+      "t4_body_id": 91978,
+      "retina": [
+        {
+          "index": 122728,
+          "body_id": 237781,
+          "slot": 2725,
+          "rootSide": "L",
+          "uv": [
+            0.11785714328289032,
+            0.3636363744735718
+          ],
+          "lattice_x_px": 89.859375,
+          "contact_count": 14
+        },
+        {
+          "index": 122845,
+          "body_id": 240401,
+          "slot": 2768,
+          "rootSide": "L",
+          "uv": [
+            0.11785714328289032,
+            0.3636363744735718
+          ],
+          "lattice_x_px": 89.859375,
+          "contact_count": 23
+        },
+        {
+          "index": 123449,
+          "body_id": 257206,
+          "slot": 2920,
+          "rootSide": "L",
+          "uv": [
+            0.11785714328289032,
+            0.3636363744735718
+          ],
+          "lattice_x_px": 89.859375,
+          "contact_count": 15
+        }
+      ],
+      "col_id": 0,
+      "pair": 0,
+      "split": "calibration",
+      "block": 0
+    },
+    {
+      "eye": "R",
+      "hex": [
+        14,
+        27
+      ],
+      "l1": 16206,
+      "mi1": 23911,
+      "tm3": 46598,
+      "t4_shared_example": 76332,
+      "t4_label": "T4b",
+      "t4_shared_count": 15,
+      "mi1_t4_count": 38,
+      "tm3_t4_count": 12,
+      "l1_mi1_contacts": 100,
+      "l1_tm3_contacts": 50,
+      "l1_tm3_runner_up": 37,
+      "l1_body_id": 27955,
+      "mi1_body_id": 36684,
+      "tm3_body_id": 63021,
+      "t4_body_id": 101072,
+      "retina": [
+        {
+          "index": 122104,
+          "body_id": 227264,
+          "slot": 2495,
+          "rootSide": "R",
+          "uv": [
+            0.8842105269432068,
+            0.31578946113586426
+          ],
+          "lattice_x_px": 345.459375,
+          "contact_count": 22
+        },
+        {
+          "index": 122452,
+          "body_id": 232670,
+          "slot": 2616,
+          "rootSide": "R",
+          "uv": [
+            0.8842105269432068,
+            0.31578946113586426
+          ],
+          "lattice_x_px": 345.459375,
+          "contact_count": 23
+        },
+        {
+          "index": 122922,
+          "body_id": 241990,
+          "slot": 2787,
+          "rootSide": "R",
+          "uv": [
+            0.8842105269432068,
+            0.31578946113586426
+          ],
+          "lattice_x_px": 345.459375,
+          "contact_count": 19
+        },
+        {
+          "index": 122935,
+          "body_id": 242204,
+          "slot": 2794,
+          "rootSide": "R",
+          "uv": [
+            0.8842105269432068,
+            0.31578946113586426
+          ],
+          "lattice_x_px": 345.459375,
+          "contact_count": 21
+        },
+        {
+          "index": 122984,
+          "body_id": 243317,
+          "slot": 2804,
+          "rootSide": "R",
+          "uv": [
+            0.8842105269432068,
+            0.31578946113586426
+          ],
+          "lattice_x_px": 345.459375,
+          "contact_count": 19
+        }
+      ],
+      "col_id": 1,
+      "pair": 0,
+      "split": "calibration",
+      "block": 0
+    },
+    {
+      "eye": "L",
+      "hex": [
+        14,
+        28
+      ],
+      "l1": 128509,
+      "mi1": 28602,
+      "tm3": 128510,
+      "t4_shared_example": 73445,
+      "t4_label": "T4c",
+      "t4_shared_count": 13,
+      "mi1_t4_count": 38,
+      "tm3_t4_count": 7,
+      "l1_mi1_contacts": 95,
+      "l1_tm3_contacts": 29,
+      "l1_tm3_runner_up": 20,
+      "l1_body_id": 516646,
+      "mi1_body_id": 42001,
+      "tm3_body_id": 516647,
+      "t4_body_id": 97134,
+      "retina": [
+        {
+          "index": 122777,
+          "body_id": 238778,
+          "slot": 2743,
+          "rootSide": "L",
+          "uv": [
+            0.1071428582072258,
+            0.3333333432674408
+          ],
+          "lattice_x_px": 77.878125,
+          "contact_count": 21
+        }
+      ],
+      "col_id": 2,
+      "pair": 1,
+      "split": "calibration",
+      "block": 0
+    },
+    {
+      "eye": "R",
+      "hex": [
+        14,
+        28
+      ],
+      "l1": 14910,
+      "mi1": 25691,
+      "tm3": 53417,
+      "t4_shared_example": 69290,
+      "t4_label": "T4b",
+      "t4_shared_count": 14,
+      "mi1_t4_count": 31,
+      "tm3_t4_count": 7,
+      "l1_mi1_contacts": 93,
+      "l1_tm3_contacts": 44,
+      "l1_tm3_runner_up": 30,
+      "l1_body_id": 26507,
+      "mi1_body_id": 38708,
+      "tm3_body_id": 71361,
+      "t4_body_id": 91596,
+      "retina": [
+        {
+          "index": 123266,
+          "body_id": 250935,
+          "slot": 2873,
+          "rootSide": "R",
+          "uv": [
+            0.8947368264198303,
+            0.28947368264198303
+          ],
+          "lattice_x_px": 333.478125,
+          "contact_count": 23
+        }
+      ],
+      "col_id": 3,
+      "pair": 1,
+      "split": "calibration",
+      "block": 0
+    },
+    {
+      "eye": "L",
+      "hex": [
+        24,
+        25
+      ],
+      "l1": 7202,
+      "mi1": 133781,
+      "tm3": 95948,
+      "t4_shared_example": 141474,
+      "t4_label": "T4a",
+      "t4_shared_count": 13,
+      "mi1_t4_count": 37,
+      "tm3_t4_count": 7,
+      "l1_mi1_contacts": 85,
+      "l1_tm3_contacts": 23,
+      "l1_tm3_runner_up": 17,
+      "l1_body_id": 17877,
+      "mi1_body_id": 529064,
+      "tm3_body_id": 129763,
+      "t4_body_id": 550519,
+      "retina": [
+        {
+          "index": 106382,
+          "body_id": 150007,
+          "slot": 676,
+          "rootSide": "L",
+          "uv": [
+            0.35357141494750977,
+            0.42424243688583374
+          ],
+          "lattice_x_px": 269.578125,
+          "contact_count": 54
+        },
+        {
+          "index": 107789,
+          "body_id": 153586,
+          "slot": 751,
+          "rootSide": "L",
+          "uv": [
+            0.35357141494750977,
+            0.42424243688583374
+          ],
+          "lattice_x_px": 269.578125,
+          "contact_count": 34
+        },
+        {
+          "index": 116189,
+          "body_id": 184928,
+          "slot": 1523,
+          "rootSide": "L",
+          "uv": [
+            0.35357141494750977,
+            0.42424243688583374
+          ],
+          "lattice_x_px": 269.578125,
+          "contact_count": 30
+        },
+        {
+          "index": 120724,
+          "body_id": 213044,
+          "slot": 2134,
+          "rootSide": "L",
+          "uv": [
+            0.35357141494750977,
+            0.42424243688583374
+          ],
+          "lattice_x_px": 269.578125,
+          "contact_count": 31
+        },
+        {
+          "index": 144284,
+          "body_id": 589783,
+          "slot": 3280,
+          "rootSide": "L",
+          "uv": [
+            0.35357141494750977,
+            0.42424243688583374
+          ],
+          "lattice_x_px": 269.578125,
+          "contact_count": 47
+        }
+      ],
+      "col_id": 4,
+      "pair": 2,
+      "split": "validation",
+      "block": 1
+    },
+    {
+      "eye": "R",
+      "hex": [
+        24,
+        25
+      ],
+      "l1": 22594,
+      "mi1": 25827,
+      "tm3": 58681,
+      "t4_shared_example": 85090,
+      "t4_label": "T4b",
+      "t4_shared_count": 18,
+      "mi1_t4_count": 29,
+      "tm3_t4_count": 19,
+      "l1_mi1_contacts": 94,
+      "l1_tm3_contacts": 32,
+      "l1_tm3_runner_up": 24,
+      "l1_body_id": 35200,
+      "mi1_body_id": 38857,
+      "tm3_body_id": 77910,
+      "t4_body_id": 113228,
+      "retina": [
+        {
+          "index": 123576,
+          "body_id": 261561,
+          "slot": 2944,
+          "rootSide": "R",
+          "uv": [
+            0.6526315808296204,
+            0.3684210479259491
+          ],
+          "lattice_x_px": 525.178125,
+          "contact_count": 23
+        },
+        {
+          "index": 123721,
+          "body_id": 268035,
+          "slot": 2967,
+          "rootSide": "R",
+          "uv": [
+            0.6526315808296204,
+            0.3684210479259491
+          ],
+          "lattice_x_px": 525.178125,
+          "contact_count": 21
+        },
+        {
+          "index": 124184,
+          "body_id": 293677,
+          "slot": 3018,
+          "rootSide": "R",
+          "uv": [
+            0.6526315808296204,
+            0.3684210479259491
+          ],
+          "lattice_x_px": 525.178125,
+          "contact_count": 15
+        }
+      ],
+      "col_id": 5,
+      "pair": 2,
+      "split": "validation",
+      "block": 1
+    },
+    {
+      "eye": "L",
+      "hex": [
+        25,
+        25
+      ],
+      "l1": 7654,
+      "mi1": 11704,
+      "tm3": 76227,
+      "t4_shared_example": 81532,
+      "t4_label": "T4a",
+      "t4_shared_count": 14,
+      "mi1_t4_count": 26,
+      "tm3_t4_count": 13,
+      "l1_mi1_contacts": 84,
+      "l1_tm3_contacts": 19,
+      "l1_tm3_runner_up": 13,
+      "l1_body_id": 18386,
+      "mi1_body_id": 22903,
+      "tm3_body_id": 100925,
+      "t4_body_id": 108266,
+      "retina": [
+        {
+          "index": 101641,
+          "body_id": 139898,
+          "slot": 467,
+          "rootSide": "L",
+          "uv": [
+            0.375,
+            0.42424243688583374
+          ],
+          "lattice_x_px": 281.559375,
+          "contact_count": 39
+        },
+        {
+          "index": 101840,
+          "body_id": 140267,
+          "slot": 478,
+          "rootSide": "L",
+          "uv": [
+            0.375,
+            0.42424243688583374
+          ],
+          "lattice_x_px": 281.559375,
+          "contact_count": 56
+        },
+        {
+          "index": 113123,
+          "body_id": 170880,
+          "slot": 1212,
+          "rootSide": "L",
+          "uv": [
+            0.375,
+            0.42424243688583374
+          ],
+          "lattice_x_px": 281.559375,
+          "contact_count": 38
+        },
+        {
+          "index": 119951,
+          "body_id": 207066,
+          "slot": 1984,
+          "rootSide": "L",
+          "uv": [
+            0.375,
+            0.42424243688583374
+          ],
+          "lattice_x_px": 281.559375,
+          "contact_count": 23
+        },
+        {
+          "index": 120466,
+          "body_id": 210948,
+          "slot": 2078,
+          "rootSide": "L",
+          "uv": [
+            0.375,
+            0.42424243688583374
+          ],
+          "lattice_x_px": 281.559375,
+          "contact_count": 28
+        },
+        {
+          "index": 121622,
+          "body_id": 221443,
+          "slot": 2363,
+          "rootSide": "L",
+          "uv": [
+            0.375,
+            0.42424243688583374
+          ],
+          "lattice_x_px": 281.559375,
+          "contact_count": 30
+        }
+      ],
+      "col_id": 6,
+      "pair": 3,
+      "split": "validation",
+      "block": 1
+    },
+    {
+      "eye": "R",
+      "hex": [
+        25,
+        25
+      ],
+      "l1": 19744,
+      "mi1": 29359,
+      "tm3": 99305,
+      "t4_shared_example": 67718,
+      "t4_label": "T4a",
+      "t4_shared_count": 15,
+      "mi1_t4_count": 35,
+      "tm3_t4_count": 7,
+      "l1_mi1_contacts": 82,
+      "l1_tm3_contacts": 30,
+      "l1_tm3_runner_up": 19,
+      "l1_body_id": 31973,
+      "mi1_body_id": 42856,
+      "tm3_body_id": 135467,
+      "t4_body_id": 89485,
+      "retina": [
+        {
+          "index": 120146,
+          "body_id": 208618,
+          "slot": 2014,
+          "rootSide": "R",
+          "uv": [
+            0.6315789222717285,
+            0.3684210479259491
+          ],
+          "lattice_x_px": 537.159375,
+          "contact_count": 29
+        },
+        {
+          "index": 121026,
+          "body_id": 215477,
+          "slot": 2199,
+          "rootSide": "R",
+          "uv": [
+            0.6315789222717285,
+            0.3684210479259491
+          ],
+          "lattice_x_px": 537.159375,
+          "contact_count": 23
+        },
+        {
+          "index": 122116,
+          "body_id": 227430,
+          "slot": 2501,
+          "rootSide": "R",
+          "uv": [
+            0.6315789222717285,
+            0.3684210479259491
+          ],
+          "lattice_x_px": 537.159375,
+          "contact_count": 29
+        },
+        {
+          "index": 122760,
+          "body_id": 238485,
+          "slot": 2735,
+          "rootSide": "R",
+          "uv": [
+            0.6315789222717285,
+            0.3684210479259491
+          ],
+          "lattice_x_px": 537.159375,
+          "contact_count": 12
+        },
+        {
+          "index": 123331,
+          "body_id": 253015,
+          "slot": 2889,
+          "rootSide": "R",
+          "uv": [
+            0.6315789222717285,
+            0.3684210479259491
+          ],
+          "lattice_x_px": 537.159375,
+          "contact_count": 18
+        }
+      ],
+      "col_id": 7,
+      "pair": 3,
+      "split": "validation",
+      "block": 1
+    },
+    {
+      "eye": "L",
+      "hex": [
+        10,
+        22
+      ],
+      "l1": 133382,
+      "mi1": 90505,
+      "tm3": 131904,
+      "t4_shared_example": 48701,
+      "t4_label": "T4b",
+      "t4_shared_count": 16,
+      "mi1_t4_count": 27,
+      "tm3_t4_count": 8,
+      "l1_mi1_contacts": 94,
+      "l1_tm3_contacts": 30,
+      "l1_tm3_runner_up": 16,
+      "l1_body_id": 526877,
+      "mi1_body_id": 121187,
+      "tm3_body_id": 523656,
+      "t4_body_id": 65547,
+      "retina": [
+        {
+          "index": 121970,
+          "body_id": 225293,
+          "slot": 2456,
+          "rootSide": "L",
+          "uv": [
+            0.08571428805589676,
+            0.5151515007019043
+          ],
+          "lattice_x_px": 65.896875,
+          "contact_count": 24
+        },
+        {
+          "index": 121974,
+          "body_id": 225440,
+          "slot": 2458,
+          "rootSide": "L",
+          "uv": [
+            0.08571428805589676,
+            0.5151515007019043
+          ],
+          "lattice_x_px": 65.896875,
+          "contact_count": 29
+        },
+        {
+          "index": 122316,
+          "body_id": 230362,
+          "slot": 2572,
+          "rootSide": "L",
+          "uv": [
+            0.08571428805589676,
+            0.5151515007019043
+          ],
+          "lattice_x_px": 65.896875,
+          "contact_count": 24
+        }
+      ],
+      "col_id": 8,
+      "pair": 4,
+      "split": "heldout",
+      "block": 2
+    },
+    {
+      "eye": "R",
+      "hex": [
+        10,
+        22
+      ],
+      "l1": 17617,
+      "mi1": 30091,
+      "tm3": 64340,
+      "t4_shared_example": 68591,
+      "t4_label": "T4a",
+      "t4_shared_count": 15,
+      "mi1_t4_count": 45,
+      "tm3_t4_count": 5,
+      "l1_mi1_contacts": 102,
+      "l1_tm3_contacts": 27,
+      "l1_tm3_runner_up": 18,
+      "l1_body_id": 29546,
+      "mi1_body_id": 43689,
+      "tm3_body_id": 85009,
+      "t4_body_id": 90657,
+      "retina": [
+        {
+          "index": 117250,
+          "body_id": 190584,
+          "slot": 1629,
+          "rootSide": "R",
+          "uv": [
+            0.9157894849777222,
+            0.44736841320991516
+          ],
+          "lattice_x_px": 321.49687500000005,
+          "contact_count": 38
+        },
+        {
+          "index": 117635,
+          "body_id": 192580,
+          "slot": 1663,
+          "rootSide": "R",
+          "uv": [
+            0.9157894849777222,
+            0.44736841320991516
+          ],
+          "lattice_x_px": 321.49687500000005,
+          "contact_count": 32
+        },
+        {
+          "index": 118478,
+          "body_id": 197230,
+          "slot": 1773,
+          "rootSide": "R",
+          "uv": [
+            0.9157894849777222,
+            0.44736841320991516
+          ],
+          "lattice_x_px": 321.49687500000005,
+          "contact_count": 17
+        },
+        {
+          "index": 120820,
+          "body_id": 213940,
+          "slot": 2153,
+          "rootSide": "R",
+          "uv": [
+            0.9157894849777222,
+            0.44736841320991516
+          ],
+          "lattice_x_px": 321.49687500000005,
+          "contact_count": 28
+        },
+        {
+          "index": 120972,
+          "body_id": 215034,
+          "slot": 2186,
+          "rootSide": "R",
+          "uv": [
+            0.9157894849777222,
+            0.44736841320991516
+          ],
+          "lattice_x_px": 321.49687500000005,
+          "contact_count": 26
+        },
+        {
+          "index": 121445,
+          "body_id": 219610,
+          "slot": 2310,
+          "rootSide": "R",
+          "uv": [
+            0.9157894849777222,
+            0.44736841320991516
+          ],
+          "lattice_x_px": 321.49687500000005,
+          "contact_count": 24
+        }
+      ],
+      "col_id": 9,
+      "pair": 4,
+      "split": "heldout",
+      "block": 2
+    },
+    {
+      "eye": "L",
+      "hex": [
+        11,
+        23
+      ],
+      "l1": 30024,
+      "mi1": 132284,
+      "tm3": 143423,
+      "t4_shared_example": 47928,
+      "t4_label": "T4c",
+      "t4_shared_count": 13,
+      "mi1_t4_count": 40,
+      "tm3_t4_count": 9,
+      "l1_mi1_contacts": 80,
+      "l1_tm3_contacts": 23,
+      "l1_tm3_runner_up": 14,
+      "l1_body_id": 43612,
+      "mi1_body_id": 524376,
+      "tm3_body_id": 568214,
+      "t4_body_id": 64629,
+      "retina": [
+        {
+          "index": 122464,
+          "body_id": 232845,
+          "slot": 2622,
+          "rootSide": "L",
+          "uv": [
+            0.09642857313156128,
+            0.4848484992980957
+          ],
+          "lattice_x_px": 77.878125,
+          "contact_count": 24
+        }
+      ],
+      "col_id": 10,
+      "pair": 5,
+      "split": "heldout",
+      "block": 2
+    },
+    {
+      "eye": "R",
+      "hex": [
+        11,
+        23
+      ],
+      "l1": 16526,
+      "mi1": 29275,
+      "tm3": 55545,
+      "t4_shared_example": 68975,
+      "t4_label": "T4a",
+      "t4_shared_count": 16,
+      "mi1_t4_count": 32,
+      "tm3_t4_count": 15,
+      "l1_mi1_contacts": 90,
+      "l1_tm3_contacts": 50,
+      "l1_tm3_runner_up": 23,
+      "l1_body_id": 28314,
+      "mi1_body_id": 42758,
+      "tm3_body_id": 74044,
+      "t4_body_id": 91179,
+      "retina": [
+        {
+          "index": 117743,
+          "body_id": 193213,
+          "slot": 1678,
+          "rootSide": "R",
+          "uv": [
+            0.9052631855010986,
+            0.42105263471603394
+          ],
+          "lattice_x_px": 333.478125,
+          "contact_count": 28
+        },
+        {
+          "index": 117922,
+          "body_id": 194113,
+          "slot": 1702,
+          "rootSide": "R",
+          "uv": [
+            0.9052631855010986,
+            0.42105263471603394
+          ],
+          "lattice_x_px": 333.478125,
+          "contact_count": 31
+        },
+        {
+          "index": 119421,
+          "body_id": 203254,
+          "slot": 1900,
+          "rootSide": "R",
+          "uv": [
+            0.9052631855010986,
+            0.42105263471603394
+          ],
+          "lattice_x_px": 333.478125,
+          "contact_count": 28
+        },
+        {
+          "index": 120195,
+          "body_id": 209074,
+          "slot": 2026,
+          "rootSide": "R",
+          "uv": [
+            0.9052631855010986,
+            0.42105263471603394
+          ],
+          "lattice_x_px": 333.478125,
+          "contact_count": 31
+        },
+        {
+          "index": 121790,
+          "body_id": 223227,
+          "slot": 2412,
+          "rootSide": "R",
+          "uv": [
+            0.9052631855010986,
+            0.42105263471603394
+          ],
+          "lattice_x_px": 333.478125,
+          "contact_count": 19
+        }
+      ],
+      "col_id": 11,
+      "pair": 5,
+      "split": "heldout",
+      "block": 2
+    },
+    {
+      "eye": "L",
+      "hex": [
+        27,
+        31
+      ],
+      "l1": 24182,
+      "mi1": 29998,
+      "tm3": 48919,
+      "t4_shared_example": 141489,
+      "t4_label": "T4a",
+      "t4_shared_count": 12,
+      "mi1_t4_count": 29,
+      "tm3_t4_count": 8,
+      "l1_mi1_contacts": 87,
+      "l1_tm3_contacts": 27,
+      "l1_tm3_runner_up": 11,
+      "l1_body_id": 36996,
+      "mi1_body_id": 43577,
+      "tm3_body_id": 65817,
+      "t4_body_id": 550566,
+      "retina": [
+        {
+          "index": 114905,
+          "body_id": 178590,
+          "slot": 1385,
+          "rootSide": "L",
+          "uv": [
+            0.35357141494750977,
+            0.24242424964904785
+          ],
+          "lattice_x_px": 269.578125,
+          "contact_count": 18
+        },
+        {
+          "index": 119580,
+          "body_id": 204403,
+          "slot": 1924,
+          "rootSide": "L",
+          "uv": [
+            0.35357141494750977,
+            0.24242424964904785
+          ],
+          "lattice_x_px": 269.578125,
+          "contact_count": 26
+        },
+        {
+          "index": 120554,
+          "body_id": 211579,
+          "slot": 2100,
+          "rootSide": "L",
+          "uv": [
+            0.35357141494750977,
+            0.24242424964904785
+          ],
+          "lattice_x_px": 269.578125,
+          "contact_count": 17
+        },
+        {
+          "index": 141294,
+          "body_id": 550028,
+          "slot": 3167,
+          "rootSide": "L",
+          "uv": [
+            0.35357141494750977,
+            0.24242424964904785
+          ],
+          "lattice_x_px": 269.578125,
+          "contact_count": 21
+        },
+        {
+          "index": 164323,
+          "body_id": 930009,
+          "slot": 3309,
+          "rootSide": "L",
+          "uv": [
+            0.35357141494750977,
+            0.24242424964904785
+          ],
+          "lattice_x_px": 269.578125,
+          "contact_count": 14
+        }
+      ],
+      "col_id": 12,
+      "pair": 6,
+      "split": "heldout",
+      "block": 3
+    },
+    {
+      "eye": "R",
+      "hex": [
+        27,
+        31
+      ],
+      "l1": 23421,
+      "mi1": 31250,
+      "tm3": 79106,
+      "t4_shared_example": 86736,
+      "t4_label": "T4a",
+      "t4_shared_count": 13,
+      "mi1_t4_count": 31,
+      "tm3_t4_count": 10,
+      "l1_mi1_contacts": 88,
+      "l1_tm3_contacts": 20,
+      "l1_tm3_runner_up": 16,
+      "l1_body_id": 36134,
+      "mi1_body_id": 45008,
+      "tm3_body_id": 104885,
+      "t4_body_id": 115595,
+      "retina": [
+        {
+          "index": 109260,
+          "body_id": 157694,
+          "slot": 861,
+          "rootSide": "R",
+          "uv": [
+            0.6526315808296204,
+            0.21052631735801697
+          ],
+          "lattice_x_px": 525.178125,
+          "contact_count": 46
+        },
+        {
+          "index": 112257,
+          "body_id": 167499,
+          "slot": 1130,
+          "rootSide": "R",
+          "uv": [
+            0.6526315808296204,
+            0.21052631735801697
+          ],
+          "lattice_x_px": 525.178125,
+          "contact_count": 49
+        },
+        {
+          "index": 112852,
+          "body_id": 169729,
+          "slot": 1184,
+          "rootSide": "R",
+          "uv": [
+            0.6526315808296204,
+            0.21052631735801697
+          ],
+          "lattice_x_px": 525.178125,
+          "contact_count": 39
+        },
+        {
+          "index": 113742,
+          "body_id": 173459,
+          "slot": 1279,
+          "rootSide": "R",
+          "uv": [
+            0.6526315808296204,
+            0.21052631735801697
+          ],
+          "lattice_x_px": 525.178125,
+          "contact_count": 37
+        },
+        {
+          "index": 114186,
+          "body_id": 175268,
+          "slot": 1315,
+          "rootSide": "R",
+          "uv": [
+            0.6526315808296204,
+            0.21052631735801697
+          ],
+          "lattice_x_px": 525.178125,
+          "contact_count": 54
+        },
+        {
+          "index": 121069,
+          "body_id": 215865,
+          "slot": 2207,
+          "rootSide": "R",
+          "uv": [
+            0.6526315808296204,
+            0.21052631735801697
+          ],
+          "lattice_x_px": 525.178125,
+          "contact_count": 38
+        }
+      ],
+      "col_id": 13,
+      "pair": 6,
+      "split": "heldout",
+      "block": 3
+    },
+    {
+      "eye": "L",
+      "hex": [
+        27,
+        32
+      ],
+      "l1": 131816,
+      "mi1": 15599,
+      "tm3": 69741,
+      "t4_shared_example": 89675,
+      "t4_label": "T4a",
+      "t4_shared_count": 18,
+      "mi1_t4_count": 32,
+      "tm3_t4_count": 7,
+      "l1_mi1_contacts": 95,
+      "l1_tm3_contacts": 35,
+      "l1_tm3_runner_up": 13,
+      "l1_body_id": 523442,
+      "mi1_body_id": 27287,
+      "tm3_body_id": 92189,
+      "t4_body_id": 119920,
+      "retina": [
+        {
+          "index": 119552,
+          "body_id": 204219,
+          "slot": 1918,
+          "rootSide": "L",
+          "uv": [
+            0.34285715222358704,
+            0.21212121844291687
+          ],
+          "lattice_x_px": 257.596875,
+          "contact_count": 23
+        },
+        {
+          "index": 121310,
+          "body_id": 218258,
+          "slot": 2273,
+          "rootSide": "L",
+          "uv": [
+            0.34285715222358704,
+            0.21212121844291687
+          ],
+          "lattice_x_px": 257.596875,
+          "contact_count": 27
+        },
+        {
+          "index": 164904,
+          "body_id": 953381,
+          "slot": 3326,
+          "rootSide": "L",
+          "uv": [
+            0.34285715222358704,
+            0.21212121844291687
+          ],
+          "lattice_x_px": 257.596875,
+          "contact_count": 24
+        }
+      ],
+      "col_id": 14,
+      "pair": 7,
+      "split": "heldout",
+      "block": 3
+    },
+    {
+      "eye": "R",
+      "hex": [
+        27,
+        32
+      ],
+      "l1": 12781,
+      "mi1": 30281,
+      "tm3": 74051,
+      "t4_shared_example": 92890,
+      "t4_label": "T4d",
+      "t4_shared_count": 16,
+      "mi1_t4_count": 34,
+      "tm3_t4_count": 3,
+      "l1_mi1_contacts": 69,
+      "l1_tm3_contacts": 23,
+      "l1_tm3_runner_up": 17,
+      "l1_body_id": 24116,
+      "mi1_body_id": 43905,
+      "tm3_body_id": 97951,
+      "t4_body_id": 124801,
+      "retina": [
+        {
+          "index": 96213,
+          "body_id": 130185,
+          "slot": 311,
+          "rootSide": "R",
+          "uv": [
+            0.6631578803062439,
+            0.18421052396297455
+          ],
+          "lattice_x_px": 513.1968750000001,
+          "contact_count": 55
+        },
+        {
+          "index": 100200,
+          "body_id": 137126,
+          "slot": 411,
+          "rootSide": "R",
+          "uv": [
+            0.6631578803062439,
+            0.18421052396297455
+          ],
+          "lattice_x_px": 513.1968750000001,
+          "contact_count": 39
+        },
+        {
+          "index": 106986,
+          "body_id": 151553,
+          "slot": 708,
+          "rootSide": "R",
+          "uv": [
+            0.6631578803062439,
+            0.18421052396297455
+          ],
+          "lattice_x_px": 513.1968750000001,
+          "contact_count": 58
+        },
+        {
+          "index": 107958,
+          "body_id": 154050,
+          "slot": 766,
+          "rootSide": "R",
+          "uv": [
+            0.6631578803062439,
+            0.18421052396297455
+          ],
+          "lattice_x_px": 513.1968750000001,
+          "contact_count": 41
+        },
+        {
+          "index": 108059,
+          "body_id": 154335,
+          "slot": 774,
+          "rootSide": "R",
+          "uv": [
+            0.6631578803062439,
+            0.18421052396297455
+          ],
+          "lattice_x_px": 513.1968750000001,
+          "contact_count": 40
+        },
+        {
+          "index": 112173,
+          "body_id": 167200,
+          "slot": 1121,
+          "rootSide": "R",
+          "uv": [
+            0.6631578803062439,
+            0.18421052396297455
+          ],
+          "lattice_x_px": 513.1968750000001,
+          "contact_count": 51
+        }
+      ],
+      "col_id": 15,
+      "pair": 7,
+      "split": "heldout",
+      "block": 3
+    }
+  ],
+  "targets": [
+    {
+      "pair": 0,
+      "block": 0,
+      "split": "calibration",
+      "eye": "L",
+      "column": 0,
+      "target_type": "mi1",
+      "target_index": 57261,
+      "cell_id": 76128
+    },
+    {
+      "pair": 0,
+      "block": 0,
+      "split": "calibration",
+      "eye": "L",
+      "column": 0,
+      "target_type": "tm3",
+      "target_index": 143349,
+      "cell_id": 566493
+    },
+    {
+      "pair": 0,
+      "block": 0,
+      "split": "calibration",
+      "eye": "R",
+      "column": 1,
+      "target_type": "mi1",
+      "target_index": 23911,
+      "cell_id": 36684
+    },
+    {
+      "pair": 0,
+      "block": 0,
+      "split": "calibration",
+      "eye": "R",
+      "column": 1,
+      "target_type": "tm3",
+      "target_index": 46598,
+      "cell_id": 63021
+    },
+    {
+      "pair": 1,
+      "block": 0,
+      "split": "calibration",
+      "eye": "L",
+      "column": 2,
+      "target_type": "mi1",
+      "target_index": 28602,
+      "cell_id": 42001
+    },
+    {
+      "pair": 1,
+      "block": 0,
+      "split": "calibration",
+      "eye": "L",
+      "column": 2,
+      "target_type": "tm3",
+      "target_index": 128510,
+      "cell_id": 516647
+    },
+    {
+      "pair": 1,
+      "block": 0,
+      "split": "calibration",
+      "eye": "R",
+      "column": 3,
+      "target_type": "mi1",
+      "target_index": 25691,
+      "cell_id": 38708
+    },
+    {
+      "pair": 1,
+      "block": 0,
+      "split": "calibration",
+      "eye": "R",
+      "column": 3,
+      "target_type": "tm3",
+      "target_index": 53417,
+      "cell_id": 71361
+    },
+    {
+      "pair": 2,
+      "block": 1,
+      "split": "validation",
+      "eye": "L",
+      "column": 4,
+      "target_type": "mi1",
+      "target_index": 133781,
+      "cell_id": 529064
+    },
+    {
+      "pair": 2,
+      "block": 1,
+      "split": "validation",
+      "eye": "L",
+      "column": 4,
+      "target_type": "tm3",
+      "target_index": 95948,
+      "cell_id": 129763
+    },
+    {
+      "pair": 2,
+      "block": 1,
+      "split": "validation",
+      "eye": "R",
+      "column": 5,
+      "target_type": "mi1",
+      "target_index": 25827,
+      "cell_id": 38857
+    },
+    {
+      "pair": 2,
+      "block": 1,
+      "split": "validation",
+      "eye": "R",
+      "column": 5,
+      "target_type": "tm3",
+      "target_index": 58681,
+      "cell_id": 77910
+    },
+    {
+      "pair": 3,
+      "block": 1,
+      "split": "validation",
+      "eye": "L",
+      "column": 6,
+      "target_type": "mi1",
+      "target_index": 11704,
+      "cell_id": 22903
+    },
+    {
+      "pair": 3,
+      "block": 1,
+      "split": "validation",
+      "eye": "L",
+      "column": 6,
+      "target_type": "tm3",
+      "target_index": 76227,
+      "cell_id": 100925
+    },
+    {
+      "pair": 3,
+      "block": 1,
+      "split": "validation",
+      "eye": "R",
+      "column": 7,
+      "target_type": "mi1",
+      "target_index": 29359,
+      "cell_id": 42856
+    },
+    {
+      "pair": 3,
+      "block": 1,
+      "split": "validation",
+      "eye": "R",
+      "column": 7,
+      "target_type": "tm3",
+      "target_index": 99305,
+      "cell_id": 135467
+    },
+    {
+      "pair": 4,
+      "block": 2,
+      "split": "heldout",
+      "eye": "L",
+      "column": 8,
+      "target_type": "mi1",
+      "target_index": 90505,
+      "cell_id": 121187
+    },
+    {
+      "pair": 4,
+      "block": 2,
+      "split": "heldout",
+      "eye": "L",
+      "column": 8,
+      "target_type": "tm3",
+      "target_index": 131904,
+      "cell_id": 523656
+    },
+    {
+      "pair": 4,
+      "block": 2,
+      "split": "heldout",
+      "eye": "R",
+      "column": 9,
+      "target_type": "mi1",
+      "target_index": 30091,
+      "cell_id": 43689
+    },
+    {
+      "pair": 4,
+      "block": 2,
+      "split": "heldout",
+      "eye": "R",
+      "column": 9,
+      "target_type": "tm3",
+      "target_index": 64340,
+      "cell_id": 85009
+    },
+    {
+      "pair": 5,
+      "block": 2,
+      "split": "heldout",
+      "eye": "L",
+      "column": 10,
+      "target_type": "mi1",
+      "target_index": 132284,
+      "cell_id": 524376
+    },
+    {
+      "pair": 5,
+      "block": 2,
+      "split": "heldout",
+      "eye": "L",
+      "column": 10,
+      "target_type": "tm3",
+      "target_index": 143423,
+      "cell_id": 568214
+    },
+    {
+      "pair": 5,
+      "block": 2,
+      "split": "heldout",
+      "eye": "R",
+      "column": 11,
+      "target_type": "mi1",
+      "target_index": 29275,
+      "cell_id": 42758
+    },
+    {
+      "pair": 5,
+      "block": 2,
+      "split": "heldout",
+      "eye": "R",
+      "column": 11,
+      "target_type": "tm3",
+      "target_index": 55545,
+      "cell_id": 74044
+    },
+    {
+      "pair": 6,
+      "block": 3,
+      "split": "heldout",
+      "eye": "L",
+      "column": 12,
+      "target_type": "mi1",
+      "target_index": 29998,
+      "cell_id": 43577
+    },
+    {
+      "pair": 6,
+      "block": 3,
+      "split": "heldout",
+      "eye": "L",
+      "column": 12,
+      "target_type": "tm3",
+      "target_index": 48919,
+      "cell_id": 65817
+    },
+    {
+      "pair": 6,
+      "block": 3,
+      "split": "heldout",
+      "eye": "R",
+      "column": 13,
+      "target_type": "mi1",
+      "target_index": 31250,
+      "cell_id": 45008
+    },
+    {
+      "pair": 6,
+      "block": 3,
+      "split": "heldout",
+      "eye": "R",
+      "column": 13,
+      "target_type": "tm3",
+      "target_index": 79106,
+      "cell_id": 104885
+    },
+    {
+      "pair": 7,
+      "block": 3,
+      "split": "heldout",
+      "eye": "L",
+      "column": 14,
+      "target_type": "mi1",
+      "target_index": 15599,
+      "cell_id": 27287
+    },
+    {
+      "pair": 7,
+      "block": 3,
+      "split": "heldout",
+      "eye": "L",
+      "column": 14,
+      "target_type": "tm3",
+      "target_index": 69741,
+      "cell_id": 92189
+    },
+    {
+      "pair": 7,
+      "block": 3,
+      "split": "heldout",
+      "eye": "R",
+      "column": 15,
+      "target_type": "mi1",
+      "target_index": 30281,
+      "cell_id": 43905
+    },
+    {
+      "pair": 7,
+      "block": 3,
+      "split": "heldout",
+      "eye": "R",
+      "column": 15,
+      "target_type": "tm3",
+      "target_index": 74051,
+      "cell_id": 97951
+    }
+  ]
+}

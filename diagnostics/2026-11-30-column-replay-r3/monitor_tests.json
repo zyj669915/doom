@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-11-30T12:59:02Z",
+  "monitor_module_sha256": "660cb3a698c41c62fc551b660ae9506720f5397d7ce0dfb73b8357112e2e22b0",
+  "guard_module_sha256": "e3cdc4bd7263f754b69aa0082669c21724adfc521ba707b35c3912e2692c3c4b",
+  "all_passed": true,
+  "thresholds_unchanged": [
+    3221225472,
+    536870912
+  ],
+  "cases": [
+    {
+      "name": "normal_write",
+      "purpose": "正常资源采样与原子报告写入",
+      "status": "PASS",
+      "seconds": 1.33,
+      "evidence": {
+        "target_parses": true,
+        "sample_count": 4,
+        "write_publish_attempts": 4,
+        "stop_requested": false,
+        "leftover_tmp": []
+      }
+    },
+    {
+      "name": "transient_lock_recovered",
+      "purpose": "目标文件被短暂占用时有限重试后恢复",
+      "status": "PASS",
+      "seconds": 0.59,
+      "evidence": {
+        "retry_events": [
+          {
+            "attempts": 4,
+            "wait_seconds": 0.35,
+            "recovered_at_utc": "2026-11-30T12:59:00.013442+00:00",
+            "error": "PermissionError: [WinError 5] 拒绝访问。: 'D:\\\\doom\\\\diagnostics\\\\2026-11-30-column-replay-r3\\\\monitor_tests_sandbox\\\\transient\\\\.trace.json.g9mz5i5f.tmp' -> 'D:\\\\doom\\\\diagnostics\\\\2026-11-30-column-replay-r3\\\\monitor_tests_sandbox\\\\transient\\\\trace.json'"
+          }
+        ],
+        "stop_requested": false,
+        "write_errors": [],
+        "reader_errors": [],
+        "on_disk_sample_count": 2
+      }
+    },
+    {
+      "name": "persistent_lock_fail_closed",
+      "purpose": "目标文件持续占用时重试耗尽并安全停止",
+      "status": "PASS",
+      "seconds": 1.0,
+      "evidence": {
+        "stop_requested": true,
+        "stop_codes": [
+          "REPORT_WRITE"
+        ],
+        "write_errors": [
+          "资源报告原子写入失败（共尝试 5 次）：[WinError 5] 拒绝访问。: 'D:\\\\doom\\\\diagnostics\\\\2026-11-30-column-replay-r3\\\\monitor_tests_sandbox\\\\persistent\\\\.trace.json.5u6a_mkm.tmp' -> 'D:\\\\doom\\\\diagnostics\\\\2026-11-30-column-replay-r3\\\\monitor_tests_sandbox\\\\persistent\\\\trace.json'"
+        ],
+        "fatal_notes": [
+          "trace.json.fatal-20261130T125901Z.json"
+        ],
+        "on_disk_intact": true,
+        "blocked_seconds": 0.95,
+        "leftover_tmp": []
+      }
+    },
+    {
+      "name": "reserve_threshold_stop",
+      "purpose": "可用内存低于安全余量时安全停止",
+      "status": "PASS",
+      "seconds": 0.06,
+      "evidence": {
+        "stop_codes": [
+          "RESERVE_RAM",
+          "RESERVE_COMMIT"
+        ],
+        "safe_stop_reasons": [
+          "系统 ram 可用量低于安全余量 1000000000000000 字节，请在转移边界保存并退出。",
+          "系统 commit 可用量低于安全余量 1000000000000000 字节，请在转移边界保存并退出。"
+        ],
+        "thresholds_restored": true
+      }
+    },
+    {
+      "name": "sample_failure_stop",
+      "purpose": "资源采样失败判为未知并安全停止",
+      "status": "PASS",
+      "seconds": 0.03,
+      "evidence": {
+        "stop_codes": [
+          "SAMPLE_UNKNOWN"
+        ],
+        "sample_errors": [
+          "资源监视采样失败：simulated probe failure"
+        ]
+      }
+    },
+    {
+      "name": "monitor_thread_death",
+      "purpose": "采样线程异常终止时置停止标志",
+      "status": "PASS",
+      "seconds": 0.36,
+      "evidence": {
+        "thread_alive_after_crash": false,
+        "stop_codes": [
+          "MONITOR_THREAD"
+        ],
+        "sample_errors": [
+          "资源监视线程异常终止：RuntimeError('simulated sampling thread crash')"
+        ]
+      }
+    },
+    {
+      "name": "crash_preserves_records",
+      "purpose": "进程强制中断后报告与原始数据保留",
+      "status": "PASS",
+      "seconds": 1.52,
+      "evidence": {
+        "child_returncode": 7,
+        "report_active_without_finish": true,
+        "raw_data_preserved": true,
+        "leftover_tmp": [],
+        "child_stderr": ""
+      }
+    }
+  ]
+}

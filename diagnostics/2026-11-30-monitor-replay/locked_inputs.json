@@ -1,0 +1,24 @@
+{
+  "prior_manifest_sha256": "dcfd8a84e558dd181481c35c58030a10c1a65ec6a15fd8a46d629b7252aca658",
+  "config_sha256": "4a609ba1ceca85ca73663696f2a3f00e6228ec04d27113576205f33616034761",
+  "column_mapping_sha256": "fd7da500d9164a89dba1a73f3f21d11a6c6162f3c33387b02b13dd22a203e7ca",
+  "heldout_hex": [
+    [
+      10,
+      22
+    ],
+    [
+      11,
+      23
+    ],
+    [
+      27,
+      31
+    ],
+    [
+      27,
+      32
+    ]
+  ],
+  "graph_sha256": "f4d41f011e97e510761d011634891b1c082f61f91463eb586ee9cf8c6371b1d1"
+}

@@ -1,0 +1,63 @@
+{
+  "status": "UNVERIFIED",
+  "motion_windows_executed": 0,
+  "motion_delivery_eligible_pairs": null,
+  "anatomical_holdout_pairs": 4,
+  "spatial_holdout_blocks": 2,
+  "first_attempt": {
+    "status": "FAILED",
+    "reason": "zero L1 delivery or natural trace diverges from independent replay",
+    "scope": "fixed gray only",
+    "natural_parity": {
+      "max_abs_v_mv": 3.814697265625e-06,
+      "max_abs_g_mv": 1.9073486328125e-06,
+      "discrete_equal": true,
+      "pass": true
+    }
+  },
+  "corrected_attempt": {
+    "status": "FAILED",
+    "stage": "before first motion capture",
+    "reason": [
+      "无法可靠写入资源报告，按保守原则请求安全停止。"
+    ],
+    "write_errors": [
+      "资源报告原子写入失败：[WinError 5] 拒绝访问。: 'D:\\\\doom\\\\diagnostics\\\\2026-11-30-column-replay\\\\.replay_resource_trace.json.1mfskf49.tmp' -> 'D:\\\\doom\\\\diagnostics\\\\2026-11-30-column-replay\\\\replay_resource_trace.json'"
+    ],
+    "sample_errors": [],
+    "ram_available_bytes_min": 8426221568,
+    "commit_available_bytes_min": 9699803136
+  },
+  "static_gray": {
+    "status": "VERIFIED",
+    "source_l1_events": 908,
+    "total_target_edges_events": 1215,
+    "by_type": {
+      "mi1": {
+        "targets": 16,
+        "with_l1_events": 14,
+        "total_spikes": 0,
+        "offered_l1_edge_events": 109,
+        "max_v_peak_to_peak_mv": 10.737220764160156
+      },
+      "tm3": {
+        "targets": 16,
+        "with_l1_events": 16,
+        "total_spikes": 0,
+        "offered_l1_edge_events": 1106,
+        "max_v_peak_to_peak_mv": 10.414436340332031
+      }
+    }
+  },
+  "positive_control": {
+    "status": "VERIFIED",
+    "l1_inhibitory_ticks": [
+      18
+    ],
+    "background_excitatory_ticks": [
+      18
+    ],
+    "max_capture_error_mv": 1.7739812143702238e-05,
+    "max_replay_error_mv": 1.7739812143702238e-05
+  }
+}

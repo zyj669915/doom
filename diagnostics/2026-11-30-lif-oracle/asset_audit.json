@@ -1,0 +1,3563 @@
+{
+  "runtime_hashes": {
+    "D:\\fly\\doomfly\\outputs\\doom\\malecns_v1\\graph.npz": {
+      "bytes": 250157214,
+      "sha256": "f4d41f011e97e510761d011634891b1c082f61f91463eb586ee9cf8c6371b1d1",
+      "links": 1,
+      "file_id": 562949953628159,
+      "device": 3471472186
+    },
+    "D:\\fly\\doomfly\\outputs\\doom\\malecns_v1\\manifest.json": {
+      "bytes": 3544,
+      "sha256": "3541b59424bb163d4c7cdf17505ec75ced4d25a6215dd4560551259201e1910a",
+      "links": 1,
+      "file_id": 562949953474070,
+      "device": 3471472186
+    },
+    "D:\\doom\\data-reference\\manifest.json": {
+      "bytes": 3544,
+      "sha256": "3541b59424bb163d4c7cdf17505ec75ced4d25a6215dd4560551259201e1910a",
+      "links": 1,
+      "file_id": 562949953833674,
+      "device": 3471472186
+    },
+    "D:\\doomfly\\outputs\\doom\\malecns_v1\\manifest.json": {
+      "bytes": 3395,
+      "sha256": "27d386088b03071566c4d21f438b154e1c2ab0169cab95473d585163b26dba2c",
+      "links": 1,
+      "file_id": 562949953833062,
+      "device": 3471472186
+    },
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\normalized\\neurons.feather": {
+      "bytes": 7417802,
+      "sha256": "ad4d4ed9990a31c75069a8d714bc3410f74fad268fbdd009ab3eb1c9501b1e80",
+      "links": 1,
+      "file_id": 844424930229185,
+      "device": 3471472186
+    },
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\normalized\\report.json": {
+      "bytes": 3984,
+      "sha256": "3fdc08563a78c842771962ee9a8ae5a8fe674efe3b34277c1b18862ecb7e9d5a",
+      "links": 1,
+      "file_id": 844424930292804,
+      "device": 3471472186
+    },
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\source.lock.json": {
+      "bytes": 870,
+      "sha256": "25b1b841a7425e5c4c0784a0f81b40289b5fb819a0078f2b0d6d371c239ca637",
+      "links": 1,
+      "file_id": 1407374883625824,
+      "device": 3471472186
+    },
+    "D:\\fly\\brain-snapshot\\v0-original\\malecns_v1\\source.lock.json": {
+      "bytes": 870,
+      "sha256": "25b1b841a7425e5c4c0784a0f81b40289b5fb819a0078f2b0d6d371c239ca637",
+      "links": 1,
+      "file_id": 2251799814005650,
+      "device": 3471472186
+    },
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\annotations.feather": {
+      "bytes": 14483314,
+      "sha256": "2177e246113e4cfbf1e7772ec37c6da1955ff22e8063d0b1f833101f99a9a3b2",
+      "links": 2,
+      "file_id": 844424930298437,
+      "device": 3471472186
+    },
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\neurotransmitters.feather": {
+      "bytes": 43282834,
+      "sha256": "95c9289220663abeb3409f3ad9e5a7f8a53f8093f5139d15502cd08da8879621",
+      "links": 1,
+      "file_id": 562949953578186,
+      "device": 3471472186
+    },
+    "D:\\fly\\brain-snapshot\\v0-original\\malecns_v1\\annotations.feather": {
+      "bytes": 14483314,
+      "sha256": "2177e246113e4cfbf1e7772ec37c6da1955ff22e8063d0b1f833101f99a9a3b2",
+      "links": 1,
+      "file_id": 1688849860584126,
+      "device": 3471472186
+    },
+    "D:\\fly\\brain-snapshot\\v0-original\\malecns_v1\\neurotransmitters.feather": {
+      "bytes": 43282834,
+      "sha256": "95c9289220663abeb3409f3ad9e5a7f8a53f8093f5139d15502cd08da8879621",
+      "links": 1,
+      "file_id": 1688849860584298,
+      "device": 3471472186
+    },
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\edges.feather": {
+      "bytes": 1051241946,
+      "links": 2,
+      "file_id": 562949953587782,
+      "device": 3471472186,
+      "expected_sha256": "e35da783d1c686b2b58b3b87cd6a403ae43bfcfba8bff28e08ef752c1a56afc1",
+      "sha256_status": "not recomputed"
+    },
+    "D:\\fly\\brain-snapshot\\v0-original\\malecns_v1\\edges.feather": {
+      "bytes": 1051241946,
+      "links": 1,
+      "file_id": 4785074604401408,
+      "device": 3471472186,
+      "expected_sha256": "e35da783d1c686b2b58b3b87cd6a403ae43bfcfba8bff28e08ef752c1a56afc1",
+      "sha256_status": "not recomputed"
+    }
+  },
+  "historical_source_check": {
+    "passed": true,
+    "checked_at": "2026-09-05T19:57:51Z",
+    "dataset": "MaleCNS v1.0 male brain and VNC",
+    "neurons": 166700,
+    "retained_glia": 0,
+    "source_sha256": {
+      "annotations.feather": "2177e246113e4cfbf1e7772ec37c6da1955ff22e8063d0b1f833101f99a9a3b2",
+      "neurotransmitters.feather": "95c9289220663abeb3409f3ad9e5a7f8a53f8093f5139d15502cd08da8879621",
+      "edges.feather": "e35da783d1c686b2b58b3b87cd6a403ae43bfcfba8bff28e08ef752c1a56afc1"
+    },
+    "graph_sha256": "346b8af85a11af13b8324e18669812c1924569e7d1adcb4e6f45cc461a2c344b",
+    "edge_checks": {
+      "source_edges": 151856684,
+      "retained_edges": 25582938,
+      "source_contacts": 311833243,
+      "retained_contacts": 124177617,
+      "weight_one_edges": 10299701,
+      "self_edges": 101
+    },
+    "all_source_rows_checked": true,
+    "all_runtime_edges_checked": true,
+    "checks": [
+      "Source SHA-256 and sizes match lock",
+      "Exact source neuron IDs and cell types",
+      "Consensus neurotransmitter join",
+      "Every source edge rejoined independently using pandas index",
+      "Every normalized endpoint and contact count",
+      "Every runtime CSR endpoint and signed weight",
+      "Readout IDs, types and sides",
+      "Sensory cell classes and UV bounds"
+    ],
+    "biological_dynamics_validated": false
+  },
+  "graph_hash_matches_historical": false,
+  "source_loaded_hash_matches_lock": {
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\annotations.feather": true,
+    "D:\\fly\\brain-snapshot\\v0-original\\malecns_v1\\annotations.feather": true,
+    "D:\\fly\\doomfly\\connectome_data\\malecns_v1\\neurotransmitters.feather": true,
+    "D:\\fly\\brain-snapshot\\v0-original\\malecns_v1\\neurotransmitters.feather": true
+  },
+  "raw_schema": {
+    "annotations": [
+      [
+        "assignedOlHex1",
+        "double"
+      ],
+      [
+        "assignedOlHex2",
+        "double"
+      ],
+      [
+        "bodyId",
+        "int64"
+      ],
+      [
+        "flywireType",
+        "string"
+      ],
+      [
+        "group",
+        "double"
+      ],
+      [
+        "instance",
+        "string"
+      ],
+      [
+        "somaSide",
+        "string"
+      ],
+      [
+        "statusLabel",
+        "dictionary<values=string, indices=int8, ordered=1>"
+      ],
+      [
+        "superclass",
+        "string"
+      ],
+      [
+        "type",
+        "string"
+      ],
+      [
+        "vfbId",
+        "string"
+      ],
+      [
+        "hemibrainType",
+        "string"
+      ],
+      [
+        "itoleeHl",
+        "string"
+      ],
+      [
+        "supertype",
+        "string"
+      ],
+      [
+        "birthtime",
+        "string"
+      ],
+      [
+        "mancBodyid",
+        "double"
+      ],
+      [
+        "mancGroup",
+        "double"
+      ],
+      [
+        "mancType",
+        "string"
+      ],
+      [
+        "subclass",
+        "string"
+      ],
+      [
+        "synonyms",
+        "string"
+      ],
+      [
+        "class",
+        "string"
+      ],
+      [
+        "rootSide",
+        "string"
+      ],
+      [
+        "somaNeuromere",
+        "string"
+      ],
+      [
+        "trumanHl",
+        "string"
+      ],
+      [
+        "dimorphism",
+        "string"
+      ],
+      [
+        "matchingNotes",
+        "string"
+      ],
+      [
+        "entryNerve",
+        "string"
+      ],
+      [
+        "mancSerial",
+        "double"
+      ],
+      [
+        "mcnsSerial",
+        "double"
+      ],
+      [
+        "serialMotif",
+        "string"
+      ],
+      [
+        "fruDsx",
+        "string"
+      ],
+      [
+        "exitNerve",
+        "string"
+      ],
+      [
+        "receptorType",
+        "string"
+      ],
+      [
+        "somaLocation",
+        "list<item: int64>"
+      ],
+      [
+        "tosomaLocation",
+        "list<item: int64>"
+      ],
+      [
+        "status",
+        "string"
+      ]
+    ],
+    "neurotransmitters": [
+      [
+        "body",
+        "int64"
+      ],
+      [
+        "cell_type",
+        "string"
+      ],
+      [
+        "total_nt_predictions",
+        "int32"
+      ],
+      [
+        "predicted_nt_confidence",
+        "double"
+      ],
+      [
+        "predicted_nt",
+        "string"
+      ],
+      [
+        "ground_truth",
+        "string"
+      ],
+      [
+        "celltype_total_nt_predictions",
+        "int32"
+      ],
+      [
+        "celltype_predicted_nt",
+        "string"
+      ],
+      [
+        "celltype_predicted_nt_confidence",
+        "double"
+      ],
+      [
+        "consensus_nt",
+        "string"
+      ]
+    ],
+    "nt_non_null": {
+      "body": 1835518,
+      "cell_type": 164446,
+      "total_nt_predictions": 1835518,
+      "predicted_nt_confidence": 1834661,
+      "predicted_nt": 1835518,
+      "ground_truth": 85484,
+      "celltype_total_nt_predictions": 1835518,
+      "celltype_predicted_nt": 1835518,
+      "celltype_predicted_nt_confidence": 164445,
+      "consensus_nt": 1835518
+    },
+    "nt_row_count": 1835518,
+    "normalized_edges": [
+      [
+        "pre_index",
+        "uint32"
+      ],
+      [
+        "post_index",
+        "uint32"
+      ],
+      [
+        "synapse_count",
+        "uint32"
+      ]
+    ]
+  },
+  "matching": {
+    "graph_id_normalized_order": true,
+    "graph_superclass_matches": true,
+    "nt_consensus_rejoin_matches_all_normalized": true,
+    "readout_id_type_side_match": true
+  },
+  "graph": {
+    "n": 166700,
+    "edges": 25582938,
+    "contacts": 124177617,
+    "self_edges": 101,
+    "single_contact_edges": 10299701,
+    "unknown_edges": 1023803,
+    "unknown_contacts": 3232234,
+    "sign_or_scale_mismatches": 0,
+    "unknown_sign_neurons": 3718,
+    "unknown_category": {
+      "unclear": 2999,
+      "dopamine": 392,
+      "": 178,
+      "octopamine": 101,
+      "serotonin": 48
+    },
+    "weight_min_mv": -712.5250244140625,
+    "weight_max_mv": 516.4500122070312,
+    "max_out_degree": 11203,
+    "lamina": 7114,
+    "sugar": 23,
+    "initial_active": 10472
+  },
+  "normalized": {
+    "edges": 25582938,
+    "contacts": 124177617
+  },
+  "retina": {
+    "mapped": 3335,
+    "total_R1_R6": 3377,
+    "unique_uv": 825,
+    "unique_hexes": 556,
+    "annotation_root_sides": {
+      "R": 2228,
+      "L": 1107
+    },
+    "u_threshold_vs_root_side_discrepancies": 229,
+    "projection_confidence_median": 1.0,
+    "projection_confidence_below_0_8": 15
+  },
+  "typed_candidates": {
+    "R1-R6": {
+      "R1-R6": 3377
+    },
+    "L1": {
+      "L1": 1776
+    },
+    "L2": {
+      "L2": 1779
+    },
+    "L3": {
+      "L3": 1772
+    },
+    "Mi1": {
+      "Mi1": 1773
+    },
+    "Tm3": {
+      "Tm3": 2054
+    },
+    "T4": {
+      "T4c": 1778,
+      "T4d": 1709,
+      "T4b": 1690,
+      "T4a": 1684,
+      "T4_unclear": 4
+    },
+    "T5": {
+      "T5c": 1720,
+      "T5b": 1715,
+      "T5a": 1664,
+      "T5d": 1620,
+      "T5a_unclear": 1
+    }
+  },
+  "readouts": [
+    {
+      "index": 48,
+      "id": "10059",
+      "type": "DNp20",
+      "side": "R",
+      "graph_id": "10059",
+      "type_normalized": "DNp20",
+      "side_annotation": "R",
+      "superclass": "descending_neuron"
+    },
+    {
+      "index": 146,
+      "id": "10162",
+      "type": "DNp20",
+      "side": "L",
+      "graph_id": "10162",
+      "type_normalized": "DNp20",
+      "side_annotation": "L",
+      "superclass": "descending_neuron"
+    },
+    {
+      "index": 306,
+      "id": "10331",
+      "type": "MN9",
+      "side": "L",
+      "graph_id": "10331",
+      "type_normalized": "MN9",
+      "side_annotation": "L",
+      "superclass": "cb_motor"
+    },
+    {
+      "index": 332,
+      "id": "10360",
+      "type": "DNa02",
+      "side": "R",
+      "graph_id": "10360",
+      "type_normalized": "DNa02",
+      "side_annotation": "R",
+      "superclass": "descending_neuron"
+    },
+    {
+      "index": 489,
+      "id": "10527",
+      "type": "DNpe017",
+      "side": "L",
+      "graph_id": "10527",
+      "type_normalized": "DNpe017",
+      "side_annotation": "L",
+      "superclass": "descending_neuron"
+    },
+    {
+      "index": 706,
+      "id": "10763",
+      "type": "MDN",
+      "side": "R",
+      "graph_id": "10763",
+      "type_normalized": "MDN",
+      "side_annotation": "R",
+      "superclass": "descending_neuron"
+    },
+    {
+      "index": 725,
+      "id": "10783",
+      "type": "DNp09",
+      "side": "L",
+      "graph_id": "10783",
+      "type_normalized": "DNp09",
+      "side_annotation": "L",
+      "superclass": "descending_neuron"
+    },
+    {
+      "index": 1087,
+      "id": "11177",
+      "type": "DNp09",
+      "side": "R",
+      "graph_id": "11177",
+      "type_normalized": "DNp09",
+      "side_annotation": "R",
+      "superclass": "descending_neuron"
+    },
+    {
+      "index": 1196,
+      "id": "11288",
+      "type": "MDN",
+      "side": "L",
+      "graph_id": "11288",
+      "type_normalized": "MDN",
+      "side_annotation": "L",
+      "superclass": "descending_neuron"
+    },
+    {
+      "index": 1240,
+      "id": "11332",
+      "type": "MDN",
+      "side": "R",
+      "graph_id": "11332",
+      "type_normalized": "MDN",
+      "side_annotation": "R",
+      "superclass": "descending_neuron"
+    },
+    {
+      "index": 2194,
+      "id": "12348",
+      "type": "MDN",
+      "side": "L",
+      "graph_id": "12348",
+      "type_normalized": "MDN",
+      "side_annotation": "L",
+      "superclass": "descending_neuron"
+    },
+    {
+      "index": 6367,
+      "id": "16949",
+      "type": "MN9",
+      "side": "R",
+      "graph_id": "16949",
+      "type_normalized": "MN9",
+      "side_annotation": "R",
+      "superclass": "cb_motor"
+    },
+    {
+      "index": 131957,
+      "id": "523769",
+      "type": "DNa02",
+      "side": "L",
+      "graph_id": "523769",
+      "type_normalized": "DNa02",
+      "side_annotation": "L",
+      "superclass": "descending_neuron"
+    },
+    {
+      "index": 142493,
+      "id": "555871",
+      "type": "DNpe017",
+      "side": "R",
+      "graph_id": "555871",
+      "type_normalized": "DNpe017",
+      "side_annotation": "R",
+      "superclass": "descending_neuron"
+    }
+  ],
+  "directed_superclass_pairs": {
+    "ENS->ENS": {
+      "edges": 3,
+      "contacts": 3,
+      "positive_contacts": 3,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 3,
+      "unknown_sign_contacts": 3,
+      "unknown_contact_fraction": 1.0
+    },
+    "ENS->cb_endocrine": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "ascending_neuron->ascending_neuron": {
+      "edges": 110502,
+      "contacts": 656576,
+      "positive_contacts": 390879,
+      "negative_contacts": 265697,
+      "unknown_sign_edges": 3206,
+      "unknown_sign_contacts": 8772,
+      "unknown_contact_fraction": 0.01336022029437567
+    },
+    "ascending_neuron->cb_efferent": {
+      "edges": 29,
+      "contacts": 105,
+      "positive_contacts": 18,
+      "negative_contacts": 87,
+      "unknown_sign_edges": 3,
+      "unknown_sign_contacts": 4,
+      "unknown_contact_fraction": 0.0380952380952381
+    },
+    "ascending_neuron->cb_endocrine": {
+      "edges": 707,
+      "contacts": 7584,
+      "positive_contacts": 2671,
+      "negative_contacts": 4913,
+      "unknown_sign_edges": 80,
+      "unknown_sign_contacts": 310,
+      "unknown_contact_fraction": 0.04087552742616034
+    },
+    "ascending_neuron->cb_intrinsic": {
+      "edges": 229460,
+      "contacts": 1872674,
+      "positive_contacts": 1350206,
+      "negative_contacts": 522468,
+      "unknown_sign_edges": 5466,
+      "unknown_sign_contacts": 14923,
+      "unknown_contact_fraction": 0.007968818918829439
+    },
+    "ascending_neuron->cb_motor": {
+      "edges": 3299,
+      "contacts": 58610,
+      "positive_contacts": 42870,
+      "negative_contacts": 15740,
+      "unknown_sign_edges": 49,
+      "unknown_sign_contacts": 145,
+      "unknown_contact_fraction": 0.0024739805493943015
+    },
+    "ascending_neuron->cb_sensory": {
+      "edges": 5170,
+      "contacts": 24599,
+      "positive_contacts": 1005,
+      "negative_contacts": 23594,
+      "unknown_sign_edges": 77,
+      "unknown_sign_contacts": 126,
+      "unknown_contact_fraction": 0.005122159437375503
+    },
+    "ascending_neuron->cb_sensory_tbc": {
+      "edges": 28,
+      "contacts": 174,
+      "positive_contacts": 111,
+      "negative_contacts": 63,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 0.005747126436781609
+    },
+    "ascending_neuron->descending_neuron": {
+      "edges": 66490,
+      "contacts": 572657,
+      "positive_contacts": 382586,
+      "negative_contacts": 190071,
+      "unknown_sign_edges": 1619,
+      "unknown_sign_contacts": 5198,
+      "unknown_contact_fraction": 0.009076986747739048
+    },
+    "ascending_neuron->descending_neuron_tbc": {
+      "edges": 5,
+      "contacts": 21,
+      "positive_contacts": 1,
+      "negative_contacts": 20,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "ascending_neuron->efferent_ascending": {
+      "edges": 381,
+      "contacts": 2094,
+      "positive_contacts": 1634,
+      "negative_contacts": 460,
+      "unknown_sign_edges": 29,
+      "unknown_sign_contacts": 69,
+      "unknown_contact_fraction": 0.0329512893982808
+    },
+    "ascending_neuron->efferent_descending": {
+      "edges": 48,
+      "contacts": 166,
+      "positive_contacts": 35,
+      "negative_contacts": 131,
+      "unknown_sign_edges": 4,
+      "unknown_sign_contacts": 5,
+      "unknown_contact_fraction": 0.030120481927710843
+    },
+    "ascending_neuron->ol_intrinsic": {
+      "edges": 1502,
+      "contacts": 2534,
+      "positive_contacts": 2321,
+      "negative_contacts": 213,
+      "unknown_sign_edges": 1457,
+      "unknown_sign_contacts": 2290,
+      "unknown_contact_fraction": 0.9037095501183899
+    },
+    "ascending_neuron->sensory_ascending": {
+      "edges": 3219,
+      "contacts": 25961,
+      "positive_contacts": 3118,
+      "negative_contacts": 22843,
+      "unknown_sign_edges": 115,
+      "unknown_sign_contacts": 507,
+      "unknown_contact_fraction": 0.019529293940911366
+    },
+    "ascending_neuron->sensory_ascending_tbc": {
+      "edges": 12,
+      "contacts": 41,
+      "positive_contacts": 7,
+      "negative_contacts": 34,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 0.024390243902439025
+    },
+    "ascending_neuron->sensory_descending": {
+      "edges": 247,
+      "contacts": 1652,
+      "positive_contacts": 177,
+      "negative_contacts": 1475,
+      "unknown_sign_edges": 7,
+      "unknown_sign_contacts": 16,
+      "unknown_contact_fraction": 0.009685230024213076
+    },
+    "ascending_neuron->visual_centrifugal": {
+      "edges": 7116,
+      "contacts": 62973,
+      "positive_contacts": 51486,
+      "negative_contacts": 11487,
+      "unknown_sign_edges": 119,
+      "unknown_sign_contacts": 152,
+      "unknown_contact_fraction": 0.002413732869642545
+    },
+    "ascending_neuron->visual_projection": {
+      "edges": 3875,
+      "contacts": 24244,
+      "positive_contacts": 17085,
+      "negative_contacts": 7159,
+      "unknown_sign_edges": 407,
+      "unknown_sign_contacts": 567,
+      "unknown_contact_fraction": 0.023387229830061047
+    },
+    "ascending_neuron->visual_projection_tbc": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "ascending_neuron->vnc_efferent": {
+      "edges": 1525,
+      "contacts": 8190,
+      "positive_contacts": 5918,
+      "negative_contacts": 2272,
+      "unknown_sign_edges": 49,
+      "unknown_sign_contacts": 101,
+      "unknown_contact_fraction": 0.012332112332112332
+    },
+    "ascending_neuron->vnc_endocrine": {
+      "edges": 313,
+      "contacts": 1464,
+      "positive_contacts": 1173,
+      "negative_contacts": 291,
+      "unknown_sign_edges": 21,
+      "unknown_sign_contacts": 31,
+      "unknown_contact_fraction": 0.02117486338797814
+    },
+    "ascending_neuron->vnc_intrinsic": {
+      "edges": 294323,
+      "contacts": 1594274,
+      "positive_contacts": 1052508,
+      "negative_contacts": 541766,
+      "unknown_sign_edges": 8350,
+      "unknown_sign_contacts": 18388,
+      "unknown_contact_fraction": 0.011533776502658891
+    },
+    "ascending_neuron->vnc_motor": {
+      "edges": 12914,
+      "contacts": 136992,
+      "positive_contacts": 104985,
+      "negative_contacts": 32007,
+      "unknown_sign_edges": 263,
+      "unknown_sign_contacts": 725,
+      "unknown_contact_fraction": 0.005292279841158608
+    },
+    "ascending_neuron->vnc_sensory": {
+      "edges": 17381,
+      "contacts": 81764,
+      "positive_contacts": 5142,
+      "negative_contacts": 76622,
+      "unknown_sign_edges": 251,
+      "unknown_sign_contacts": 300,
+      "unknown_contact_fraction": 0.003669096423854019
+    },
+    "ascending_neuron->vnc_sensory_tbc": {
+      "edges": 19,
+      "contacts": 48,
+      "positive_contacts": 2,
+      "negative_contacts": 46,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "ascending_neuron->vnc_tbc": {
+      "edges": 242,
+      "contacts": 778,
+      "positive_contacts": 407,
+      "negative_contacts": 371,
+      "unknown_sign_edges": 8,
+      "unknown_sign_contacts": 9,
+      "unknown_contact_fraction": 0.011568123393316195
+    },
+    "cb_efferent->ascending_neuron": {
+      "edges": 5,
+      "contacts": 6,
+      "positive_contacts": 6,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 5,
+      "unknown_sign_contacts": 6,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_efferent->cb_efferent": {
+      "edges": 4,
+      "contacts": 8,
+      "positive_contacts": 8,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 4,
+      "unknown_sign_contacts": 8,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_efferent->cb_endocrine": {
+      "edges": 9,
+      "contacts": 11,
+      "positive_contacts": 11,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 9,
+      "unknown_sign_contacts": 11,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_efferent->cb_intrinsic": {
+      "edges": 18,
+      "contacts": 23,
+      "positive_contacts": 23,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 18,
+      "unknown_sign_contacts": 23,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_efferent->descending_neuron": {
+      "edges": 18,
+      "contacts": 26,
+      "positive_contacts": 26,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 18,
+      "unknown_sign_contacts": 26,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_endocrine->ascending_neuron": {
+      "edges": 58,
+      "contacts": 80,
+      "positive_contacts": 80,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 58,
+      "unknown_sign_contacts": 80,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_endocrine->cb_efferent": {
+      "edges": 3,
+      "contacts": 3,
+      "positive_contacts": 3,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 3,
+      "unknown_sign_contacts": 3,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_endocrine->cb_endocrine": {
+      "edges": 314,
+      "contacts": 596,
+      "positive_contacts": 596,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 314,
+      "unknown_sign_contacts": 596,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_endocrine->cb_intrinsic": {
+      "edges": 733,
+      "contacts": 2037,
+      "positive_contacts": 2037,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 508,
+      "unknown_sign_contacts": 992,
+      "unknown_contact_fraction": 0.48699067255768286
+    },
+    "cb_endocrine->cb_sensory": {
+      "edges": 6,
+      "contacts": 6,
+      "positive_contacts": 6,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 6,
+      "unknown_sign_contacts": 6,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_endocrine->descending_neuron": {
+      "edges": 94,
+      "contacts": 189,
+      "positive_contacts": 189,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 92,
+      "unknown_sign_contacts": 175,
+      "unknown_contact_fraction": 0.9259259259259259
+    },
+    "cb_endocrine->efferent_descending": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_endocrine->sensory_ascending": {
+      "edges": 5,
+      "contacts": 6,
+      "positive_contacts": 6,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 5,
+      "unknown_sign_contacts": 6,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_endocrine->sensory_descending": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_endocrine->visual_centrifugal": {
+      "edges": 3,
+      "contacts": 6,
+      "positive_contacts": 6,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 2,
+      "unknown_sign_contacts": 3,
+      "unknown_contact_fraction": 0.5
+    },
+    "cb_endocrine->visual_projection": {
+      "edges": 3,
+      "contacts": 3,
+      "positive_contacts": 3,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 3,
+      "unknown_sign_contacts": 3,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_intrinsic->ascending_neuron": {
+      "edges": 60298,
+      "contacts": 212075,
+      "positive_contacts": 82737,
+      "negative_contacts": 129338,
+      "unknown_sign_edges": 5547,
+      "unknown_sign_contacts": 15774,
+      "unknown_contact_fraction": 0.07437934692915242
+    },
+    "cb_intrinsic->cb_efferent": {
+      "edges": 42,
+      "contacts": 104,
+      "positive_contacts": 40,
+      "negative_contacts": 64,
+      "unknown_sign_edges": 4,
+      "unknown_sign_contacts": 4,
+      "unknown_contact_fraction": 0.038461538461538464
+    },
+    "cb_intrinsic->cb_endocrine": {
+      "edges": 6890,
+      "contacts": 45475,
+      "positive_contacts": 32373,
+      "negative_contacts": 13102,
+      "unknown_sign_edges": 1495,
+      "unknown_sign_contacts": 8926,
+      "unknown_contact_fraction": 0.19628367234744365
+    },
+    "cb_intrinsic->cb_intrinsic": {
+      "edges": 6815307,
+      "contacts": 34365451,
+      "positive_contacts": 21187374,
+      "negative_contacts": 13178077,
+      "unknown_sign_edges": 514431,
+      "unknown_sign_contacts": 1782356,
+      "unknown_contact_fraction": 0.0518647638292307
+    },
+    "cb_intrinsic->cb_motor": {
+      "edges": 12638,
+      "contacts": 197543,
+      "positive_contacts": 96362,
+      "negative_contacts": 101181,
+      "unknown_sign_edges": 686,
+      "unknown_sign_contacts": 4781,
+      "unknown_contact_fraction": 0.024202325569622818
+    },
+    "cb_intrinsic->cb_sensory": {
+      "edges": 103671,
+      "contacts": 371813,
+      "positive_contacts": 154054,
+      "negative_contacts": 217759,
+      "unknown_sign_edges": 16318,
+      "unknown_sign_contacts": 61456,
+      "unknown_contact_fraction": 0.1652873890907526
+    },
+    "cb_intrinsic->cb_sensory_tbc": {
+      "edges": 173,
+      "contacts": 1014,
+      "positive_contacts": 448,
+      "negative_contacts": 566,
+      "unknown_sign_edges": 8,
+      "unknown_sign_contacts": 11,
+      "unknown_contact_fraction": 0.010848126232741617
+    },
+    "cb_intrinsic->descending_neuron": {
+      "edges": 299360,
+      "contacts": 2732731,
+      "positive_contacts": 1501914,
+      "negative_contacts": 1230817,
+      "unknown_sign_edges": 11658,
+      "unknown_sign_contacts": 42413,
+      "unknown_contact_fraction": 0.015520371379400315
+    },
+    "cb_intrinsic->efferent_ascending": {
+      "edges": 54,
+      "contacts": 89,
+      "positive_contacts": 56,
+      "negative_contacts": 33,
+      "unknown_sign_edges": 10,
+      "unknown_sign_contacts": 15,
+      "unknown_contact_fraction": 0.16853932584269662
+    },
+    "cb_intrinsic->efferent_descending": {
+      "edges": 177,
+      "contacts": 861,
+      "positive_contacts": 701,
+      "negative_contacts": 160,
+      "unknown_sign_edges": 32,
+      "unknown_sign_contacts": 51,
+      "unknown_contact_fraction": 0.059233449477351915
+    },
+    "cb_intrinsic->ol_intrinsic": {
+      "edges": 2643,
+      "contacts": 7969,
+      "positive_contacts": 5423,
+      "negative_contacts": 2546,
+      "unknown_sign_edges": 274,
+      "unknown_sign_contacts": 444,
+      "unknown_contact_fraction": 0.05571589910904756
+    },
+    "cb_intrinsic->ol_sensory": {
+      "edges": 1,
+      "contacts": 2,
+      "positive_contacts": 0,
+      "negative_contacts": 2,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "cb_intrinsic->sensory_ascending": {
+      "edges": 1477,
+      "contacts": 5127,
+      "positive_contacts": 2516,
+      "negative_contacts": 2611,
+      "unknown_sign_edges": 254,
+      "unknown_sign_contacts": 2041,
+      "unknown_contact_fraction": 0.3980885508094402
+    },
+    "cb_intrinsic->sensory_ascending_tbc": {
+      "edges": 3,
+      "contacts": 3,
+      "positive_contacts": 2,
+      "negative_contacts": 1,
+      "unknown_sign_edges": 2,
+      "unknown_sign_contacts": 2,
+      "unknown_contact_fraction": 0.6666666666666666
+    },
+    "cb_intrinsic->sensory_descending": {
+      "edges": 143,
+      "contacts": 556,
+      "positive_contacts": 70,
+      "negative_contacts": 486,
+      "unknown_sign_edges": 14,
+      "unknown_sign_contacts": 20,
+      "unknown_contact_fraction": 0.03597122302158273
+    },
+    "cb_intrinsic->visual_centrifugal": {
+      "edges": 78811,
+      "contacts": 527967,
+      "positive_contacts": 294145,
+      "negative_contacts": 233822,
+      "unknown_sign_edges": 3468,
+      "unknown_sign_contacts": 10778,
+      "unknown_contact_fraction": 0.02041415467254582
+    },
+    "cb_intrinsic->visual_projection": {
+      "edges": 142393,
+      "contacts": 680696,
+      "positive_contacts": 170020,
+      "negative_contacts": 510676,
+      "unknown_sign_edges": 12473,
+      "unknown_sign_contacts": 33799,
+      "unknown_contact_fraction": 0.0496535898550895
+    },
+    "cb_intrinsic->visual_projection_tbc": {
+      "edges": 9,
+      "contacts": 46,
+      "positive_contacts": 2,
+      "negative_contacts": 44,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "cb_intrinsic->vnc_efferent": {
+      "edges": 5,
+      "contacts": 15,
+      "positive_contacts": 15,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "cb_intrinsic->vnc_intrinsic": {
+      "edges": 103,
+      "contacts": 415,
+      "positive_contacts": 415,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "cb_intrinsic->vnc_motor": {
+      "edges": 8,
+      "contacts": 80,
+      "positive_contacts": 80,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "cb_motor->ascending_neuron": {
+      "edges": 361,
+      "contacts": 484,
+      "positive_contacts": 480,
+      "negative_contacts": 4,
+      "unknown_sign_edges": 295,
+      "unknown_sign_contacts": 380,
+      "unknown_contact_fraction": 0.7851239669421488
+    },
+    "cb_motor->cb_endocrine": {
+      "edges": 7,
+      "contacts": 26,
+      "positive_contacts": 26,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 7,
+      "unknown_sign_contacts": 26,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_motor->cb_intrinsic": {
+      "edges": 5912,
+      "contacts": 27932,
+      "positive_contacts": 11130,
+      "negative_contacts": 16802,
+      "unknown_sign_edges": 3392,
+      "unknown_sign_contacts": 6291,
+      "unknown_contact_fraction": 0.2252255477588429
+    },
+    "cb_motor->cb_motor": {
+      "edges": 985,
+      "contacts": 6906,
+      "positive_contacts": 4171,
+      "negative_contacts": 2735,
+      "unknown_sign_edges": 642,
+      "unknown_sign_contacts": 1630,
+      "unknown_contact_fraction": 0.23602664349840718
+    },
+    "cb_motor->cb_sensory": {
+      "edges": 111,
+      "contacts": 248,
+      "positive_contacts": 195,
+      "negative_contacts": 53,
+      "unknown_sign_edges": 60,
+      "unknown_sign_contacts": 90,
+      "unknown_contact_fraction": 0.3629032258064516
+    },
+    "cb_motor->cb_sensory_tbc": {
+      "edges": 8,
+      "contacts": 31,
+      "positive_contacts": 16,
+      "negative_contacts": 15,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 2,
+      "unknown_contact_fraction": 0.06451612903225806
+    },
+    "cb_motor->descending_neuron": {
+      "edges": 1655,
+      "contacts": 2995,
+      "positive_contacts": 2849,
+      "negative_contacts": 146,
+      "unknown_sign_edges": 1144,
+      "unknown_sign_contacts": 1657,
+      "unknown_contact_fraction": 0.5532554257095159
+    },
+    "cb_motor->efferent_ascending": {
+      "edges": 2,
+      "contacts": 2,
+      "positive_contacts": 2,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 2,
+      "unknown_sign_contacts": 2,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_motor->efferent_descending": {
+      "edges": 8,
+      "contacts": 12,
+      "positive_contacts": 10,
+      "negative_contacts": 2,
+      "unknown_sign_edges": 4,
+      "unknown_sign_contacts": 5,
+      "unknown_contact_fraction": 0.4166666666666667
+    },
+    "cb_motor->ol_intrinsic": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_motor->sensory_ascending": {
+      "edges": 58,
+      "contacts": 63,
+      "positive_contacts": 63,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 58,
+      "unknown_sign_contacts": 63,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_motor->visual_centrifugal": {
+      "edges": 122,
+      "contacts": 195,
+      "positive_contacts": 195,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 114,
+      "unknown_sign_contacts": 148,
+      "unknown_contact_fraction": 0.7589743589743589
+    },
+    "cb_motor->visual_projection": {
+      "edges": 38,
+      "contacts": 59,
+      "positive_contacts": 59,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 38,
+      "unknown_sign_contacts": 59,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_motor->vnc_motor": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_sensory->ascending_neuron": {
+      "edges": 14762,
+      "contacts": 77899,
+      "positive_contacts": 77899,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 602,
+      "unknown_sign_contacts": 7745,
+      "unknown_contact_fraction": 0.09942361262660625
+    },
+    "cb_sensory->cb_efferent": {
+      "edges": 2,
+      "contacts": 2,
+      "positive_contacts": 2,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 0.5
+    },
+    "cb_sensory->cb_endocrine": {
+      "edges": 107,
+      "contacts": 1457,
+      "positive_contacts": 1457,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 83,
+      "unknown_sign_contacts": 1393,
+      "unknown_contact_fraction": 0.9560741249142073
+    },
+    "cb_sensory->cb_intrinsic": {
+      "edges": 250103,
+      "contacts": 1785104,
+      "positive_contacts": 1785104,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 5001,
+      "unknown_sign_contacts": 34239,
+      "unknown_contact_fraction": 0.019180395091826584
+    },
+    "cb_sensory->cb_motor": {
+      "edges": 689,
+      "contacts": 5117,
+      "positive_contacts": 5117,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 78,
+      "unknown_sign_contacts": 323,
+      "unknown_contact_fraction": 0.06312292358803986
+    },
+    "cb_sensory->cb_sensory": {
+      "edges": 96092,
+      "contacts": 252504,
+      "positive_contacts": 252504,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1029,
+      "unknown_sign_contacts": 4357,
+      "unknown_contact_fraction": 0.017255172195291955
+    },
+    "cb_sensory->cb_sensory_tbc": {
+      "edges": 40,
+      "contacts": 96,
+      "positive_contacts": 96,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "cb_sensory->descending_neuron": {
+      "edges": 23338,
+      "contacts": 138543,
+      "positive_contacts": 138543,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 817,
+      "unknown_sign_contacts": 4831,
+      "unknown_contact_fraction": 0.034870040348483865
+    },
+    "cb_sensory->efferent_ascending": {
+      "edges": 2,
+      "contacts": 2,
+      "positive_contacts": 2,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "cb_sensory->efferent_descending": {
+      "edges": 10,
+      "contacts": 27,
+      "positive_contacts": 27,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 9,
+      "unknown_sign_contacts": 26,
+      "unknown_contact_fraction": 0.9629629629629629
+    },
+    "cb_sensory->ol_intrinsic": {
+      "edges": 2,
+      "contacts": 2,
+      "positive_contacts": 2,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "cb_sensory->sensory_ascending": {
+      "edges": 104,
+      "contacts": 189,
+      "positive_contacts": 189,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 45,
+      "unknown_sign_contacts": 65,
+      "unknown_contact_fraction": 0.3439153439153439
+    },
+    "cb_sensory->sensory_descending": {
+      "edges": 89,
+      "contacts": 284,
+      "positive_contacts": 284,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 21,
+      "unknown_sign_contacts": 67,
+      "unknown_contact_fraction": 0.23591549295774647
+    },
+    "cb_sensory->visual_centrifugal": {
+      "edges": 947,
+      "contacts": 2718,
+      "positive_contacts": 2718,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 3,
+      "unknown_sign_contacts": 3,
+      "unknown_contact_fraction": 0.0011037527593818985
+    },
+    "cb_sensory->visual_projection": {
+      "edges": 10,
+      "contacts": 17,
+      "positive_contacts": 17,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "cb_sensory_tbc->ascending_neuron": {
+      "edges": 23,
+      "contacts": 46,
+      "positive_contacts": 39,
+      "negative_contacts": 7,
+      "unknown_sign_edges": 14,
+      "unknown_sign_contacts": 23,
+      "unknown_contact_fraction": 0.5
+    },
+    "cb_sensory_tbc->cb_intrinsic": {
+      "edges": 369,
+      "contacts": 2794,
+      "positive_contacts": 919,
+      "negative_contacts": 1875,
+      "unknown_sign_edges": 54,
+      "unknown_sign_contacts": 200,
+      "unknown_contact_fraction": 0.07158196134574088
+    },
+    "cb_sensory_tbc->cb_motor": {
+      "edges": 15,
+      "contacts": 142,
+      "positive_contacts": 72,
+      "negative_contacts": 70,
+      "unknown_sign_edges": 6,
+      "unknown_sign_contacts": 70,
+      "unknown_contact_fraction": 0.49295774647887325
+    },
+    "cb_sensory_tbc->cb_sensory": {
+      "edges": 53,
+      "contacts": 111,
+      "positive_contacts": 111,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 12,
+      "unknown_sign_contacts": 21,
+      "unknown_contact_fraction": 0.1891891891891892
+    },
+    "cb_sensory_tbc->cb_sensory_tbc": {
+      "edges": 1,
+      "contacts": 2,
+      "positive_contacts": 2,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 2,
+      "unknown_contact_fraction": 1.0
+    },
+    "cb_sensory_tbc->descending_neuron": {
+      "edges": 95,
+      "contacts": 811,
+      "positive_contacts": 237,
+      "negative_contacts": 574,
+      "unknown_sign_edges": 32,
+      "unknown_sign_contacts": 86,
+      "unknown_contact_fraction": 0.1060419235511714
+    },
+    "cb_sensory_tbc->visual_centrifugal": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "descending_neuron->ascending_neuron": {
+      "edges": 63640,
+      "contacts": 427455,
+      "positive_contacts": 294615,
+      "negative_contacts": 132840,
+      "unknown_sign_edges": 6677,
+      "unknown_sign_contacts": 19672,
+      "unknown_contact_fraction": 0.04602121860780667
+    },
+    "descending_neuron->cb_efferent": {
+      "edges": 26,
+      "contacts": 73,
+      "positive_contacts": 61,
+      "negative_contacts": 12,
+      "unknown_sign_edges": 7,
+      "unknown_sign_contacts": 13,
+      "unknown_contact_fraction": 0.1780821917808219
+    },
+    "descending_neuron->cb_endocrine": {
+      "edges": 473,
+      "contacts": 2271,
+      "positive_contacts": 1354,
+      "negative_contacts": 917,
+      "unknown_sign_edges": 68,
+      "unknown_sign_contacts": 127,
+      "unknown_contact_fraction": 0.05592250110083664
+    },
+    "descending_neuron->cb_intrinsic": {
+      "edges": 177652,
+      "contacts": 864574,
+      "positive_contacts": 643174,
+      "negative_contacts": 221400,
+      "unknown_sign_edges": 28266,
+      "unknown_sign_contacts": 76172,
+      "unknown_contact_fraction": 0.08810350531012962
+    },
+    "descending_neuron->cb_motor": {
+      "edges": 5971,
+      "contacts": 110000,
+      "positive_contacts": 67782,
+      "negative_contacts": 42218,
+      "unknown_sign_edges": 250,
+      "unknown_sign_contacts": 992,
+      "unknown_contact_fraction": 0.009018181818181818
+    },
+    "descending_neuron->cb_sensory": {
+      "edges": 3326,
+      "contacts": 10495,
+      "positive_contacts": 1646,
+      "negative_contacts": 8849,
+      "unknown_sign_edges": 577,
+      "unknown_sign_contacts": 749,
+      "unknown_contact_fraction": 0.07136731777036684
+    },
+    "descending_neuron->cb_sensory_tbc": {
+      "edges": 34,
+      "contacts": 199,
+      "positive_contacts": 155,
+      "negative_contacts": 44,
+      "unknown_sign_edges": 2,
+      "unknown_sign_contacts": 11,
+      "unknown_contact_fraction": 0.05527638190954774
+    },
+    "descending_neuron->descending_neuron": {
+      "edges": 75273,
+      "contacts": 598721,
+      "positive_contacts": 396369,
+      "negative_contacts": 202352,
+      "unknown_sign_edges": 5659,
+      "unknown_sign_contacts": 18018,
+      "unknown_contact_fraction": 0.030094150697904366
+    },
+    "descending_neuron->descending_neuron_tbc": {
+      "edges": 3,
+      "contacts": 22,
+      "positive_contacts": 1,
+      "negative_contacts": 21,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 0.045454545454545456
+    },
+    "descending_neuron->efferent_ascending": {
+      "edges": 568,
+      "contacts": 4769,
+      "positive_contacts": 3997,
+      "negative_contacts": 772,
+      "unknown_sign_edges": 29,
+      "unknown_sign_contacts": 81,
+      "unknown_contact_fraction": 0.016984692807716504
+    },
+    "descending_neuron->efferent_descending": {
+      "edges": 41,
+      "contacts": 104,
+      "positive_contacts": 86,
+      "negative_contacts": 18,
+      "unknown_sign_edges": 7,
+      "unknown_sign_contacts": 37,
+      "unknown_contact_fraction": 0.3557692307692308
+    },
+    "descending_neuron->ol_intrinsic": {
+      "edges": 6291,
+      "contacts": 8549,
+      "positive_contacts": 6970,
+      "negative_contacts": 1579,
+      "unknown_sign_edges": 2946,
+      "unknown_sign_contacts": 4106,
+      "unknown_contact_fraction": 0.4802900924084688
+    },
+    "descending_neuron->ol_sensory": {
+      "edges": 5,
+      "contacts": 5,
+      "positive_contacts": 5,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 5,
+      "unknown_sign_contacts": 5,
+      "unknown_contact_fraction": 1.0
+    },
+    "descending_neuron->sensory_ascending": {
+      "edges": 630,
+      "contacts": 2680,
+      "positive_contacts": 941,
+      "negative_contacts": 1739,
+      "unknown_sign_edges": 199,
+      "unknown_sign_contacts": 539,
+      "unknown_contact_fraction": 0.20111940298507464
+    },
+    "descending_neuron->sensory_descending": {
+      "edges": 127,
+      "contacts": 358,
+      "positive_contacts": 117,
+      "negative_contacts": 241,
+      "unknown_sign_edges": 10,
+      "unknown_sign_contacts": 20,
+      "unknown_contact_fraction": 0.055865921787709494
+    },
+    "descending_neuron->visual_centrifugal": {
+      "edges": 7346,
+      "contacts": 38769,
+      "positive_contacts": 29713,
+      "negative_contacts": 9056,
+      "unknown_sign_edges": 626,
+      "unknown_sign_contacts": 1120,
+      "unknown_contact_fraction": 0.02888906084758441
+    },
+    "descending_neuron->visual_projection": {
+      "edges": 4489,
+      "contacts": 8439,
+      "positive_contacts": 7099,
+      "negative_contacts": 1340,
+      "unknown_sign_edges": 478,
+      "unknown_sign_contacts": 717,
+      "unknown_contact_fraction": 0.084962673302524
+    },
+    "descending_neuron->vnc_efferent": {
+      "edges": 2381,
+      "contacts": 28605,
+      "positive_contacts": 23614,
+      "negative_contacts": 4991,
+      "unknown_sign_edges": 212,
+      "unknown_sign_contacts": 1010,
+      "unknown_contact_fraction": 0.03530851249781507
+    },
+    "descending_neuron->vnc_endocrine": {
+      "edges": 396,
+      "contacts": 5621,
+      "positive_contacts": 4971,
+      "negative_contacts": 650,
+      "unknown_sign_edges": 61,
+      "unknown_sign_contacts": 549,
+      "unknown_contact_fraction": 0.09766945383383739
+    },
+    "descending_neuron->vnc_intrinsic": {
+      "edges": 246077,
+      "contacts": 1718761,
+      "positive_contacts": 1227934,
+      "negative_contacts": 490827,
+      "unknown_sign_edges": 21645,
+      "unknown_sign_contacts": 60895,
+      "unknown_contact_fraction": 0.035429591432433016
+    },
+    "descending_neuron->vnc_motor": {
+      "edges": 17645,
+      "contacts": 229565,
+      "positive_contacts": 157917,
+      "negative_contacts": 71648,
+      "unknown_sign_edges": 1103,
+      "unknown_sign_contacts": 4493,
+      "unknown_contact_fraction": 0.019571798836930717
+    },
+    "descending_neuron->vnc_sensory": {
+      "edges": 5188,
+      "contacts": 32059,
+      "positive_contacts": 1728,
+      "negative_contacts": 30331,
+      "unknown_sign_edges": 784,
+      "unknown_sign_contacts": 1232,
+      "unknown_contact_fraction": 0.03842914626158021
+    },
+    "descending_neuron->vnc_sensory_tbc": {
+      "edges": 6,
+      "contacts": 7,
+      "positive_contacts": 2,
+      "negative_contacts": 5,
+      "unknown_sign_edges": 2,
+      "unknown_sign_contacts": 2,
+      "unknown_contact_fraction": 0.2857142857142857
+    },
+    "descending_neuron->vnc_tbc": {
+      "edges": 140,
+      "contacts": 458,
+      "positive_contacts": 295,
+      "negative_contacts": 163,
+      "unknown_sign_edges": 22,
+      "unknown_sign_contacts": 56,
+      "unknown_contact_fraction": 0.1222707423580786
+    },
+    "descending_neuron_tbc->ascending_neuron": {
+      "edges": 29,
+      "contacts": 73,
+      "positive_contacts": 73,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 5,
+      "unknown_sign_contacts": 9,
+      "unknown_contact_fraction": 0.1232876712328767
+    },
+    "descending_neuron_tbc->descending_neuron": {
+      "edges": 6,
+      "contacts": 8,
+      "positive_contacts": 8,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "descending_neuron_tbc->vnc_efferent": {
+      "edges": 3,
+      "contacts": 13,
+      "positive_contacts": 13,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "descending_neuron_tbc->vnc_intrinsic": {
+      "edges": 12,
+      "contacts": 31,
+      "positive_contacts": 31,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 3,
+      "unknown_sign_contacts": 11,
+      "unknown_contact_fraction": 0.3548387096774194
+    },
+    "descending_neuron_tbc->vnc_motor": {
+      "edges": 3,
+      "contacts": 24,
+      "positive_contacts": 24,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 3,
+      "unknown_sign_contacts": 24,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_ascending->ascending_neuron": {
+      "edges": 416,
+      "contacts": 1641,
+      "positive_contacts": 312,
+      "negative_contacts": 1329,
+      "unknown_sign_edges": 200,
+      "unknown_sign_contacts": 312,
+      "unknown_contact_fraction": 0.19012797074954296
+    },
+    "efferent_ascending->cb_endocrine": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_ascending->cb_intrinsic": {
+      "edges": 173,
+      "contacts": 407,
+      "positive_contacts": 133,
+      "negative_contacts": 274,
+      "unknown_sign_edges": 112,
+      "unknown_sign_contacts": 133,
+      "unknown_contact_fraction": 0.32678132678132676
+    },
+    "efferent_ascending->cb_motor": {
+      "edges": 33,
+      "contacts": 1171,
+      "positive_contacts": 8,
+      "negative_contacts": 1163,
+      "unknown_sign_edges": 7,
+      "unknown_sign_contacts": 8,
+      "unknown_contact_fraction": 0.006831767719897523
+    },
+    "efferent_ascending->cb_sensory": {
+      "edges": 4,
+      "contacts": 4,
+      "positive_contacts": 4,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 4,
+      "unknown_sign_contacts": 4,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_ascending->descending_neuron": {
+      "edges": 221,
+      "contacts": 511,
+      "positive_contacts": 82,
+      "negative_contacts": 429,
+      "unknown_sign_edges": 57,
+      "unknown_sign_contacts": 82,
+      "unknown_contact_fraction": 0.16046966731898238
+    },
+    "efferent_ascending->efferent_ascending": {
+      "edges": 8,
+      "contacts": 15,
+      "positive_contacts": 9,
+      "negative_contacts": 6,
+      "unknown_sign_edges": 5,
+      "unknown_sign_contacts": 9,
+      "unknown_contact_fraction": 0.6
+    },
+    "efferent_ascending->ol_intrinsic": {
+      "edges": 80,
+      "contacts": 127,
+      "positive_contacts": 127,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 80,
+      "unknown_sign_contacts": 127,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_ascending->sensory_ascending": {
+      "edges": 125,
+      "contacts": 167,
+      "positive_contacts": 167,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 125,
+      "unknown_sign_contacts": 167,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_ascending->sensory_descending": {
+      "edges": 3,
+      "contacts": 4,
+      "positive_contacts": 4,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 3,
+      "unknown_sign_contacts": 4,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_ascending->visual_centrifugal": {
+      "edges": 9,
+      "contacts": 11,
+      "positive_contacts": 5,
+      "negative_contacts": 6,
+      "unknown_sign_edges": 4,
+      "unknown_sign_contacts": 5,
+      "unknown_contact_fraction": 0.45454545454545453
+    },
+    "efferent_ascending->visual_projection": {
+      "edges": 13,
+      "contacts": 14,
+      "positive_contacts": 14,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 13,
+      "unknown_sign_contacts": 14,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_ascending->vnc_efferent": {
+      "edges": 10,
+      "contacts": 329,
+      "positive_contacts": 8,
+      "negative_contacts": 321,
+      "unknown_sign_edges": 4,
+      "unknown_sign_contacts": 8,
+      "unknown_contact_fraction": 0.0243161094224924
+    },
+    "efferent_ascending->vnc_endocrine": {
+      "edges": 10,
+      "contacts": 52,
+      "positive_contacts": 5,
+      "negative_contacts": 47,
+      "unknown_sign_edges": 2,
+      "unknown_sign_contacts": 5,
+      "unknown_contact_fraction": 0.09615384615384616
+    },
+    "efferent_ascending->vnc_intrinsic": {
+      "edges": 1882,
+      "contacts": 6268,
+      "positive_contacts": 750,
+      "negative_contacts": 5518,
+      "unknown_sign_edges": 576,
+      "unknown_sign_contacts": 750,
+      "unknown_contact_fraction": 0.1196553924696873
+    },
+    "efferent_ascending->vnc_motor": {
+      "edges": 191,
+      "contacts": 3067,
+      "positive_contacts": 41,
+      "negative_contacts": 3026,
+      "unknown_sign_edges": 19,
+      "unknown_sign_contacts": 41,
+      "unknown_contact_fraction": 0.013368112161721553
+    },
+    "efferent_ascending->vnc_sensory": {
+      "edges": 58,
+      "contacts": 120,
+      "positive_contacts": 120,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 58,
+      "unknown_sign_contacts": 120,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_ascending->vnc_tbc": {
+      "edges": 2,
+      "contacts": 2,
+      "positive_contacts": 2,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 2,
+      "unknown_sign_contacts": 2,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_descending->ascending_neuron": {
+      "edges": 27,
+      "contacts": 42,
+      "positive_contacts": 42,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 27,
+      "unknown_sign_contacts": 42,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_descending->cb_endocrine": {
+      "edges": 5,
+      "contacts": 5,
+      "positive_contacts": 5,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 5,
+      "unknown_sign_contacts": 5,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_descending->cb_intrinsic": {
+      "edges": 141,
+      "contacts": 253,
+      "positive_contacts": 253,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 141,
+      "unknown_sign_contacts": 253,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_descending->cb_motor": {
+      "edges": 8,
+      "contacts": 11,
+      "positive_contacts": 11,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 8,
+      "unknown_sign_contacts": 11,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_descending->cb_sensory": {
+      "edges": 4,
+      "contacts": 5,
+      "positive_contacts": 5,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 4,
+      "unknown_sign_contacts": 5,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_descending->descending_neuron": {
+      "edges": 29,
+      "contacts": 44,
+      "positive_contacts": 44,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 29,
+      "unknown_sign_contacts": 44,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_descending->efferent_descending": {
+      "edges": 6,
+      "contacts": 19,
+      "positive_contacts": 19,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 6,
+      "unknown_sign_contacts": 19,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_descending->sensory_ascending": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_descending->sensory_descending": {
+      "edges": 2,
+      "contacts": 3,
+      "positive_contacts": 3,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 2,
+      "unknown_sign_contacts": 3,
+      "unknown_contact_fraction": 1.0
+    },
+    "efferent_descending->visual_centrifugal": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "ol_intrinsic->ascending_neuron": {
+      "edges": 318,
+      "contacts": 459,
+      "positive_contacts": 300,
+      "negative_contacts": 159,
+      "unknown_sign_edges": 7,
+      "unknown_sign_contacts": 7,
+      "unknown_contact_fraction": 0.015250544662309368
+    },
+    "ol_intrinsic->cb_intrinsic": {
+      "edges": 6101,
+      "contacts": 17191,
+      "positive_contacts": 7091,
+      "negative_contacts": 10100,
+      "unknown_sign_edges": 14,
+      "unknown_sign_contacts": 20,
+      "unknown_contact_fraction": 0.001163399453202257
+    },
+    "ol_intrinsic->cb_motor": {
+      "edges": 14,
+      "contacts": 51,
+      "positive_contacts": 0,
+      "negative_contacts": 51,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "ol_intrinsic->cb_sensory": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 0,
+      "negative_contacts": 1,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "ol_intrinsic->descending_neuron": {
+      "edges": 4612,
+      "contacts": 12468,
+      "positive_contacts": 5769,
+      "negative_contacts": 6699,
+      "unknown_sign_edges": 10,
+      "unknown_sign_contacts": 19,
+      "unknown_contact_fraction": 0.0015239011870388194
+    },
+    "ol_intrinsic->efferent_ascending": {
+      "edges": 25,
+      "contacts": 42,
+      "positive_contacts": 22,
+      "negative_contacts": 20,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 0.023809523809523808
+    },
+    "ol_intrinsic->ol_intrinsic": {
+      "edges": 8799556,
+      "contacts": 35691182,
+      "positive_contacts": 21122807,
+      "negative_contacts": 14568375,
+      "unknown_sign_edges": 19770,
+      "unknown_sign_contacts": 35873,
+      "unknown_contact_fraction": 0.001005094199458006
+    },
+    "ol_intrinsic->ol_sensory": {
+      "edges": 24047,
+      "contacts": 182275,
+      "positive_contacts": 27839,
+      "negative_contacts": 154436,
+      "unknown_sign_edges": 74,
+      "unknown_sign_contacts": 156,
+      "unknown_contact_fraction": 0.0008558496776848169
+    },
+    "ol_intrinsic->visual_centrifugal": {
+      "edges": 133570,
+      "contacts": 366826,
+      "positive_contacts": 245593,
+      "negative_contacts": 121233,
+      "unknown_sign_edges": 432,
+      "unknown_sign_contacts": 1042,
+      "unknown_contact_fraction": 0.0028405838190313664
+    },
+    "ol_intrinsic->visual_projection": {
+      "edges": 1898506,
+      "contacts": 7714143,
+      "positive_contacts": 4916354,
+      "negative_contacts": 2797789,
+      "unknown_sign_edges": 922,
+      "unknown_sign_contacts": 2286,
+      "unknown_contact_fraction": 0.00029633881560142195
+    },
+    "ol_intrinsic->visual_projection_tbc": {
+      "edges": 50,
+      "contacts": 121,
+      "positive_contacts": 93,
+      "negative_contacts": 28,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "ol_sensory->cb_intrinsic": {
+      "edges": 5,
+      "contacts": 8,
+      "positive_contacts": 0,
+      "negative_contacts": 8,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "ol_sensory->descending_neuron": {
+      "edges": 4,
+      "contacts": 5,
+      "positive_contacts": 0,
+      "negative_contacts": 5,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "ol_sensory->ol_intrinsic": {
+      "edges": 63851,
+      "contacts": 564685,
+      "positive_contacts": 0,
+      "negative_contacts": 564685,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "ol_sensory->ol_sensory": {
+      "edges": 3265,
+      "contacts": 49546,
+      "positive_contacts": 0,
+      "negative_contacts": 49546,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "ol_sensory->visual_centrifugal": {
+      "edges": 371,
+      "contacts": 698,
+      "positive_contacts": 0,
+      "negative_contacts": 698,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "ol_sensory->visual_projection": {
+      "edges": 7414,
+      "contacts": 36420,
+      "positive_contacts": 0,
+      "negative_contacts": 36420,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_ascending->ascending_neuron": {
+      "edges": 11999,
+      "contacts": 72217,
+      "positive_contacts": 70483,
+      "negative_contacts": 1734,
+      "unknown_sign_edges": 725,
+      "unknown_sign_contacts": 13265,
+      "unknown_contact_fraction": 0.18368251242782171
+    },
+    "sensory_ascending->cb_endocrine": {
+      "edges": 75,
+      "contacts": 265,
+      "positive_contacts": 265,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 24,
+      "unknown_sign_contacts": 98,
+      "unknown_contact_fraction": 0.36981132075471695
+    },
+    "sensory_ascending->cb_intrinsic": {
+      "edges": 15682,
+      "contacts": 88309,
+      "positive_contacts": 85829,
+      "negative_contacts": 2480,
+      "unknown_sign_edges": 530,
+      "unknown_sign_contacts": 4108,
+      "unknown_contact_fraction": 0.046518474900633
+    },
+    "sensory_ascending->cb_motor": {
+      "edges": 1342,
+      "contacts": 11619,
+      "positive_contacts": 11619,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 2,
+      "unknown_sign_contacts": 5,
+      "unknown_contact_fraction": 0.00043032963249849387
+    },
+    "sensory_ascending->cb_sensory": {
+      "edges": 93,
+      "contacts": 141,
+      "positive_contacts": 123,
+      "negative_contacts": 18,
+      "unknown_sign_edges": 9,
+      "unknown_sign_contacts": 27,
+      "unknown_contact_fraction": 0.19148936170212766
+    },
+    "sensory_ascending->descending_neuron": {
+      "edges": 4543,
+      "contacts": 18536,
+      "positive_contacts": 18340,
+      "negative_contacts": 196,
+      "unknown_sign_edges": 333,
+      "unknown_sign_contacts": 1902,
+      "unknown_contact_fraction": 0.10261113508847648
+    },
+    "sensory_ascending->descending_neuron_tbc": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_ascending->efferent_ascending": {
+      "edges": 119,
+      "contacts": 230,
+      "positive_contacts": 230,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 4,
+      "unknown_sign_contacts": 7,
+      "unknown_contact_fraction": 0.030434782608695653
+    },
+    "sensory_ascending->efferent_descending": {
+      "edges": 3,
+      "contacts": 4,
+      "positive_contacts": 4,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_ascending->sensory_ascending": {
+      "edges": 5807,
+      "contacts": 23350,
+      "positive_contacts": 22867,
+      "negative_contacts": 483,
+      "unknown_sign_edges": 117,
+      "unknown_sign_contacts": 837,
+      "unknown_contact_fraction": 0.0358458244111349
+    },
+    "sensory_ascending->sensory_ascending_tbc": {
+      "edges": 6,
+      "contacts": 16,
+      "positive_contacts": 16,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_ascending->sensory_descending": {
+      "edges": 17,
+      "contacts": 44,
+      "positive_contacts": 44,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 12,
+      "unknown_sign_contacts": 39,
+      "unknown_contact_fraction": 0.8863636363636364
+    },
+    "sensory_ascending->visual_centrifugal": {
+      "edges": 371,
+      "contacts": 1783,
+      "positive_contacts": 1783,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 4,
+      "unknown_sign_contacts": 42,
+      "unknown_contact_fraction": 0.023555804823331465
+    },
+    "sensory_ascending->visual_projection": {
+      "edges": 1,
+      "contacts": 3,
+      "positive_contacts": 3,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_ascending->vnc_efferent": {
+      "edges": 91,
+      "contacts": 238,
+      "positive_contacts": 238,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 11,
+      "unknown_sign_contacts": 40,
+      "unknown_contact_fraction": 0.16806722689075632
+    },
+    "sensory_ascending->vnc_endocrine": {
+      "edges": 12,
+      "contacts": 47,
+      "positive_contacts": 47,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_ascending->vnc_intrinsic": {
+      "edges": 32210,
+      "contacts": 135399,
+      "positive_contacts": 135244,
+      "negative_contacts": 155,
+      "unknown_sign_edges": 771,
+      "unknown_sign_contacts": 8588,
+      "unknown_contact_fraction": 0.06342735175296715
+    },
+    "sensory_ascending->vnc_motor": {
+      "edges": 3098,
+      "contacts": 18593,
+      "positive_contacts": 18593,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 15,
+      "unknown_sign_contacts": 97,
+      "unknown_contact_fraction": 0.0052170171569945675
+    },
+    "sensory_ascending->vnc_sensory": {
+      "edges": 622,
+      "contacts": 1423,
+      "positive_contacts": 1340,
+      "negative_contacts": 83,
+      "unknown_sign_edges": 90,
+      "unknown_sign_contacts": 322,
+      "unknown_contact_fraction": 0.22628250175685172
+    },
+    "sensory_ascending->vnc_tbc": {
+      "edges": 8,
+      "contacts": 10,
+      "positive_contacts": 10,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_ascending_tbc->ascending_neuron": {
+      "edges": 10,
+      "contacts": 72,
+      "positive_contacts": 72,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 0.013888888888888888
+    },
+    "sensory_ascending_tbc->cb_intrinsic": {
+      "edges": 23,
+      "contacts": 138,
+      "positive_contacts": 138,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_ascending_tbc->cb_motor": {
+      "edges": 3,
+      "contacts": 7,
+      "positive_contacts": 7,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 3,
+      "unknown_sign_contacts": 7,
+      "unknown_contact_fraction": 1.0
+    },
+    "sensory_ascending_tbc->descending_neuron": {
+      "edges": 2,
+      "contacts": 7,
+      "positive_contacts": 7,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_ascending_tbc->sensory_ascending": {
+      "edges": 5,
+      "contacts": 13,
+      "positive_contacts": 13,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_ascending_tbc->vnc_intrinsic": {
+      "edges": 15,
+      "contacts": 109,
+      "positive_contacts": 109,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_ascending_tbc->vnc_sensory": {
+      "edges": 4,
+      "contacts": 7,
+      "positive_contacts": 7,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_descending->ascending_neuron": {
+      "edges": 671,
+      "contacts": 8292,
+      "positive_contacts": 8292,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 176,
+      "unknown_sign_contacts": 1668,
+      "unknown_contact_fraction": 0.2011577424023155
+    },
+    "sensory_descending->cb_efferent": {
+      "edges": 1,
+      "contacts": 2,
+      "positive_contacts": 2,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 2,
+      "unknown_contact_fraction": 1.0
+    },
+    "sensory_descending->cb_endocrine": {
+      "edges": 9,
+      "contacts": 25,
+      "positive_contacts": 25,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 9,
+      "unknown_sign_contacts": 25,
+      "unknown_contact_fraction": 1.0
+    },
+    "sensory_descending->cb_intrinsic": {
+      "edges": 785,
+      "contacts": 5759,
+      "positive_contacts": 5759,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 118,
+      "unknown_sign_contacts": 261,
+      "unknown_contact_fraction": 0.04532036811946519
+    },
+    "sensory_descending->cb_motor": {
+      "edges": 10,
+      "contacts": 68,
+      "positive_contacts": 68,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 9,
+      "unknown_contact_fraction": 0.1323529411764706
+    },
+    "sensory_descending->cb_sensory": {
+      "edges": 81,
+      "contacts": 245,
+      "positive_contacts": 245,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 14,
+      "unknown_sign_contacts": 33,
+      "unknown_contact_fraction": 0.1346938775510204
+    },
+    "sensory_descending->cb_sensory_tbc": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_descending->descending_neuron": {
+      "edges": 446,
+      "contacts": 3952,
+      "positive_contacts": 3952,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 93,
+      "unknown_sign_contacts": 563,
+      "unknown_contact_fraction": 0.1424595141700405
+    },
+    "sensory_descending->efferent_ascending": {
+      "edges": 2,
+      "contacts": 2,
+      "positive_contacts": 2,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 0.5
+    },
+    "sensory_descending->efferent_descending": {
+      "edges": 3,
+      "contacts": 16,
+      "positive_contacts": 16,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 3,
+      "unknown_sign_contacts": 16,
+      "unknown_contact_fraction": 1.0
+    },
+    "sensory_descending->sensory_ascending": {
+      "edges": 17,
+      "contacts": 46,
+      "positive_contacts": 46,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 15,
+      "unknown_sign_contacts": 23,
+      "unknown_contact_fraction": 0.5
+    },
+    "sensory_descending->sensory_descending": {
+      "edges": 20,
+      "contacts": 202,
+      "positive_contacts": 202,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 9,
+      "unknown_sign_contacts": 33,
+      "unknown_contact_fraction": 0.16336633663366337
+    },
+    "sensory_descending->visual_centrifugal": {
+      "edges": 11,
+      "contacts": 121,
+      "positive_contacts": 121,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_descending->visual_projection": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_descending->vnc_efferent": {
+      "edges": 4,
+      "contacts": 70,
+      "positive_contacts": 70,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "sensory_descending->vnc_endocrine": {
+      "edges": 5,
+      "contacts": 82,
+      "positive_contacts": 82,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 5,
+      "unknown_sign_contacts": 82,
+      "unknown_contact_fraction": 1.0
+    },
+    "sensory_descending->vnc_intrinsic": {
+      "edges": 1164,
+      "contacts": 6663,
+      "positive_contacts": 6663,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 123,
+      "unknown_sign_contacts": 796,
+      "unknown_contact_fraction": 0.11946570613837611
+    },
+    "sensory_descending->vnc_motor": {
+      "edges": 94,
+      "contacts": 743,
+      "positive_contacts": 743,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 35,
+      "unknown_sign_contacts": 220,
+      "unknown_contact_fraction": 0.2960969044414536
+    },
+    "sensory_descending->vnc_sensory": {
+      "edges": 78,
+      "contacts": 212,
+      "positive_contacts": 212,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 33,
+      "unknown_sign_contacts": 87,
+      "unknown_contact_fraction": 0.41037735849056606
+    },
+    "visual_centrifugal->ascending_neuron": {
+      "edges": 933,
+      "contacts": 1736,
+      "positive_contacts": 1325,
+      "negative_contacts": 411,
+      "unknown_sign_edges": 466,
+      "unknown_sign_contacts": 1024,
+      "unknown_contact_fraction": 0.5898617511520737
+    },
+    "visual_centrifugal->cb_efferent": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 0,
+      "negative_contacts": 1,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "visual_centrifugal->cb_endocrine": {
+      "edges": 2,
+      "contacts": 2,
+      "positive_contacts": 2,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 0.5
+    },
+    "visual_centrifugal->cb_intrinsic": {
+      "edges": 50929,
+      "contacts": 144766,
+      "positive_contacts": 90866,
+      "negative_contacts": 53900,
+      "unknown_sign_edges": 27055,
+      "unknown_sign_contacts": 58052,
+      "unknown_contact_fraction": 0.40100576102123425
+    },
+    "visual_centrifugal->cb_motor": {
+      "edges": 152,
+      "contacts": 277,
+      "positive_contacts": 212,
+      "negative_contacts": 65,
+      "unknown_sign_edges": 57,
+      "unknown_sign_contacts": 93,
+      "unknown_contact_fraction": 0.33574007220216606
+    },
+    "visual_centrifugal->cb_sensory": {
+      "edges": 195,
+      "contacts": 294,
+      "positive_contacts": 283,
+      "negative_contacts": 11,
+      "unknown_sign_edges": 180,
+      "unknown_sign_contacts": 278,
+      "unknown_contact_fraction": 0.9455782312925171
+    },
+    "visual_centrifugal->cb_sensory_tbc": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "visual_centrifugal->descending_neuron": {
+      "edges": 4833,
+      "contacts": 19535,
+      "positive_contacts": 11849,
+      "negative_contacts": 7686,
+      "unknown_sign_edges": 1838,
+      "unknown_sign_contacts": 3503,
+      "unknown_contact_fraction": 0.1793191707192219
+    },
+    "visual_centrifugal->efferent_ascending": {
+      "edges": 5,
+      "contacts": 7,
+      "positive_contacts": 6,
+      "negative_contacts": 1,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "visual_centrifugal->ol_intrinsic": {
+      "edges": 369642,
+      "contacts": 1469897,
+      "positive_contacts": 721352,
+      "negative_contacts": 748545,
+      "unknown_sign_edges": 98642,
+      "unknown_sign_contacts": 234166,
+      "unknown_contact_fraction": 0.15930776101998984
+    },
+    "visual_centrifugal->ol_sensory": {
+      "edges": 93,
+      "contacts": 181,
+      "positive_contacts": 141,
+      "negative_contacts": 40,
+      "unknown_sign_edges": 36,
+      "unknown_sign_contacts": 93,
+      "unknown_contact_fraction": 0.5138121546961326
+    },
+    "visual_centrifugal->sensory_ascending": {
+      "edges": 109,
+      "contacts": 387,
+      "positive_contacts": 386,
+      "negative_contacts": 1,
+      "unknown_sign_edges": 108,
+      "unknown_sign_contacts": 386,
+      "unknown_contact_fraction": 0.9974160206718347
+    },
+    "visual_centrifugal->sensory_descending": {
+      "edges": 5,
+      "contacts": 5,
+      "positive_contacts": 4,
+      "negative_contacts": 1,
+      "unknown_sign_edges": 4,
+      "unknown_sign_contacts": 4,
+      "unknown_contact_fraction": 0.8
+    },
+    "visual_centrifugal->visual_centrifugal": {
+      "edges": 11629,
+      "contacts": 63616,
+      "positive_contacts": 35011,
+      "negative_contacts": 28605,
+      "unknown_sign_edges": 3318,
+      "unknown_sign_contacts": 13884,
+      "unknown_contact_fraction": 0.21824698189134809
+    },
+    "visual_centrifugal->visual_projection": {
+      "edges": 97278,
+      "contacts": 439005,
+      "positive_contacts": 146861,
+      "negative_contacts": 292144,
+      "unknown_sign_edges": 32470,
+      "unknown_sign_contacts": 65817,
+      "unknown_contact_fraction": 0.14992312160453752
+    },
+    "visual_centrifugal->visual_projection_tbc": {
+      "edges": 3,
+      "contacts": 5,
+      "positive_contacts": 1,
+      "negative_contacts": 4,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 0.2
+    },
+    "visual_projection->ascending_neuron": {
+      "edges": 2242,
+      "contacts": 6017,
+      "positive_contacts": 3941,
+      "negative_contacts": 2076,
+      "unknown_sign_edges": 21,
+      "unknown_sign_contacts": 44,
+      "unknown_contact_fraction": 0.007312614259597806
+    },
+    "visual_projection->cb_endocrine": {
+      "edges": 26,
+      "contacts": 52,
+      "positive_contacts": 52,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "visual_projection->cb_intrinsic": {
+      "edges": 551521,
+      "contacts": 3847546,
+      "positive_contacts": 3458874,
+      "negative_contacts": 388672,
+      "unknown_sign_edges": 1030,
+      "unknown_sign_contacts": 4244,
+      "unknown_contact_fraction": 0.001103040743372529
+    },
+    "visual_projection->cb_motor": {
+      "edges": 389,
+      "contacts": 6387,
+      "positive_contacts": 4795,
+      "negative_contacts": 1592,
+      "unknown_sign_edges": 2,
+      "unknown_sign_contacts": 2,
+      "unknown_contact_fraction": 0.0003131360576170346
+    },
+    "visual_projection->cb_sensory": {
+      "edges": 2,
+      "contacts": 12,
+      "positive_contacts": 12,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "visual_projection->descending_neuron": {
+      "edges": 28999,
+      "contacts": 291793,
+      "positive_contacts": 248736,
+      "negative_contacts": 43057,
+      "unknown_sign_edges": 215,
+      "unknown_sign_contacts": 1031,
+      "unknown_contact_fraction": 0.0035333267076317803
+    },
+    "visual_projection->efferent_ascending": {
+      "edges": 3,
+      "contacts": 3,
+      "positive_contacts": 2,
+      "negative_contacts": 1,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "visual_projection->ol_intrinsic": {
+      "edges": 480660,
+      "contacts": 1321731,
+      "positive_contacts": 1007290,
+      "negative_contacts": 314441,
+      "unknown_sign_edges": 41660,
+      "unknown_sign_contacts": 126687,
+      "unknown_contact_fraction": 0.0958493067046169
+    },
+    "visual_projection->ol_sensory": {
+      "edges": 185,
+      "contacts": 239,
+      "positive_contacts": 236,
+      "negative_contacts": 3,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "visual_projection->visual_centrifugal": {
+      "edges": 49194,
+      "contacts": 267179,
+      "positive_contacts": 236874,
+      "negative_contacts": 30305,
+      "unknown_sign_edges": 1085,
+      "unknown_sign_contacts": 3865,
+      "unknown_contact_fraction": 0.014465957279576613
+    },
+    "visual_projection->visual_projection": {
+      "edges": 551099,
+      "contacts": 1613964,
+      "positive_contacts": 1386875,
+      "negative_contacts": 227089,
+      "unknown_sign_edges": 2161,
+      "unknown_sign_contacts": 4165,
+      "unknown_contact_fraction": 0.002580602789157627
+    },
+    "visual_projection->visual_projection_tbc": {
+      "edges": 30,
+      "contacts": 50,
+      "positive_contacts": 41,
+      "negative_contacts": 9,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "visual_projection_tbc->ascending_neuron": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 0,
+      "negative_contacts": 1,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "visual_projection_tbc->cb_intrinsic": {
+      "edges": 20,
+      "contacts": 43,
+      "positive_contacts": 33,
+      "negative_contacts": 10,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "visual_projection_tbc->descending_neuron": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 0,
+      "negative_contacts": 1,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "visual_projection_tbc->ol_intrinsic": {
+      "edges": 32,
+      "contacts": 46,
+      "positive_contacts": 28,
+      "negative_contacts": 18,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "visual_projection_tbc->visual_projection": {
+      "edges": 33,
+      "contacts": 95,
+      "positive_contacts": 90,
+      "negative_contacts": 5,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "vnc_efferent->ascending_neuron": {
+      "edges": 133,
+      "contacts": 194,
+      "positive_contacts": 194,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 133,
+      "unknown_sign_contacts": 194,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_efferent->descending_neuron": {
+      "edges": 68,
+      "contacts": 183,
+      "positive_contacts": 183,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 68,
+      "unknown_sign_contacts": 183,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_efferent->efferent_ascending": {
+      "edges": 5,
+      "contacts": 68,
+      "positive_contacts": 68,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 5,
+      "unknown_sign_contacts": 68,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_efferent->sensory_ascending": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_efferent->sensory_descending": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_efferent->vnc_efferent": {
+      "edges": 225,
+      "contacts": 794,
+      "positive_contacts": 794,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 225,
+      "unknown_sign_contacts": 794,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_efferent->vnc_endocrine": {
+      "edges": 15,
+      "contacts": 19,
+      "positive_contacts": 19,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 15,
+      "unknown_sign_contacts": 19,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_efferent->vnc_intrinsic": {
+      "edges": 649,
+      "contacts": 1078,
+      "positive_contacts": 1078,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 649,
+      "unknown_sign_contacts": 1078,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_efferent->vnc_motor": {
+      "edges": 203,
+      "contacts": 807,
+      "positive_contacts": 807,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 203,
+      "unknown_sign_contacts": 807,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_efferent->vnc_sensory": {
+      "edges": 34,
+      "contacts": 49,
+      "positive_contacts": 49,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 34,
+      "unknown_sign_contacts": 49,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_endocrine->ascending_neuron": {
+      "edges": 50,
+      "contacts": 82,
+      "positive_contacts": 82,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 50,
+      "unknown_sign_contacts": 82,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_endocrine->descending_neuron": {
+      "edges": 26,
+      "contacts": 31,
+      "positive_contacts": 31,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 26,
+      "unknown_sign_contacts": 31,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_endocrine->efferent_ascending": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_endocrine->sensory_ascending": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_endocrine->vnc_efferent": {
+      "edges": 17,
+      "contacts": 23,
+      "positive_contacts": 23,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 17,
+      "unknown_sign_contacts": 23,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_endocrine->vnc_endocrine": {
+      "edges": 42,
+      "contacts": 235,
+      "positive_contacts": 235,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 42,
+      "unknown_sign_contacts": 235,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_endocrine->vnc_intrinsic": {
+      "edges": 118,
+      "contacts": 198,
+      "positive_contacts": 198,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 118,
+      "unknown_sign_contacts": 198,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_endocrine->vnc_motor": {
+      "edges": 38,
+      "contacts": 55,
+      "positive_contacts": 55,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 38,
+      "unknown_sign_contacts": 55,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_endocrine->vnc_sensory": {
+      "edges": 4,
+      "contacts": 4,
+      "positive_contacts": 4,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 4,
+      "unknown_sign_contacts": 4,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_intrinsic->ascending_neuron": {
+      "edges": 274737,
+      "contacts": 1636238,
+      "positive_contacts": 689102,
+      "negative_contacts": 947136,
+      "unknown_sign_edges": 7361,
+      "unknown_sign_contacts": 16905,
+      "unknown_contact_fraction": 0.010331626572662412
+    },
+    "vnc_intrinsic->cb_intrinsic": {
+      "edges": 19,
+      "contacts": 24,
+      "positive_contacts": 14,
+      "negative_contacts": 10,
+      "unknown_sign_edges": 6,
+      "unknown_sign_contacts": 8,
+      "unknown_contact_fraction": 0.3333333333333333
+    },
+    "vnc_intrinsic->descending_neuron": {
+      "edges": 47789,
+      "contacts": 145735,
+      "positive_contacts": 46197,
+      "negative_contacts": 99538,
+      "unknown_sign_edges": 2663,
+      "unknown_sign_contacts": 4311,
+      "unknown_contact_fraction": 0.02958108896284352
+    },
+    "vnc_intrinsic->descending_neuron_tbc": {
+      "edges": 5,
+      "contacts": 5,
+      "positive_contacts": 1,
+      "negative_contacts": 4,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "vnc_intrinsic->efferent_ascending": {
+      "edges": 1460,
+      "contacts": 7227,
+      "positive_contacts": 3072,
+      "negative_contacts": 4155,
+      "unknown_sign_edges": 47,
+      "unknown_sign_contacts": 95,
+      "unknown_contact_fraction": 0.013145150131451502
+    },
+    "vnc_intrinsic->sensory_ascending": {
+      "edges": 5035,
+      "contacts": 31364,
+      "positive_contacts": 928,
+      "negative_contacts": 30436,
+      "unknown_sign_edges": 135,
+      "unknown_sign_contacts": 245,
+      "unknown_contact_fraction": 0.007811503634740467
+    },
+    "vnc_intrinsic->sensory_ascending_tbc": {
+      "edges": 4,
+      "contacts": 6,
+      "positive_contacts": 0,
+      "negative_contacts": 6,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "vnc_intrinsic->sensory_descending": {
+      "edges": 264,
+      "contacts": 1875,
+      "positive_contacts": 61,
+      "negative_contacts": 1814,
+      "unknown_sign_edges": 6,
+      "unknown_sign_contacts": 6,
+      "unknown_contact_fraction": 0.0032
+    },
+    "vnc_intrinsic->vnc_efferent": {
+      "edges": 10948,
+      "contacts": 129587,
+      "positive_contacts": 71021,
+      "negative_contacts": 58566,
+      "unknown_sign_edges": 1411,
+      "unknown_sign_contacts": 5973,
+      "unknown_contact_fraction": 0.04609258644771466
+    },
+    "vnc_intrinsic->vnc_endocrine": {
+      "edges": 1667,
+      "contacts": 13059,
+      "positive_contacts": 6515,
+      "negative_contacts": 6544,
+      "unknown_sign_edges": 240,
+      "unknown_sign_contacts": 573,
+      "unknown_contact_fraction": 0.043877785435331954
+    },
+    "vnc_intrinsic->vnc_intrinsic": {
+      "edges": 1831764,
+      "contacts": 11042345,
+      "positive_contacts": 5147902,
+      "negative_contacts": 5894443,
+      "unknown_sign_edges": 51514,
+      "unknown_sign_contacts": 119033,
+      "unknown_contact_fraction": 0.010779684931054048
+    },
+    "vnc_intrinsic->vnc_motor": {
+      "edges": 155068,
+      "contacts": 2214610,
+      "positive_contacts": 1231935,
+      "negative_contacts": 982675,
+      "unknown_sign_edges": 5346,
+      "unknown_sign_contacts": 25763,
+      "unknown_contact_fraction": 0.011633199524972795
+    },
+    "vnc_intrinsic->vnc_sensory": {
+      "edges": 72684,
+      "contacts": 365870,
+      "positive_contacts": 14501,
+      "negative_contacts": 351369,
+      "unknown_sign_edges": 2202,
+      "unknown_sign_contacts": 3109,
+      "unknown_contact_fraction": 0.008497553775931341
+    },
+    "vnc_intrinsic->vnc_sensory_tbc": {
+      "edges": 105,
+      "contacts": 217,
+      "positive_contacts": 10,
+      "negative_contacts": 207,
+      "unknown_sign_edges": 3,
+      "unknown_sign_contacts": 3,
+      "unknown_contact_fraction": 0.013824884792626729
+    },
+    "vnc_intrinsic->vnc_tbc": {
+      "edges": 1294,
+      "contacts": 4819,
+      "positive_contacts": 2542,
+      "negative_contacts": 2277,
+      "unknown_sign_edges": 65,
+      "unknown_sign_contacts": 86,
+      "unknown_contact_fraction": 0.017846026146503425
+    },
+    "vnc_motor->ascending_neuron": {
+      "edges": 663,
+      "contacts": 1314,
+      "positive_contacts": 927,
+      "negative_contacts": 387,
+      "unknown_sign_edges": 374,
+      "unknown_sign_contacts": 529,
+      "unknown_contact_fraction": 0.4025875190258752
+    },
+    "vnc_motor->cb_motor": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_motor->descending_neuron": {
+      "edges": 476,
+      "contacts": 599,
+      "positive_contacts": 298,
+      "negative_contacts": 301,
+      "unknown_sign_edges": 244,
+      "unknown_sign_contacts": 283,
+      "unknown_contact_fraction": 0.4724540901502504
+    },
+    "vnc_motor->efferent_ascending": {
+      "edges": 5,
+      "contacts": 5,
+      "positive_contacts": 4,
+      "negative_contacts": 1,
+      "unknown_sign_edges": 4,
+      "unknown_sign_contacts": 4,
+      "unknown_contact_fraction": 0.8
+    },
+    "vnc_motor->sensory_ascending": {
+      "edges": 42,
+      "contacts": 47,
+      "positive_contacts": 22,
+      "negative_contacts": 25,
+      "unknown_sign_edges": 20,
+      "unknown_sign_contacts": 22,
+      "unknown_contact_fraction": 0.46808510638297873
+    },
+    "vnc_motor->vnc_efferent": {
+      "edges": 212,
+      "contacts": 919,
+      "positive_contacts": 899,
+      "negative_contacts": 20,
+      "unknown_sign_edges": 143,
+      "unknown_sign_contacts": 264,
+      "unknown_contact_fraction": 0.28726877040261156
+    },
+    "vnc_motor->vnc_endocrine": {
+      "edges": 33,
+      "contacts": 41,
+      "positive_contacts": 36,
+      "negative_contacts": 5,
+      "unknown_sign_edges": 23,
+      "unknown_sign_contacts": 29,
+      "unknown_contact_fraction": 0.7073170731707317
+    },
+    "vnc_motor->vnc_intrinsic": {
+      "edges": 9553,
+      "contacts": 18590,
+      "positive_contacts": 13005,
+      "negative_contacts": 5585,
+      "unknown_sign_edges": 5527,
+      "unknown_sign_contacts": 8402,
+      "unknown_contact_fraction": 0.4519634211941904
+    },
+    "vnc_motor->vnc_motor": {
+      "edges": 2424,
+      "contacts": 7892,
+      "positive_contacts": 6183,
+      "negative_contacts": 1709,
+      "unknown_sign_edges": 1466,
+      "unknown_sign_contacts": 3439,
+      "unknown_contact_fraction": 0.43575772934617335
+    },
+    "vnc_motor->vnc_sensory": {
+      "edges": 205,
+      "contacts": 460,
+      "positive_contacts": 165,
+      "negative_contacts": 295,
+      "unknown_sign_edges": 108,
+      "unknown_sign_contacts": 122,
+      "unknown_contact_fraction": 0.26521739130434785
+    },
+    "vnc_motor->vnc_sensory_tbc": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_motor->vnc_tbc": {
+      "edges": 14,
+      "contacts": 34,
+      "positive_contacts": 32,
+      "negative_contacts": 2,
+      "unknown_sign_edges": 8,
+      "unknown_sign_contacts": 15,
+      "unknown_contact_fraction": 0.4411764705882353
+    },
+    "vnc_sensory->ascending_neuron": {
+      "edges": 116619,
+      "contacts": 784019,
+      "positive_contacts": 780831,
+      "negative_contacts": 3188,
+      "unknown_sign_edges": 8204,
+      "unknown_sign_contacts": 63708,
+      "unknown_contact_fraction": 0.08125823481318692
+    },
+    "vnc_sensory->descending_neuron": {
+      "edges": 8327,
+      "contacts": 42325,
+      "positive_contacts": 42281,
+      "negative_contacts": 44,
+      "unknown_sign_edges": 662,
+      "unknown_sign_contacts": 1948,
+      "unknown_contact_fraction": 0.046024808033077375
+    },
+    "vnc_sensory->efferent_ascending": {
+      "edges": 65,
+      "contacts": 101,
+      "positive_contacts": 101,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 16,
+      "unknown_sign_contacts": 29,
+      "unknown_contact_fraction": 0.2871287128712871
+    },
+    "vnc_sensory->sensory_ascending": {
+      "edges": 703,
+      "contacts": 1673,
+      "positive_contacts": 1673,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 64,
+      "unknown_sign_contacts": 376,
+      "unknown_contact_fraction": 0.22474596533173938
+    },
+    "vnc_sensory->sensory_ascending_tbc": {
+      "edges": 2,
+      "contacts": 3,
+      "positive_contacts": 3,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "vnc_sensory->sensory_descending": {
+      "edges": 80,
+      "contacts": 188,
+      "positive_contacts": 188,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 12,
+      "unknown_sign_contacts": 16,
+      "unknown_contact_fraction": 0.0851063829787234
+    },
+    "vnc_sensory->vnc_efferent": {
+      "edges": 810,
+      "contacts": 3538,
+      "positive_contacts": 3538,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 194,
+      "unknown_sign_contacts": 806,
+      "unknown_contact_fraction": 0.22781232334652346
+    },
+    "vnc_sensory->vnc_endocrine": {
+      "edges": 120,
+      "contacts": 345,
+      "positive_contacts": 345,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 58,
+      "unknown_sign_contacts": 145,
+      "unknown_contact_fraction": 0.42028985507246375
+    },
+    "vnc_sensory->vnc_intrinsic": {
+      "edges": 357840,
+      "contacts": 1968053,
+      "positive_contacts": 1966993,
+      "negative_contacts": 1060,
+      "unknown_sign_edges": 11217,
+      "unknown_sign_contacts": 47349,
+      "unknown_contact_fraction": 0.024058803294423472
+    },
+    "vnc_sensory->vnc_motor": {
+      "edges": 9258,
+      "contacts": 58254,
+      "positive_contacts": 58155,
+      "negative_contacts": 99,
+      "unknown_sign_edges": 609,
+      "unknown_sign_contacts": 2915,
+      "unknown_contact_fraction": 0.05003948226731211
+    },
+    "vnc_sensory->vnc_sensory": {
+      "edges": 142515,
+      "contacts": 439451,
+      "positive_contacts": 436516,
+      "negative_contacts": 2935,
+      "unknown_sign_edges": 12409,
+      "unknown_sign_contacts": 55775,
+      "unknown_contact_fraction": 0.12691972483849168
+    },
+    "vnc_sensory->vnc_sensory_tbc": {
+      "edges": 142,
+      "contacts": 252,
+      "positive_contacts": 252,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 6,
+      "unknown_sign_contacts": 10,
+      "unknown_contact_fraction": 0.03968253968253968
+    },
+    "vnc_sensory->vnc_tbc": {
+      "edges": 851,
+      "contacts": 2502,
+      "positive_contacts": 2502,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 27,
+      "unknown_sign_contacts": 49,
+      "unknown_contact_fraction": 0.01958433253397282
+    },
+    "vnc_sensory_tbc->ascending_neuron": {
+      "edges": 206,
+      "contacts": 580,
+      "positive_contacts": 580,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 80,
+      "unknown_sign_contacts": 203,
+      "unknown_contact_fraction": 0.35
+    },
+    "vnc_sensory_tbc->descending_neuron": {
+      "edges": 19,
+      "contacts": 44,
+      "positive_contacts": 44,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 6,
+      "unknown_sign_contacts": 12,
+      "unknown_contact_fraction": 0.2727272727272727
+    },
+    "vnc_sensory_tbc->sensory_ascending": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "vnc_sensory_tbc->vnc_intrinsic": {
+      "edges": 864,
+      "contacts": 2530,
+      "positive_contacts": 2530,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 284,
+      "unknown_sign_contacts": 665,
+      "unknown_contact_fraction": 0.2628458498023715
+    },
+    "vnc_sensory_tbc->vnc_motor": {
+      "edges": 8,
+      "contacts": 30,
+      "positive_contacts": 30,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 0.03333333333333333
+    },
+    "vnc_sensory_tbc->vnc_sensory": {
+      "edges": 148,
+      "contacts": 269,
+      "positive_contacts": 269,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 45,
+      "unknown_sign_contacts": 75,
+      "unknown_contact_fraction": 0.2788104089219331
+    },
+    "vnc_sensory_tbc->vnc_sensory_tbc": {
+      "edges": 2,
+      "contacts": 3,
+      "positive_contacts": 3,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 2,
+      "unknown_sign_contacts": 3,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_sensory_tbc->vnc_tbc": {
+      "edges": 2,
+      "contacts": 4,
+      "positive_contacts": 4,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 2,
+      "unknown_contact_fraction": 0.5
+    },
+    "vnc_tbc->ascending_neuron": {
+      "edges": 304,
+      "contacts": 1563,
+      "positive_contacts": 299,
+      "negative_contacts": 1264,
+      "unknown_sign_edges": 40,
+      "unknown_sign_contacts": 88,
+      "unknown_contact_fraction": 0.0563019833653231
+    },
+    "vnc_tbc->descending_neuron": {
+      "edges": 38,
+      "contacts": 60,
+      "positive_contacts": 31,
+      "negative_contacts": 29,
+      "unknown_sign_edges": 11,
+      "unknown_sign_contacts": 22,
+      "unknown_contact_fraction": 0.36666666666666664
+    },
+    "vnc_tbc->efferent_ascending": {
+      "edges": 1,
+      "contacts": 1,
+      "positive_contacts": 1,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 1.0
+    },
+    "vnc_tbc->sensory_ascending": {
+      "edges": 3,
+      "contacts": 4,
+      "positive_contacts": 0,
+      "negative_contacts": 4,
+      "unknown_sign_edges": 0,
+      "unknown_sign_contacts": 0,
+      "unknown_contact_fraction": 0.0
+    },
+    "vnc_tbc->vnc_efferent": {
+      "edges": 32,
+      "contacts": 79,
+      "positive_contacts": 79,
+      "negative_contacts": 0,
+      "unknown_sign_edges": 23,
+      "unknown_sign_contacts": 47,
+      "unknown_contact_fraction": 0.5949367088607594
+    },
+    "vnc_tbc->vnc_endocrine": {
+      "edges": 9,
+      "contacts": 14,
+      "positive_contacts": 1,
+      "negative_contacts": 13,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 0.07142857142857142
+    },
+    "vnc_tbc->vnc_intrinsic": {
+      "edges": 1926,
+      "contacts": 8451,
+      "positive_contacts": 4450,
+      "negative_contacts": 4001,
+      "unknown_sign_edges": 304,
+      "unknown_sign_contacts": 690,
+      "unknown_contact_fraction": 0.08164714235001774
+    },
+    "vnc_tbc->vnc_motor": {
+      "edges": 170,
+      "contacts": 1076,
+      "positive_contacts": 958,
+      "negative_contacts": 118,
+      "unknown_sign_edges": 76,
+      "unknown_sign_contacts": 185,
+      "unknown_contact_fraction": 0.17193308550185873
+    },
+    "vnc_tbc->vnc_sensory": {
+      "edges": 575,
+      "contacts": 2319,
+      "positive_contacts": 19,
+      "negative_contacts": 2300,
+      "unknown_sign_edges": 14,
+      "unknown_sign_contacts": 18,
+      "unknown_contact_fraction": 0.007761966364812419
+    },
+    "vnc_tbc->vnc_tbc": {
+      "edges": 13,
+      "contacts": 59,
+      "positive_contacts": 32,
+      "negative_contacts": 27,
+      "unknown_sign_edges": 1,
+      "unknown_sign_contacts": 1,
+      "unknown_contact_fraction": 0.01694915254237288
+    }
+  },
+  "cpg_seed": {
+    "index": 3625,
+    "id": "13888",
+    "type": "DNge172",
+    "superclass": "descending_neuron"
+  }
+}

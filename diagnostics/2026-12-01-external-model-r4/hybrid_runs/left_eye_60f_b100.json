@@ -1,0 +1,84 @@
+{
+ "condition": "left_eye",
+ "frames": 60,
+ "bridge_gain_hz": 100.0,
+ "wall_s": 25.8,
+ "total_spikes": 9588,
+ "by_superclass": {
+  "cb_intrinsic": 4649,
+  "vnc_intrinsic": 1473,
+  "vnc_motor": 824,
+  "ascending_neuron": 700,
+  "visual_projection": 627,
+  "visual_centrifugal": 597,
+  "descending_neuron": 557,
+  "efferent_ascending": 64,
+  "cb_motor": 48,
+  "vnc_efferent": 33,
+  "vnc_sensory": 8,
+  "vnc_tbc": 5,
+  "vnc_endocrine": 3,
+  "ENS": 0,
+  "cb_efferent": 0,
+  "cb_endocrine": 0,
+  "cb_sensory": 0,
+  "cb_sensory_tbc": 0,
+  "descending_neuron_tbc": 0,
+  "efferent_descending": 0,
+  "ol_intrinsic": 0,
+  "ol_sensory": 0,
+  "sensory_ascending": 0,
+  "sensory_ascending_tbc": 0,
+  "sensory_descending": 0,
+  "visual_projection_tbc": 0,
+  "vnc_sensory_tbc": 0
+ },
+ "named": {
+  "DNp20": {
+   "n": 2,
+   "spikes": 8
+  },
+  "DNa02": {
+   "n": 2,
+   "spikes": 1
+  },
+  "DNg11": {
+   "n": 6,
+   "spikes": 3
+  },
+  "DNp01": {
+   "n": 2,
+   "spikes": 8
+  },
+  "LC10": {
+   "n": 0,
+   "spikes": 0
+  },
+  "MN9": {
+   "n": 2,
+   "spikes": 0
+  },
+  "AOTU019": {
+   "n": 2,
+   "spikes": 1
+  },
+  "AOTU025": {
+   "n": 2,
+   "spikes": 0
+  },
+  "DNp20_prefix": {
+   "n": 2,
+   "spikes": 8
+  },
+  "DNa02_prefix": {
+   "n": 2,
+   "spikes": 1
+  },
+  "MN9_prefix": {
+   "n": 2,
+   "spikes": 0
+  }
+ },
+ "graded_units": 101219,
+ "spiking_neurons": 70729
+}

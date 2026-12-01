@@ -1,0 +1,33 @@
+R4 environment — 2026-12-01 (Windows client LAPTOP-EG0P4REA, Asia/Shanghai)
+
+Hardware
+- CPU: Intel Core Ultra 5 125H, 14 cores / 18 threads
+- RAM: 32 GB total (33,052,988 KB visible); ~11 GB free at start
+- GPU: Intel Arc iGPU (no NVIDIA CUDA device); GameViewer virtual display
+- D: free 569.7 GB at start
+- Display/rendering: ViZDoom 1.3.3 CPU (freedoom2.wad), 640x480 RGB24
+
+Software
+- system Python: 3.13.18 (MSC v.1944 64-bit)
+- project venv (new, isolated): CAOS_FlyCNS\.venv, Python 3.13.18
+- CAOS_FlyCNS: commit a9814adeb56749a972274c1ec0803166e0a990a4, version 0.7.0, MIT
+  (downloaded 2026-12-01, depth-1 clone; git at D:\Git\cmd\git.exe)
+- numpy 2.5.5, pandas 3.1.2, pyarrow 26.0.1, pytest 9.2.0, pillow 13.0.0, vizdoom 1.3.3
+- torch: NOT INSTALLED (no CUDA; CPU NumPy engines used)
+- brian2: NOT INSTALLED (parity tests skipped)
+- existing doomfly venv D:\fly\doomfly\.venv-neural (3.11.9) untouched
+
+Data
+- existing MaleCNS assets: graph.npz 166,700 neurons / 25,582,938 edges;
+  annotations.feather; neurotransmitters.feather; normalized/*.feather
+- official 13 GB syn-points table: ABSENT (not downloaded; would need authorization)
+- flyvis extraction responses-000: ABSENT (parity test skipped)
+
+Resource policy
+- no large download without authorization; no modification of official graph/snapshots/production defaults
+- all new files confined to D:\doom\diagnostics\2026-12-01-external-model-r4
+- peak hybrid RSS observed ~5-6 GB (70,729 spiking units, 13.7 M LIF edges)
+
+Reproduce
+- CAOS venv: D:\doom\diagnostics\2026-12-01-external-model-r4\CAOS_FlyCNS\.venv\Scripts\python.exe
+- commands: commands.txt

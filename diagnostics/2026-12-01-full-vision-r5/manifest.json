@@ -1,0 +1,473 @@
+{
+  "root": "D:\\doom\\diagnostics\\2026-12-01-full-vision-r5",
+  "generated": "2026-12-01",
+  "excluded": "raw/ (13.5 GB official tables), compiled/ (154 MB), zip",
+  "file_count": 93,
+  "files": [
+    {
+      "path": "_vizdoom.ini",
+      "bytes": 11550,
+      "sha256": "312888957d5668e6a676a5a070a46d89623a0650b41163cdc89829b286adb936"
+    },
+    {
+      "path": "audit_bridge_drive.py",
+      "bytes": 1661,
+      "sha256": "9b5d605b0cc80741e3d78252cd7d84b82f8dc7d7478040e4735403b232799423"
+    },
+    {
+      "path": "audit_bridge.py",
+      "bytes": 1562,
+      "sha256": "9cf8e908f29a298c0d54897467d48ff0ba33a762a58a71da26db7478fdcacbe0"
+    },
+    {
+      "path": "audit_lite_columns.py",
+      "bytes": 924,
+      "sha256": "80b563ae0a5a5a1c510cd2b04d2c8d2abf241428185e7abf381f444359b72a21"
+    },
+    {
+      "path": "audit_side.py",
+      "bytes": 625,
+      "sha256": "fc4bb786f2591ab0668301c4688234d716c66c11a57908a878e70944a953a98c"
+    },
+    {
+      "path": "audit_vp_inputs.py",
+      "bytes": 1031,
+      "sha256": "c708cedce9b3953c5c8634d69cdc652e9c2ffc8b8f21e60c5a6a22e3a680a02f"
+    },
+    {
+      "path": "audit_vpn.py",
+      "bytes": 1675,
+      "sha256": "d8e626042ad8e9cc63fa138763b2bfdda1f9c87b8ad4a3aac1e5ae48bf57e0bc"
+    },
+    {
+      "path": "bench_gpu.py",
+      "bytes": 2267,
+      "sha256": "40c779ac6db0c4713c65540da1a73d966bd5ae45df8d3f0232c8885aaef23aaf"
+    },
+    {
+      "path": "build_eyes_official.py",
+      "bytes": 2490,
+      "sha256": "41860e87c9ae861c4683310c33d9af1bb7c3fbfbaf790137d428810d140cd19f"
+    },
+    {
+      "path": "calibrate_readout.py",
+      "bytes": 2363,
+      "sha256": "d41464fbde0f393e96f7b95bc073fdac1c499f914841e5fcb32470c05a61eb61"
+    },
+    {
+      "path": "commands.txt",
+      "bytes": 2161,
+      "sha256": "41df1fb19ec9958437fd91f997a79e00a6f1343c509553a2fa852662fdc7fb7e"
+    },
+    {
+      "path": "compile_console.txt",
+      "bytes": 846,
+      "sha256": "717b74b5cb272d698a2e651e28ceb7950d896083f960e7b104a6d8548e0afe32"
+    },
+    {
+      "path": "compile_log.txt",
+      "bytes": 794,
+      "sha256": "3f50efc45ec6c2ea7451bb940737d8b58f055779de173315c0c0cacbc10aabba"
+    },
+    {
+      "path": "compile_official.py",
+      "bytes": 1050,
+      "sha256": "ef54dcf8e18a4e6a04efafb674d02e7bf681f6ca411a957239c52b9a5b19a87e"
+    },
+    {
+      "path": "DATA_DOWNLOAD_REPORT.md",
+      "bytes": 1490,
+      "sha256": "a68c2bce58384c28b949cbff861a9e22388bcd485e848e8e5d1b4bfa6d132466"
+    },
+    {
+      "path": "DIRECTION_SELECTIVITY.md",
+      "bytes": 1480,
+      "sha256": "a99ad905c6b374862d30972e2f532e67206a784b5238d626ad41c057aead67f9"
+    },
+    {
+      "path": "doom_loop_r5.py",
+      "bytes": 5932,
+      "sha256": "e918e0fb24a36c947d393ef12529840b93efd6d6342aec33459c5db178dfc2a0"
+    },
+    {
+      "path": "download_log.txt",
+      "bytes": 48587,
+      "sha256": "7a95f41978637bd8a2f399a0594ff27d0a98880175fe84e47fefa0ec73ae4ed2"
+    },
+    {
+      "path": "ENGINEERING_TRAINING.md",
+      "bytes": 1508,
+      "sha256": "146751f588f0f3f67a74d29bdf18aac96428d5f48d0b07db1541407b9be8a267"
+    },
+    {
+      "path": "eye_console.txt",
+      "bytes": 406,
+      "sha256": "a1adf7ae4dc7cd27ce32ca5e013e2e2ffe11734ff2fbf4b0b9c8551dea0edcaf"
+    },
+    {
+      "path": "eye_directions.npz",
+      "bytes": 51935,
+      "sha256": "6c76a56546050dc7461ecac7d7ff2608ff1b3190b601b368ebecc89c7461dc64"
+    },
+    {
+      "path": "eye_geometry_summary.json",
+      "bytes": 3141,
+      "sha256": "e4f76a09ecb54ceeb676bd168a9dfbca26d1f5be64d5c8304062544b8877970c"
+    },
+    {
+      "path": "eye_geometry.json",
+      "bytes": 181554,
+      "sha256": "b34118a87c51ea91886a23dec9427f529e7e110d200075215bbd5cc61a83108c"
+    },
+    {
+      "path": "EYE_MAPPING_AUDIT.md",
+      "bytes": 2151,
+      "sha256": "03908f7e8a8199700b4d9f6c3bfe720e39719ef9b31bb8764250f617280ce207"
+    },
+    {
+      "path": "FLYGM_CODE_AUDIT.md",
+      "bytes": 1972,
+      "sha256": "1c6330aee7782861b8922bc81383d3753a702eb23a828c3c6ca71e4ce038427a"
+    },
+    {
+      "path": "flygm_page.html",
+      "bytes": 25,
+      "sha256": "e9635ca18a865befc8be46485fb75ee4a33030472a4baceda124dc0f4e3d67eb"
+    },
+    {
+      "path": "FULL_GRAPH_AUDIT.md",
+      "bytes": 2140,
+      "sha256": "16a6b9e6a7084540dbd472b5395dd046304250bdca48d0134f6edc4c54eb1ead"
+    },
+    {
+      "path": "GAME_PROTOCOL_30.md",
+      "bytes": 1904,
+      "sha256": "21ae80a310901d3ed619432778c5d646534a68336f8509817a010cfdd63b6391"
+    },
+    {
+      "path": "GAMEPLAY_BENCHMARK.md",
+      "bytes": 2121,
+      "sha256": "12dd5dc9145963936f68916f58cc65af0a429f175d0f448e93f8e979df1712fa"
+    },
+    {
+      "path": "gpu_benchmark.json",
+      "bytes": 448,
+      "sha256": "21abbe2abdb483267612e717376b711375b41e38cf9f54dc74bba6c5aba87e2d"
+    },
+    {
+      "path": "GPU_BENCHMARK.md",
+      "bytes": 1463,
+      "sha256": "748513df25eb603ec3e16058d1f001f4ceabf2d0c34772f0af3eb40dd98c8c64"
+    },
+    {
+      "path": "hybrid_console.txt",
+      "bytes": 1113,
+      "sha256": "05e6bf801f8bb3c51ff066eb45cf6e5422ef389842f799d908f904b3b58e7dd2"
+    },
+    {
+      "path": "join_syn.py",
+      "bytes": 665,
+      "sha256": "091517d67104b34649dcfa62a716502553e2af1842dfa530cf7ac121e5e27e07"
+    },
+    {
+      "path": "LITE_FULL_COMPARISON.md",
+      "bytes": 1664,
+      "sha256": "ef0de7e8a09fae51bdd9698b04d8861f2fef68badf77baf5e0f293009e7d3468"
+    },
+    {
+      "path": "NEXT_DECISION.md",
+      "bytes": 1330,
+      "sha256": "fc2da0cce78af5a6a6f3227a42b98321b13beeacdfacf721d81321964d554ee7"
+    },
+    {
+      "path": "optic_lobe_r5_net.npz",
+      "bytes": 53575428,
+      "sha256": "974dbb7de79e869eee0640d3736403356109488470afb2e9d4b3e0efda8161ef"
+    },
+    {
+      "path": "optic_lobe_r5_report.json",
+      "bytes": 1527,
+      "sha256": "a1c7a1fe5c69fe2f97947c4117ef1013c9e05f39fc823455c7ace138be275785"
+    },
+    {
+      "path": "render_panel_r5.py",
+      "bytes": 3510,
+      "sha256": "d80b425d9c55c3496f3b05a0c81278b8f81a9e0218335e198ae90ee44f627df7"
+    },
+    {
+      "path": "run_hybrid_r5.py",
+      "bytes": 2640,
+      "sha256": "7187229a73beca8a5ea22f630fe6d9a9aaf37020ab9a5564e62b3fe346b922d7"
+    },
+    {
+      "path": "run_visual_r5.py",
+      "bytes": 3791,
+      "sha256": "05f7ef17f1b6e3c83a88b1cbae81899ae84c7096c27ddfde7e943354d7269a43"
+    },
+    {
+      "path": "TASK_STATUS.md",
+      "bytes": 3215,
+      "sha256": "8750142ca15ee9fb1668968bea538e31b93daefce9fac15581b38774804f789c"
+    },
+    {
+      "path": "train_micro_graph.py",
+      "bytes": 2560,
+      "sha256": "480804250b08130a1ebe666a03724b706932a32bb3f38a85fc0e8b2e9f109ef7"
+    },
+    {
+      "path": "visual_bridge_r5.py",
+      "bytes": 3172,
+      "sha256": "e9509b2002933be464ad3c3212bb33fe6e59a292b7fe355030558602867a45eb"
+    },
+    {
+      "path": "visual_console.txt",
+      "bytes": 125,
+      "sha256": "afd6f852af4247390d6450c3c87de9c31094d7fbf2da2790b34adfb966443eae"
+    },
+    {
+      "path": "VISUAL_REPRODUCTION.md",
+      "bytes": 1697,
+      "sha256": "266f4e49356a25fae46b45abaf60dfc2c90671975a0be8b44a7b5e4ab0326206"
+    },
+    {
+      "path": "calibration\\readout_calibration.json",
+      "bytes": 848,
+      "sha256": "cbed5b491bf89bc574218ca2277617fb8ae28741dcdc218010451a8c03e30b97"
+    },
+    {
+      "path": "doom_runs\\black18_-18.gif",
+      "bytes": 903,
+      "sha256": "05e3d7e67d7647cb023984515361ff75fbbc2669580e4a7e653aaf1c6f9bacd4"
+    },
+    {
+      "path": "doom_runs\\black18_+18.gif",
+      "bytes": 918,
+      "sha256": "c7de05ba02153198fd419ff398ee9621087e6fa807f02b52d6d4f969ad73d967"
+    },
+    {
+      "path": "doom_runs\\centroid18_-18.gif",
+      "bytes": 6016,
+      "sha256": "8018ec6fe339a34b36ee25c72695481fa919b174453fc6913b3c9148d96245e4"
+    },
+    {
+      "path": "doom_runs\\centroid18_+18.gif",
+      "bytes": 5973,
+      "sha256": "894964ad3bd543fd7521a5951b207057b9be0cde618704e63c71cb017b15bf54"
+    },
+    {
+      "path": "doom_runs\\episode_black18.json",
+      "bytes": 8399,
+      "sha256": "06ef1191b2a9116a6af63e1e9800d3a0d7cd05477c34d278e2b6dabcae98a84e"
+    },
+    {
+      "path": "doom_runs\\episode_centroid18.json",
+      "bytes": 8429,
+      "sha256": "e797785d194724c418b032066f5950289e7eee5f0e6c973a806126b8cdc2dee7"
+    },
+    {
+      "path": "doom_runs\\episode_ideal18.json",
+      "bytes": 8323,
+      "sha256": "462068117975c4de79874abfacae7d798d039abe601ee0953d86f436acb79820"
+    },
+    {
+      "path": "doom_runs\\episode_neural18.json",
+      "bytes": 8412,
+      "sha256": "4fdf32c3930f601829c551db6c460329ab4301e15796c19c255088b6c300e9b9"
+    },
+    {
+      "path": "doom_runs\\episode_neural24.json",
+      "bytes": 8432,
+      "sha256": "cf01bba834603ddb7dada9b03b9c9ae8be362171aa20317c4b48d8db1ea80eda"
+    },
+    {
+      "path": "doom_runs\\episode_neural30.json",
+      "bytes": 8424,
+      "sha256": "4f9b556c41c4ffa0a5cfefe58553709c167dbd628f66f289983a20f4d2acba26"
+    },
+    {
+      "path": "doom_runs\\episode_shuffle18.json",
+      "bytes": 8438,
+      "sha256": "838da71215daeaa5b0d96e01d08e0a8221fdb1aad475c6fe3d65fa69a687d1e2"
+    },
+    {
+      "path": "doom_runs\\episode_zero18.json",
+      "bytes": 8338,
+      "sha256": "d0a5ba773da852ffb0d2db7b408aa32405bd35c7b85958cc8cf80494d7b2eb8d"
+    },
+    {
+      "path": "doom_runs\\ideal18_-18.gif",
+      "bytes": 2700,
+      "sha256": "b149da91c655aefe2fbc1b14920db6b273f877c137c4f87f84a24b8e9c0ab5a3"
+    },
+    {
+      "path": "doom_runs\\ideal18_+18.gif",
+      "bytes": 2715,
+      "sha256": "8ecb3df3a2b875200150e67bfc45338717a4621ef880b26ee5ebd84bde0a0c4b"
+    },
+    {
+      "path": "doom_runs\\neural18_-18.gif",
+      "bytes": 4086,
+      "sha256": "da51c36d0ffc182a20d98e39fbf6fcd746e4c2484863d2f66d9a1c6cc3ee6919"
+    },
+    {
+      "path": "doom_runs\\neural18_+18.gif",
+      "bytes": 5830,
+      "sha256": "3ad7a6421006c79558d7a6498a43ad850325dcfa14debd872477ce337b827235"
+    },
+    {
+      "path": "doom_runs\\neural24_-24.gif",
+      "bytes": 6546,
+      "sha256": "51fff8ae463d768ab00010c77a3565250bdebc47d12be9ccd0aacb96f4498ba9"
+    },
+    {
+      "path": "doom_runs\\neural24_+24.gif",
+      "bytes": 5365,
+      "sha256": "9b704236b94a1aa8ce9d46832bcff90b21f26fe87ffbf4dce1633b40d7461adf"
+    },
+    {
+      "path": "doom_runs\\neural30_-30.gif",
+      "bytes": 5905,
+      "sha256": "91ea39a43ad8502bede0a51f2a4728848101945b77ecfa3d7ef8d4f24a89c383"
+    },
+    {
+      "path": "doom_runs\\neural30_+30.gif",
+      "bytes": 5299,
+      "sha256": "f4a0919e26f0f9992656b7a5ce3ee3843ee4fffb0040493fef5f2c1448370fb3"
+    },
+    {
+      "path": "doom_runs\\shuffle18_-18.gif",
+      "bytes": 6920,
+      "sha256": "da919fdd700b85cb68e519b1a7111edd4147a02a636b5531bc28da3f09e5bd5a"
+    },
+    {
+      "path": "doom_runs\\shuffle18_+18.gif",
+      "bytes": 6642,
+      "sha256": "b48526d56d24a49028c285cb45930142f33784f647e2c5042e62225de54bffb4"
+    },
+    {
+      "path": "doom_runs\\zero18_-18.gif",
+      "bytes": 903,
+      "sha256": "05e3d7e67d7647cb023984515361ff75fbbc2669580e4a7e653aaf1c6f9bacd4"
+    },
+    {
+      "path": "doom_runs\\zero18_+18.gif",
+      "bytes": 918,
+      "sha256": "c7de05ba02153198fd419ff398ee9621087e6fa807f02b52d6d4f969ad73d967"
+    },
+    {
+      "path": "hybrid_runs\\official_flash_all_20f_spikes.npz",
+      "bytes": 14991,
+      "sha256": "de519c31dea8e21dc2698959db37adc9f105eb9428b10b64bd85608869feddeb"
+    },
+    {
+      "path": "hybrid_runs\\official_flash_all_20f.json",
+      "bytes": 865,
+      "sha256": "2216bcf6e795078a76faf27441690ab1205f13481400e2f316ffd2f9e7f36e7a"
+    },
+    {
+      "path": "hybrid_runs\\official_grey_20f_spikes.npz",
+      "bytes": 375,
+      "sha256": "567fabe2d986ea2d99e61e76c91f3e471a5ceeda837bc8062a7ed52d4b8e9462"
+    },
+    {
+      "path": "hybrid_runs\\official_grey_20f.json",
+      "bytes": 825,
+      "sha256": "d5546cb6b558ad920ce70048147afda6db0f9560521a2783c897c030a9ccaf50"
+    },
+    {
+      "path": "hybrid_runs\\official_left_eye_20f_spikes.npz",
+      "bytes": 11221,
+      "sha256": "a10ceb962086a660a61b65a2a336692b4a493e023762084b3fa95b7aee1b718a"
+    },
+    {
+      "path": "hybrid_runs\\official_left_eye_20f.json",
+      "bytes": 859,
+      "sha256": "a33d36ec875644cfb4f4929ccae49e569eb9192988fbeb4db12cdd33741657eb"
+    },
+    {
+      "path": "hybrid_runs\\official_right_eye_20f_spikes.npz",
+      "bytes": 12719,
+      "sha256": "93f35a23dfeca79f85e70238d50ee47c4c4e157d2bec73836fd24bf557c86173"
+    },
+    {
+      "path": "hybrid_runs\\official_right_eye_20f.json",
+      "bytes": 862,
+      "sha256": "29a142cf434a68d129fc0782e083fad3f4cab514196a6f40ede7bb926bd08148"
+    },
+    {
+      "path": "visual_runs\\official_dark_activity.npy",
+      "bytes": 417464,
+      "sha256": "0042e553acfa3ac0fe9ee3fde25be35153a1b2779d113c7f814c741cadafd3b6"
+    },
+    {
+      "path": "visual_runs\\official_flash_all_activity.npy",
+      "bytes": 417464,
+      "sha256": "9828cfed9574393d8df64274ef1013763394d9d686260cb39e6ac27c6a5bb3f9"
+    },
+    {
+      "path": "visual_runs\\official_grey_activity.npy",
+      "bytes": 417464,
+      "sha256": "022ac86d4a8c752fbc3b339b5b2d4ba32b407f275cc7d7dbbd8c72620395b245"
+    },
+    {
+      "path": "visual_runs\\official_left_eye_activity.npy",
+      "bytes": 417464,
+      "sha256": "650ec1bff933359e1676c9bcc2fad2ccccd6f21089d5afe8afd9c4f12be425d6"
+    },
+    {
+      "path": "visual_runs\\official_right_eye_activity.npy",
+      "bytes": 417464,
+      "sha256": "a7441112f69cbb1d4e8568cfa9535be085c0ffae87f341a8afddee74049b381e"
+    },
+    {
+      "path": "visual_runs\\official_visual_report.json",
+      "bytes": 7947,
+      "sha256": "08c73242f0fe4ab22a462f6900d63236755dcab6741e93f4aba47e2019f01a46"
+    },
+    {
+      "path": "wads\\panel_-15.wad",
+      "bytes": 1425,
+      "sha256": "7e1ecf34c5aa1b9d06231a3915f38b4533d43d403ad479624ebe1701d6f9fbaf"
+    },
+    {
+      "path": "wads\\panel_-18.wad",
+      "bytes": 1425,
+      "sha256": "664b8a9cdf7ead89b7f3ba281c9f9f74600f4563a12a42e2283320d05976396d"
+    },
+    {
+      "path": "wads\\panel_-24.wad",
+      "bytes": 1426,
+      "sha256": "af600c902a4d5041762eabf42a5861634a03f7648621d16ad4be7480d163f671"
+    },
+    {
+      "path": "wads\\panel_-30.wad",
+      "bytes": 1426,
+      "sha256": "d0f025935b103ac05b4caf2caf9451c6d5aae31cd732f8b11bbeffdb9c79d495"
+    },
+    {
+      "path": "wads\\panel_+0.wad",
+      "bytes": 1423,
+      "sha256": "fed94e98337a9a41cc6263486638293c3329a874bc92cacf036f2d7a5a5857e8"
+    },
+    {
+      "path": "wads\\panel_+15.wad",
+      "bytes": 1423,
+      "sha256": "3e36d5efdb267af4a8af65094a34ca96c5ceae9f7f765c4e99eae60f9488d3fa"
+    },
+    {
+      "path": "wads\\panel_+18.wad",
+      "bytes": 1423,
+      "sha256": "575cf30bdfbac33842453cb8425733aa0a8d0202510452a8fc19e76fc5066a59"
+    },
+    {
+      "path": "wads\\panel_+24.wad",
+      "bytes": 1424,
+      "sha256": "daf0a47b513001bc06fea4720d5314c214549520face1f9b9e1d82951dae3e40"
+    },
+    {
+      "path": "wads\\panel_+30.wad",
+      "bytes": 1424,
+      "sha256": "7f9289208bc2ac1c2451f527e9d80a8175f80788964fb74105b133d082e68ce4"
+    }
+  ]
+}

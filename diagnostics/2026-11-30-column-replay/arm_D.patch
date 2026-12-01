@@ -1,0 +1,30 @@
+--- a/code/live/brain.py
++++ b/code/live/brain.py
+@@ -52,6 +52,16 @@
+             self.drive[self.sugar] = 30.0
+         if self.stim.any():
+             self.drive += self.stim
++        # Cells outside the active set can remain skipped only at equilibrium.
++        pending = np.flatnonzero(
++            (self.active_flag == 0)
++            & ((self.drive != 0) | (self.v != -52) | (self.g != 0) | (self.refractory != 0))
++        )
++        start_active = int(self.nactive[0])
++        end_active = start_active + len(pending)
++        self.active[start_active:end_active] = pending
++        self.active_flag[pending] = 1
++        self.nactive[0] = end_active
+         self.counts.fill(0)
+         start = time.perf_counter()
+         self.cursor = advance(self.ptr, self.post, self.weight, self.v, self.g, self.refractory,
+--- a/code/live/loop.py
++++ b/code/live/loop.py
+@@ -129,7 +129,7 @@
+                 if idx:
+                     brain.add_stim(idx, cur)
+             counts, _ = brain.step(resp, neural_ms, retina_gain=retina_gain,
+-                                   retina_gain_vec=retina.rgain)
++                                   retina_gain_vec=retina_gain * retina.rgain)
+             action = readout.decode(counts, neural_ms / 1000.0)
+             obs = game.observation()
+             game.act(action)

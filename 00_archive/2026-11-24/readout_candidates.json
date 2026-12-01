@@ -1,0 +1,129 @@
+{
+  "gain": 20.0,
+  "turn_left": [
+    {
+      "index": 489,
+      "id": "10527",
+      "superclass": "descending_neuron",
+      "rate_left": 30.0,
+      "rate_right": 8.8,
+      "rate_bright": 28.8,
+      "rate_dim": 28.8,
+      "score": 0.521
+    },
+    {
+      "index": 146,
+      "id": "10162",
+      "superclass": "descending_neuron",
+      "rate_left": 28.8,
+      "rate_right": 8.8,
+      "rate_bright": 28.8,
+      "rate_dim": 30.0,
+      "score": 0.506
+    },
+    {
+      "index": 48,
+      "id": "10059",
+      "superclass": "descending_neuron",
+      "rate_left": 18.8,
+      "rate_right": 41.2,
+      "rate_bright": 42.5,
+      "rate_dim": 41.2,
+      "score": -0.363
+    },
+    {
+      "index": 142493,
+      "id": "555871",
+      "superclass": "descending_neuron",
+      "rate_left": 10.0,
+      "rate_right": 25.0,
+      "rate_bright": 26.2,
+      "rate_dim": 23.8,
+      "score": -0.405
+    }
+  ],
+  "turn_right": [
+    {
+      "index": 142493,
+      "id": "555871",
+      "superclass": "descending_neuron",
+      "rate_left": 10.0,
+      "rate_right": 25.0,
+      "rate_bright": 26.2,
+      "rate_dim": 23.8,
+      "score": 0.405
+    },
+    {
+      "index": 48,
+      "id": "10059",
+      "superclass": "descending_neuron",
+      "rate_left": 18.8,
+      "rate_right": 41.2,
+      "rate_bright": 42.5,
+      "rate_dim": 41.2,
+      "score": 0.363
+    },
+    {
+      "index": 146,
+      "id": "10162",
+      "superclass": "descending_neuron",
+      "rate_left": 28.8,
+      "rate_right": 8.8,
+      "rate_bright": 28.8,
+      "rate_dim": 30.0,
+      "score": -0.506
+    },
+    {
+      "index": 489,
+      "id": "10527",
+      "superclass": "descending_neuron",
+      "rate_left": 30.0,
+      "rate_right": 8.8,
+      "rate_bright": 28.8,
+      "rate_dim": 28.8,
+      "score": -0.521
+    }
+  ],
+  "forward": [
+    {
+      "index": 142493,
+      "id": "555871",
+      "superclass": "descending_neuron",
+      "rate_left": 10.0,
+      "rate_right": 25.0,
+      "rate_bright": 26.2,
+      "rate_dim": 23.8,
+      "score": 0.048
+    },
+    {
+      "index": 48,
+      "id": "10059",
+      "superclass": "descending_neuron",
+      "rate_left": 18.8,
+      "rate_right": 41.2,
+      "rate_bright": 42.5,
+      "rate_dim": 41.2,
+      "score": 0.015
+    },
+    {
+      "index": 489,
+      "id": "10527",
+      "superclass": "descending_neuron",
+      "rate_left": 30.0,
+      "rate_right": 8.8,
+      "rate_bright": 28.8,
+      "rate_dim": 28.8,
+      "score": 0.0
+    },
+    {
+      "index": 146,
+      "id": "10162",
+      "superclass": "descending_neuron",
+      "rate_left": 28.8,
+      "rate_right": 8.8,
+      "rate_bright": 28.8,
+      "rate_dim": 30.0,
+      "score": -0.021
+    }
+  ]
+}

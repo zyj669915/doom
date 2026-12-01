@@ -1,0 +1,48 @@
+{
+  "positive_control": {
+    "status": "PASS",
+    "l1_ticks": [
+      18
+    ],
+    "background_e_ticks": [
+      18
+    ],
+    "production_max_abs_mv": 1.7739812143702238e-05,
+    "replay_max_abs_mv": 1.7739812143702238e-05
+  },
+  "prerequisites": {
+    "oracle": "PASS",
+    "factorial": "PASS",
+    "mapping": "PASS"
+  },
+  "natural_comparisons": {
+    "static_gray": {
+      "max_abs_v_mv": 3.814697265625e-06,
+      "max_abs_g_mv": 1.9073486328125e-06,
+      "discrete_equal": true,
+      "pass": true
+    }
+  },
+  "stimuli": {
+    "static_gray": {
+      "frame_sha256": [
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb",
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb",
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb",
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb",
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb",
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb",
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb",
+        "99de5aec8d85d30325ca4ead1672a583b4b95a172aae79e1dd74a880c5e189bb"
+      ],
+      "background_sha256": "813f02dbfd91f2ff405870a839984028ef9eac990e353162747843b0702ccd08"
+    }
+  },
+  "n_l1_sources": 73,
+  "n_targets": 32,
+  "warm_state_sha256": "d34b0667b170e2a06421f9c501af2801113436b285abfc2bd90fde6fb1b3579d",
+  "shuffle_hash": "b293b8ddaa3aaca927def394acf1ea0ae26d2faecf3261a5db046e2bf948f6e8",
+  "seed": 42043,
+  "status": "FAILED",
+  "reason": "zero L1 delivery or natural trace diverges from independent replay"
+}

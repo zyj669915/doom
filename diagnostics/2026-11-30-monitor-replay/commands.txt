@@ -1,0 +1,31 @@
+Workspace D:\doom, PowerShell. New run D:\doom\diagnostics\2026-11-30-monitor-replay.
+
+$run='D:\doom\diagnostics\2026-11-30-monitor-replay'
+$prior='D:\doom\diagnostics\2026-11-30-column-replay'
+$py='D:\fly\doomfly\.venv-neural\Scripts\python.exe'
+
+1. Read the parent diagnostic files named in the task, including guard.py,
+   legacy_resources.py, replay.log, replay_resource_trace.json and the prior
+   raw D capture. Compute SHA-256 for every file named in the sealed prior
+   manifest. Results in prior_verification.log. Store pre-run git status for
+   D:\doom, D:\fly\doomfly and D:\doomfly.
+2. Copy config.json, column_mapping.json, the PASS oracle/factorial summaries,
+   legacy_resources.py, prepare_copies.py, factorial.py, column_replay.py and
+   the D live source files to the new isolated run. The new guard verifies
+   immutable inputs against prior hashes before entering the scientific job.
+3. Local Windows monitor qualification:
+   & $py -I -B -X utf8 "$run\monitor_tests.py" *> "$run\monitor_tests.log"
+   First fixture had an incorrect FILE_SHARE_DELETE-only success assumption.
+   First outputs are in monitor_tests_attempt1.json/.log and monitor_test_raw.
+   The final fixture adds a no-handle control. It does not change the monitor.
+4. Exactly one authorized attempt after the qualification:
+   & $py -I -B -X utf8 "$run\run_replay.py" *> "$run\replay.log"
+   $LASTEXITCODE | Set-Content -Encoding utf8NoBOM "$run\replay_exit_code.txt"
+   Observe replay.log only until the process exits. The exclusive replay_gate.json
+   guards against a second scientific invocation in this directory.
+5. After process exit, derive audit/CSV artifacts from retained raw traces.
+   & $py -I -B -X utf8 "$run\export_replay.py"
+   & $py -I -B -X utf8 "$run\seal_run.py"
+   The covered analysis derives alignment and boundary audits from unchanged
+   event arrays. It never advances the model.
+

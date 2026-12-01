@@ -1,0 +1,14 @@
+{
+  "state": {
+    "synthetic": true,
+    "step": 0,
+    "seed": 40991
+  },
+  "frozen_sha256": {
+    "D:\\fly\\doomfly\\outputs\\doom\\malecns_v1\\graph.npz": "f4d41f011e97e510761d011634891b1c082f61f91463eb586ee9cf8c6371b1d1",
+    "D:\\fly\\doomfly\\outputs\\doom\\malecns_v1\\manifest.json": "3541b59424bb163d4c7cdf17505ec75ced4d25a6215dd4560551259201e1910a"
+  },
+  "parameters_sha256": "6f936cb7f0ccc9700384279ae96f76e3031e937521887840cf668c900d5bc004",
+  "n_changed": 0,
+  "delta_l2": 0.0
+}

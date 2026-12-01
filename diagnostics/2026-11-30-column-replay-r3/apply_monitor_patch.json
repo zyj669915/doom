@@ -1,0 +1,11 @@
+{
+  "originals_sha256": {
+    "legacy_resources.py": "aa9331291175c7c31bc59957bbc204d26be09987be0aad251e0d8692907afc27",
+    "guard.py": "64a8a851b03f2e42da72a8747d685f4d90ecccbdb1ccefed4a91303e37d11fd2"
+  },
+  "patched_sha256": {
+    "legacy_resources.py": "660cb3a698c41c62fc551b660ae9506720f5397d7ce0dfb73b8357112e2e22b0",
+    "guard.py": "e3cdc4bd7263f754b69aa0082669c21724adfc521ba707b35c3912e2692c3c4b"
+  },
+  "patch": "monitor.patch"
+}

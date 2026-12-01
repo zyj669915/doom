@@ -1,0 +1,51 @@
+{
+  "isolation": "standalone diagnostic sources; upstream read-only",
+  "baseline_source_sha256": {
+    "A": {
+      "brain.py": "cc4f8671d6891b0057cbd589ad35b05c934b6aaab6471400f4c1eef3e60f29d7",
+      "loop.py": "4db5f075a9ced4da0998898272d89c92c64bfb87c6587c9ae5d8a00a259f4683",
+      "readout.py": "4cd6dd7baa3189f8795fc21ae203df54348d468a4de1d1d5f53dc82eccf6c1b0",
+      "retina.py": "eed1ade5db57fccabfda4bd41758f549619ee57c659480e295233b01a2fac36b",
+      "vnc_cpg.py": "ffa25137da0ebfe49fefd40f0b108651d842923a2ec8dd1e2d46a73a382f35c5",
+      "__init__.py": "26ba75dad952aa36e32db031618d5b94735381c2b7a6aa10b6345b83819d43f0"
+    },
+    "D": {
+      "brain.py": "c6eff98c2abad6d3674d64486cbb70eb8d965aad4e7397823bdbd7372e987f6e",
+      "loop.py": "85d0ef125f4e1e2820a60014d254be0447cf1b7eb0000c5ed9fb0f288957f242",
+      "readout.py": "4cd6dd7baa3189f8795fc21ae203df54348d468a4de1d1d5f53dc82eccf6c1b0",
+      "retina.py": "eed1ade5db57fccabfda4bd41758f549619ee57c659480e295233b01a2fac36b",
+      "vnc_cpg.py": "ffa25137da0ebfe49fefd40f0b108651d842923a2ec8dd1e2d46a73a382f35c5",
+      "__init__.py": "26ba75dad952aa36e32db031618d5b94735381c2b7a6aa10b6345b83819d43f0"
+    }
+  },
+  "patch_files": {
+    "brain.py": "baseline_brain.patch",
+    "loop.py": "baseline_loop.patch"
+  },
+  "architecture_changes": {
+    "gain": "loop passes gain_scalar times retina.rgain",
+    "wakeup": "nonzero stimulus or nonstatic state enters active set",
+    "monitor": "inherited immutable snapshots with original stop thresholds",
+    "original_room": "Doom engine starts at action-ready tic 14; no neural change"
+  },
+  "monitor_sha256": "0bd158f62eb55b7759c69a2fdc376c89d5b9eabc5c39bbdb761b57882d1c559d",
+  "graph_sha256": "f4d41f011e97e510761d011634891b1c082f61f91463eb586ee9cf8c6371b1d1",
+  "parent_evidence": {
+    "2026-11-30-lif-oracle": {
+      "manifest_sha256": "7513ab2b98fad60f6c57ce23c5cc4800c8034ab3767247dd72a864964e6de6e7",
+      "verified_files": 77
+    },
+    "2026-11-30-column-replay": {
+      "manifest_sha256": "dcfd8a84e558dd181481c35c58030a10c1a65ec6a15fd8a46d629b7252aca658",
+      "verified_files": 155
+    },
+    "2026-11-30-monitor-replay": {
+      "manifest_sha256": "fc780b6d719d855e779969e900ad0f01f6c6d06bce3ef09a385e63d058ee9d27",
+      "verified_files": 150
+    },
+    "2026-11-30-column-replay-r3": {
+      "manifest_sha256": "c45f19560abc94e4289a853633d6420626898ffa435f5a599d54eb46ce8da0c5",
+      "verified_files": 91
+    }
+  }
+}

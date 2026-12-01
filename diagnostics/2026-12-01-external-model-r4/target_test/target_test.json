@@ -1,0 +1,62 @@
+{
+ "112": {
+  "wall_s": 19.1,
+  "total": 696,
+  "side_spikes": {
+   "visual_projection": {
+    "left": 0,
+    "right": 44
+   },
+   "descending_neuron": {
+    "left": 49,
+    "right": 66
+   },
+   "vnc_motor": {
+    "left": 19,
+    "right": 16
+   }
+  },
+  "by_superclass": {
+   "visual_projection": 44,
+   "descending_neuron": 118,
+   "vnc_motor": 35,
+   "cb_intrinsic": 272
+  },
+  "named": {
+   "DNp20": 2,
+   "DNa02": 0,
+   "DNp01": 0,
+   "DNg11": 1
+  }
+ },
+ "-112": {
+  "wall_s": 18.7,
+  "total": 1044,
+  "side_spikes": {
+   "visual_projection": {
+    "left": 0,
+    "right": 45
+   },
+   "descending_neuron": {
+    "left": 64,
+    "right": 81
+   },
+   "vnc_motor": {
+    "left": 32,
+    "right": 34
+   }
+  },
+  "by_superclass": {
+   "visual_projection": 45,
+   "descending_neuron": 148,
+   "vnc_motor": 66,
+   "cb_intrinsic": 330
+  },
+  "named": {
+   "DNp20": 2,
+   "DNa02": 2,
+   "DNp01": 0,
+   "DNg11": 2
+  }
+ }
+}
