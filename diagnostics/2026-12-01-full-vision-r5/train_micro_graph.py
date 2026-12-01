@@ -7,12 +7,13 @@ biological plasticity.
 from __future__ import annotations
 
 import json
+import os
 import time
 from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(r"D:\doom\diagnostics\2026-12-01-full-vision-r5")
+ROOT = Path(os.environ.get("DOOM_R5_ROOT", Path(__file__).resolve().parent))
 OUT = ROOT / "engineering"
 
 
