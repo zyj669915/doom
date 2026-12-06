@@ -1,0 +1,62 @@
+{
+  "all_array_checksums_verified": true,
+  "arrays": 18,
+  "neurons": 166700,
+  "edges": 25582938,
+  "synaptic_contacts": 124177617,
+  "receptor_labels": {
+    "R1-R6": {
+      "total": 3377,
+      "mapped": 3344
+    },
+    "R7": {
+      "total": 1300,
+      "mapped": 1195
+    },
+    "R8": {
+      "total": 1329,
+      "mapped": 1322
+    },
+    "R7R8_unclear": {
+      "total": 85,
+      "mapped": 34
+    }
+  },
+  "original_missing_l1_l2_l3": {
+    "L1": 9,
+    "L2": 12,
+    "L3": 880
+  },
+  "inferred_missing_l1_l2_l3": {
+    "L1": 9,
+    "L2": 12,
+    "L3": 50
+  },
+  "inference": {
+    "rule": "same-side weighted synapse vote, both directions",
+    "threshold": 0.8,
+    "known_accepted": 828,
+    "known_correct": 828,
+    "inferred": 830,
+    "remaining": 50
+  },
+  "r5_optic_lobe": {
+    "units": 104334,
+    "real_units": 95925,
+    "stand_ins": 4873,
+    "photoreceptors_lit": 10768,
+    "stand_ins_by_type": {
+      "R1-R6": 1712,
+      "R7": 1506,
+      "R8": 1655
+    }
+  },
+  "vision": {
+    "columns": 1771,
+    "old_angle_range_in_bounds": 368,
+    "corrected_pinhole_visible": 346,
+    "neutral_outside": 1425,
+    "panorama_coverage": 1771
+  },
+  "limitation": "Synthetic R5 receptor stand-ins are a separate model, not confirmed biological nodes; R13 uses direct L1/L2/L3 input instead."
+}

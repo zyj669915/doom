@@ -1,0 +1,4990 @@
+{
+  "rule": "same-side weighted synapse vote, both directions",
+  "threshold": 0.8,
+  "known_accepted": 828,
+  "known_correct": 828,
+  "inferred": 830,
+  "remaining": 50,
+  "inferred_rows": [
+    {
+      "body_id": 70463,
+      "column": 239,
+      "vote_fraction": 0.9054054054054054,
+      "contact_votes": 148
+    },
+    {
+      "body_id": 539557,
+      "column": 44,
+      "vote_fraction": 0.9385964912280702,
+      "contact_votes": 114
+    },
+    {
+      "body_id": 194405,
+      "column": 336,
+      "vote_fraction": 0.9763779527559056,
+      "contact_votes": 127
+    },
+    {
+      "body_id": 133434,
+      "column": 338,
+      "vote_fraction": 0.9665071770334929,
+      "contact_votes": 209
+    },
+    {
+      "body_id": 560939,
+      "column": 299,
+      "vote_fraction": 0.9152542372881356,
+      "contact_votes": 177
+    },
+    {
+      "body_id": 304460,
+      "column": 500,
+      "vote_fraction": 0.84,
+      "contact_votes": 175
+    },
+    {
+      "body_id": 12467,
+      "column": 180,
+      "vote_fraction": 0.9819819819819819,
+      "contact_votes": 111
+    },
+    {
+      "body_id": 545405,
+      "column": 522,
+      "vote_fraction": 0.9725274725274725,
+      "contact_votes": 182
+    },
+    {
+      "body_id": 516645,
+      "column": 303,
+      "vote_fraction": 0.9583333333333334,
+      "contact_votes": 96
+    },
+    {
+      "body_id": 551605,
+      "column": 302,
+      "vote_fraction": 0.9530201342281879,
+      "contact_votes": 149
+    },
+    {
+      "body_id": 534919,
+      "column": 270,
+      "vote_fraction": 0.917910447761194,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 589692,
+      "column": 543,
+      "vote_fraction": 0.912,
+      "contact_votes": 125
+    },
+    {
+      "body_id": 42510,
+      "column": 400,
+      "vote_fraction": 0.9847715736040609,
+      "contact_votes": 197
+    },
+    {
+      "body_id": 514096,
+      "column": 591,
+      "vote_fraction": 0.9215686274509803,
+      "contact_votes": 153
+    },
+    {
+      "body_id": 213021,
+      "column": 212,
+      "vote_fraction": 0.9771428571428571,
+      "contact_votes": 175
+    },
+    {
+      "body_id": 529304,
+      "column": 817,
+      "vote_fraction": 0.8217054263565892,
+      "contact_votes": 129
+    },
+    {
+      "body_id": 82152,
+      "column": 244,
+      "vote_fraction": 0.9096385542168675,
+      "contact_votes": 166
+    },
+    {
+      "body_id": 108783,
+      "column": 610,
+      "vote_fraction": 0.9507389162561576,
+      "contact_votes": 203
+    },
+    {
+      "body_id": 526048,
+      "column": 657,
+      "vote_fraction": 0.856353591160221,
+      "contact_votes": 181
+    },
+    {
+      "body_id": 15759,
+      "column": 749,
+      "vote_fraction": 0.9821428571428571,
+      "contact_votes": 168
+    },
+    {
+      "body_id": 533584,
+      "column": 238,
+      "vote_fraction": 0.9389312977099237,
+      "contact_votes": 131
+    },
+    {
+      "body_id": 526049,
+      "column": 628,
+      "vote_fraction": 0.9347826086956522,
+      "contact_votes": 138
+    },
+    {
+      "body_id": 36568,
+      "column": 431,
+      "vote_fraction": 0.9846938775510204,
+      "contact_votes": 196
+    },
+    {
+      "body_id": 76921,
+      "column": 124,
+      "vote_fraction": 0.8376068376068376,
+      "contact_votes": 117
+    },
+    {
+      "body_id": 34961,
+      "column": 462,
+      "vote_fraction": 0.9488372093023256,
+      "contact_votes": 215
+    },
+    {
+      "body_id": 91114,
+      "column": 480,
+      "vote_fraction": 0.9849624060150376,
+      "contact_votes": 133
+    },
+    {
+      "body_id": 525284,
+      "column": 150,
+      "vote_fraction": 0.9719626168224299,
+      "contact_votes": 107
+    },
+    {
+      "body_id": 247841,
+      "column": 649,
+      "vote_fraction": 0.9696969696969697,
+      "contact_votes": 132
+    },
+    {
+      "body_id": 16619,
+      "column": 584,
+      "vote_fraction": 0.9948453608247423,
+      "contact_votes": 194
+    },
+    {
+      "body_id": 45056,
+      "column": 555,
+      "vote_fraction": 0.9223300970873787,
+      "contact_votes": 206
+    },
+    {
+      "body_id": 519602,
+      "column": 744,
+      "vote_fraction": 0.9235294117647059,
+      "contact_votes": 170
+    },
+    {
+      "body_id": 531151,
+      "column": 523,
+      "vote_fraction": 0.9647058823529412,
+      "contact_votes": 170
+    },
+    {
+      "body_id": 550906,
+      "column": 689,
+      "vote_fraction": 0.9621621621621622,
+      "contact_votes": 185
+    },
+    {
+      "body_id": 132261,
+      "column": 663,
+      "vote_fraction": 0.9620253164556962,
+      "contact_votes": 158
+    },
+    {
+      "body_id": 539530,
+      "column": 572,
+      "vote_fraction": 0.9074074074074074,
+      "contact_votes": 162
+    },
+    {
+      "body_id": 42470,
+      "column": 848,
+      "vote_fraction": 0.935064935064935,
+      "contact_votes": 154
+    },
+    {
+      "body_id": 526100,
+      "column": 210,
+      "vote_fraction": 0.9461538461538461,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 533385,
+      "column": 736,
+      "vote_fraction": 0.8695652173913043,
+      "contact_votes": 115
+    },
+    {
+      "body_id": 66384,
+      "column": 642,
+      "vote_fraction": 0.9587628865979382,
+      "contact_votes": 194
+    },
+    {
+      "body_id": 513318,
+      "column": 243,
+      "vote_fraction": 0.945,
+      "contact_votes": 200
+    },
+    {
+      "body_id": 46045,
+      "column": 812,
+      "vote_fraction": 0.9495798319327731,
+      "contact_votes": 119
+    },
+    {
+      "body_id": 522776,
+      "column": 521,
+      "vote_fraction": 0.851063829787234,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 73956,
+      "column": 176,
+      "vote_fraction": 0.9787234042553191,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 543734,
+      "column": 758,
+      "vote_fraction": 0.9479166666666666,
+      "contact_votes": 96
+    },
+    {
+      "body_id": 549401,
+      "column": 712,
+      "vote_fraction": 0.8955223880597015,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 117138,
+      "column": 851,
+      "vote_fraction": 0.948905109489051,
+      "contact_votes": 137
+    },
+    {
+      "body_id": 529701,
+      "column": 600,
+      "vote_fraction": 0.93125,
+      "contact_votes": 160
+    },
+    {
+      "body_id": 161219,
+      "column": 414,
+      "vote_fraction": 0.9333333333333333,
+      "contact_votes": 150
+    },
+    {
+      "body_id": 540509,
+      "column": 154,
+      "vote_fraction": 0.8932584269662921,
+      "contact_votes": 178
+    },
+    {
+      "body_id": 82842,
+      "column": 368,
+      "vote_fraction": 0.9497206703910615,
+      "contact_votes": 179
+    },
+    {
+      "body_id": 85038,
+      "column": 337,
+      "vote_fraction": 0.9844559585492227,
+      "contact_votes": 193
+    },
+    {
+      "body_id": 43393,
+      "column": 306,
+      "vote_fraction": 0.9624413145539906,
+      "contact_votes": 213
+    },
+    {
+      "body_id": 115614,
+      "column": 644,
+      "vote_fraction": 0.9761904761904762,
+      "contact_votes": 168
+    },
+    {
+      "body_id": 47800,
+      "column": 801,
+      "vote_fraction": 0.8923076923076924,
+      "contact_votes": 195
+    },
+    {
+      "body_id": 77533,
+      "column": 802,
+      "vote_fraction": 0.9927007299270073,
+      "contact_votes": 137
+    },
+    {
+      "body_id": 517115,
+      "column": 298,
+      "vote_fraction": 0.9586776859504132,
+      "contact_votes": 121
+    },
+    {
+      "body_id": 533599,
+      "column": 762,
+      "vote_fraction": 0.9716981132075472,
+      "contact_votes": 106
+    },
+    {
+      "body_id": 534765,
+      "column": 722,
+      "vote_fraction": 0.9111111111111111,
+      "contact_votes": 135
+    },
+    {
+      "body_id": 126115,
+      "column": 488,
+      "vote_fraction": 0.9183673469387755,
+      "contact_votes": 147
+    },
+    {
+      "body_id": 550655,
+      "column": 493,
+      "vote_fraction": 0.9655172413793104,
+      "contact_votes": 203
+    },
+    {
+      "body_id": 526318,
+      "column": 631,
+      "vote_fraction": 0.9565217391304348,
+      "contact_votes": 138
+    },
+    {
+      "body_id": 531261,
+      "column": 360,
+      "vote_fraction": 0.9700598802395209,
+      "contact_votes": 167
+    },
+    {
+      "body_id": 62292,
+      "column": 853,
+      "vote_fraction": 0.9699248120300752,
+      "contact_votes": 133
+    },
+    {
+      "body_id": 543201,
+      "column": 716,
+      "vote_fraction": 0.9066666666666666,
+      "contact_votes": 150
+    },
+    {
+      "body_id": 551369,
+      "column": 444,
+      "vote_fraction": 0.9461077844311377,
+      "contact_votes": 167
+    },
+    {
+      "body_id": 15706,
+      "column": 846,
+      "vote_fraction": 0.9663865546218487,
+      "contact_votes": 119
+    },
+    {
+      "body_id": 66703,
+      "column": 401,
+      "vote_fraction": 0.9365853658536586,
+      "contact_votes": 205
+    },
+    {
+      "body_id": 129197,
+      "column": 486,
+      "vote_fraction": 0.9212598425196851,
+      "contact_votes": 127
+    },
+    {
+      "body_id": 50120,
+      "column": 839,
+      "vote_fraction": 0.9548022598870056,
+      "contact_votes": 177
+    },
+    {
+      "body_id": 535885,
+      "column": 322,
+      "vote_fraction": 0.9225352112676056,
+      "contact_votes": 142
+    },
+    {
+      "body_id": 959530309,
+      "column": 622,
+      "vote_fraction": 0.9482758620689655,
+      "contact_votes": 116
+    },
+    {
+      "body_id": 134696,
+      "column": 777,
+      "vote_fraction": 0.9099099099099099,
+      "contact_votes": 111
+    },
+    {
+      "body_id": 100111,
+      "column": 307,
+      "vote_fraction": 0.9337016574585635,
+      "contact_votes": 181
+    },
+    {
+      "body_id": 48134,
+      "column": 775,
+      "vote_fraction": 0.967391304347826,
+      "contact_votes": 184
+    },
+    {
+      "body_id": 553511,
+      "column": 614,
+      "vote_fraction": 0.8986486486486487,
+      "contact_votes": 148
+    },
+    {
+      "body_id": 549658,
+      "column": 152,
+      "vote_fraction": 0.926829268292683,
+      "contact_votes": 123
+    },
+    {
+      "body_id": 547135,
+      "column": 127,
+      "vote_fraction": 0.8881578947368421,
+      "contact_votes": 152
+    },
+    {
+      "body_id": 82378,
+      "column": 508,
+      "vote_fraction": 0.9545454545454546,
+      "contact_votes": 154
+    },
+    {
+      "body_id": 88032,
+      "column": 625,
+      "vote_fraction": 0.9117647058823529,
+      "contact_votes": 102
+    },
+    {
+      "body_id": 45851,
+      "column": 494,
+      "vote_fraction": 0.9742489270386266,
+      "contact_votes": 233
+    },
+    {
+      "body_id": 67195,
+      "column": 753,
+      "vote_fraction": 0.9568965517241379,
+      "contact_votes": 116
+    },
+    {
+      "body_id": 536311,
+      "column": 632,
+      "vote_fraction": 0.9578947368421052,
+      "contact_votes": 190
+    },
+    {
+      "body_id": 46605,
+      "column": 275,
+      "vote_fraction": 0.9176470588235294,
+      "contact_votes": 170
+    },
+    {
+      "body_id": 98951,
+      "column": 840,
+      "vote_fraction": 0.9642857142857143,
+      "contact_votes": 140
+    },
+    {
+      "body_id": 82117,
+      "column": 844,
+      "vote_fraction": 0.8421052631578947,
+      "contact_votes": 76
+    },
+    {
+      "body_id": 536426,
+      "column": 90,
+      "vote_fraction": 0.9555555555555556,
+      "contact_votes": 135
+    },
+    {
+      "body_id": 58212,
+      "column": 671,
+      "vote_fraction": 0.9587628865979382,
+      "contact_votes": 194
+    },
+    {
+      "body_id": 129385,
+      "column": 350,
+      "vote_fraction": 0.9710982658959537,
+      "contact_votes": 173
+    },
+    {
+      "body_id": 32866,
+      "column": 832,
+      "vote_fraction": 0.9383561643835616,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 703168507,
+      "column": 565,
+      "vote_fraction": 0.9230769230769231,
+      "contact_votes": 117
+    },
+    {
+      "body_id": 45054,
+      "column": 464,
+      "vote_fraction": 0.9835164835164835,
+      "contact_votes": 182
+    },
+    {
+      "body_id": 539976,
+      "column": 301,
+      "vote_fraction": 0.96,
+      "contact_votes": 125
+    },
+    {
+      "body_id": 100637,
+      "column": 586,
+      "vote_fraction": 0.9342105263157895,
+      "contact_votes": 152
+    },
+    {
+      "body_id": 520553,
+      "column": 100,
+      "vote_fraction": 0.8794326241134752,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 545732,
+      "column": 402,
+      "vote_fraction": 0.8487394957983193,
+      "contact_votes": 119
+    },
+    {
+      "body_id": 522899,
+      "column": 363,
+      "vote_fraction": 0.9821428571428571,
+      "contact_votes": 112
+    },
+    {
+      "body_id": 138248,
+      "column": 419,
+      "vote_fraction": 0.9470899470899471,
+      "contact_votes": 189
+    },
+    {
+      "body_id": 48410,
+      "column": 556,
+      "vote_fraction": 0.9405405405405406,
+      "contact_votes": 185
+    },
+    {
+      "body_id": 80529,
+      "column": 773,
+      "vote_fraction": 0.9375,
+      "contact_votes": 208
+    },
+    {
+      "body_id": 530451,
+      "column": 332,
+      "vote_fraction": 0.9387755102040817,
+      "contact_votes": 147
+    },
+    {
+      "body_id": 57204,
+      "column": 697,
+      "vote_fraction": 0.9662921348314607,
+      "contact_votes": 178
+    },
+    {
+      "body_id": 177911,
+      "column": 430,
+      "vote_fraction": 0.9720670391061452,
+      "contact_votes": 179
+    },
+    {
+      "body_id": 54775,
+      "column": 554,
+      "vote_fraction": 0.966183574879227,
+      "contact_votes": 207
+    },
+    {
+      "body_id": 546054,
+      "column": 495,
+      "vote_fraction": 0.9849246231155779,
+      "contact_votes": 199
+    },
+    {
+      "body_id": 32423,
+      "column": 772,
+      "vote_fraction": 0.967741935483871,
+      "contact_votes": 186
+    },
+    {
+      "body_id": 106049,
+      "column": 726,
+      "vote_fraction": 0.9754601226993865,
+      "contact_votes": 163
+    },
+    {
+      "body_id": 55024,
+      "column": 852,
+      "vote_fraction": 0.9139072847682119,
+      "contact_votes": 151
+    },
+    {
+      "body_id": 54384,
+      "column": 510,
+      "vote_fraction": 0.9162303664921466,
+      "contact_votes": 191
+    },
+    {
+      "body_id": 525298,
+      "column": 477,
+      "vote_fraction": 0.9567567567567568,
+      "contact_votes": 185
+    },
+    {
+      "body_id": 30702,
+      "column": 831,
+      "vote_fraction": 0.9307692307692308,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 27593,
+      "column": 720,
+      "vote_fraction": 0.9476744186046512,
+      "contact_votes": 172
+    },
+    {
+      "body_id": 56246,
+      "column": 747,
+      "vote_fraction": 0.9306930693069307,
+      "contact_votes": 202
+    },
+    {
+      "body_id": 63271,
+      "column": 721,
+      "vote_fraction": 0.9615384615384616,
+      "contact_votes": 182
+    },
+    {
+      "body_id": 33762,
+      "column": 850,
+      "vote_fraction": 0.9319371727748691,
+      "contact_votes": 191
+    },
+    {
+      "body_id": 63755,
+      "column": 849,
+      "vote_fraction": 0.8653846153846154,
+      "contact_votes": 156
+    },
+    {
+      "body_id": 99744,
+      "column": 183,
+      "vote_fraction": 0.9128205128205128,
+      "contact_votes": 195
+    },
+    {
+      "body_id": 473440077,
+      "column": 675,
+      "vote_fraction": 0.9349593495934959,
+      "contact_votes": 123
+    },
+    {
+      "body_id": 543279,
+      "column": 442,
+      "vote_fraction": 0.9096045197740112,
+      "contact_votes": 177
+    },
+    {
+      "body_id": 49920,
+      "column": 745,
+      "vote_fraction": 0.9867549668874173,
+      "contact_votes": 151
+    },
+    {
+      "body_id": 39863,
+      "column": 864,
+      "vote_fraction": 0.9642857142857143,
+      "contact_votes": 112
+    },
+    {
+      "body_id": 125382,
+      "column": 692,
+      "vote_fraction": 0.9147727272727273,
+      "contact_votes": 176
+    },
+    {
+      "body_id": 115061,
+      "column": 585,
+      "vote_fraction": 0.964824120603015,
+      "contact_votes": 199
+    },
+    {
+      "body_id": 518396,
+      "column": 429,
+      "vote_fraction": 0.9929078014184397,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 62115,
+      "column": 670,
+      "vote_fraction": 0.9602272727272727,
+      "contact_votes": 176
+    },
+    {
+      "body_id": 35655,
+      "column": 774,
+      "vote_fraction": 0.9707602339181286,
+      "contact_votes": 171
+    },
+    {
+      "body_id": 36959,
+      "column": 830,
+      "vote_fraction": 0.9411764705882353,
+      "contact_votes": 119
+    },
+    {
+      "body_id": 547134,
+      "column": 463,
+      "vote_fraction": 0.9397590361445783,
+      "contact_votes": 249
+    },
+    {
+      "body_id": 547653,
+      "column": 746,
+      "vote_fraction": 0.9342723004694836,
+      "contact_votes": 213
+    },
+    {
+      "body_id": 56158,
+      "column": 526,
+      "vote_fraction": 0.9647887323943662,
+      "contact_votes": 142
+    },
+    {
+      "body_id": 525155,
+      "column": 178,
+      "vote_fraction": 0.9461538461538461,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 51240,
+      "column": 799,
+      "vote_fraction": 0.9179487179487179,
+      "contact_votes": 195
+    },
+    {
+      "body_id": 542325,
+      "column": 432,
+      "vote_fraction": 0.9951923076923077,
+      "contact_votes": 208
+    },
+    {
+      "body_id": 188224,
+      "column": 433,
+      "vote_fraction": 0.8741721854304636,
+      "contact_votes": 151
+    },
+    {
+      "body_id": 529061,
+      "column": 741,
+      "vote_fraction": 0.944,
+      "contact_votes": 125
+    },
+    {
+      "body_id": 52320,
+      "column": 800,
+      "vote_fraction": 0.8577981651376146,
+      "contact_votes": 218
+    },
+    {
+      "body_id": 48041,
+      "column": 725,
+      "vote_fraction": 0.9795918367346939,
+      "contact_votes": 147
+    },
+    {
+      "body_id": 44355,
+      "column": 847,
+      "vote_fraction": 0.9119496855345912,
+      "contact_votes": 159
+    },
+    {
+      "body_id": 523968,
+      "column": 267,
+      "vote_fraction": 0.9358974358974359,
+      "contact_votes": 156
+    },
+    {
+      "body_id": 51896,
+      "column": 748,
+      "vote_fraction": 0.9657142857142857,
+      "contact_votes": 175
+    },
+    {
+      "body_id": 49875,
+      "column": 776,
+      "vote_fraction": 0.9261083743842364,
+      "contact_votes": 203
+    },
+    {
+      "body_id": 110445,
+      "column": 672,
+      "vote_fraction": 0.9897435897435898,
+      "contact_votes": 195
+    },
+    {
+      "body_id": 75332,
+      "column": 693,
+      "vote_fraction": 0.9694656488549618,
+      "contact_votes": 131
+    },
+    {
+      "body_id": 61365,
+      "column": 822,
+      "vote_fraction": 0.9113924050632911,
+      "contact_votes": 158
+    },
+    {
+      "body_id": 56107,
+      "column": 699,
+      "vote_fraction": 0.9950980392156863,
+      "contact_votes": 204
+    },
+    {
+      "body_id": 77400,
+      "column": 240,
+      "vote_fraction": 0.8873239436619719,
+      "contact_votes": 142
+    },
+    {
+      "body_id": 545407,
+      "column": 524,
+      "vote_fraction": 0.965,
+      "contact_votes": 200
+    },
+    {
+      "body_id": 101634,
+      "column": 641,
+      "vote_fraction": 0.9672897196261683,
+      "contact_votes": 214
+    },
+    {
+      "body_id": 63243,
+      "column": 691,
+      "vote_fraction": 0.9354838709677419,
+      "contact_votes": 217
+    },
+    {
+      "body_id": 83900,
+      "column": 613,
+      "vote_fraction": 0.9807692307692307,
+      "contact_votes": 208
+    },
+    {
+      "body_id": 953999,
+      "column": 808,
+      "vote_fraction": 0.8099173553719008,
+      "contact_votes": 121
+    },
+    {
+      "body_id": 23303,
+      "column": 428,
+      "vote_fraction": 0.926829268292683,
+      "contact_votes": 123
+    },
+    {
+      "body_id": 48136,
+      "column": 829,
+      "vote_fraction": 0.9432624113475178,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 54172,
+      "column": 724,
+      "vote_fraction": 0.9883040935672515,
+      "contact_votes": 171
+    },
+    {
+      "body_id": 179946,
+      "column": 242,
+      "vote_fraction": 0.958041958041958,
+      "contact_votes": 143
+    },
+    {
+      "body_id": 27673,
+      "column": 123,
+      "vote_fraction": 0.9295774647887324,
+      "contact_votes": 142
+    },
+    {
+      "body_id": 50474,
+      "column": 719,
+      "vote_fraction": 0.9730941704035875,
+      "contact_votes": 223
+    },
+    {
+      "body_id": 108418,
+      "column": 583,
+      "vote_fraction": 0.9710982658959537,
+      "contact_votes": 173
+    },
+    {
+      "body_id": 538963,
+      "column": 602,
+      "vote_fraction": 0.9234972677595629,
+      "contact_votes": 183
+    },
+    {
+      "body_id": 543025,
+      "column": 718,
+      "vote_fraction": 0.9772727272727273,
+      "contact_votes": 220
+    },
+    {
+      "body_id": 55065,
+      "column": 669,
+      "vote_fraction": 0.9695121951219512,
+      "contact_votes": 164
+    },
+    {
+      "body_id": 147473,
+      "column": 635,
+      "vote_fraction": 0.9587628865979382,
+      "contact_votes": 97
+    },
+    {
+      "body_id": 551505,
+      "column": 334,
+      "vote_fraction": 0.9838709677419355,
+      "contact_votes": 124
+    },
+    {
+      "body_id": 19424,
+      "column": 838,
+      "vote_fraction": 0.9481481481481482,
+      "contact_votes": 135
+    },
+    {
+      "body_id": 118339,
+      "column": 616,
+      "vote_fraction": 0.8740157480314961,
+      "contact_votes": 127
+    },
+    {
+      "body_id": 515395,
+      "column": 335,
+      "vote_fraction": 0.9217391304347826,
+      "contact_votes": 115
+    },
+    {
+      "body_id": 551514,
+      "column": 236,
+      "vote_fraction": 0.9562043795620438,
+      "contact_votes": 137
+    },
+    {
+      "body_id": 117611,
+      "column": 871,
+      "vote_fraction": 0.8804347826086957,
+      "contact_votes": 92
+    },
+    {
+      "body_id": 43878,
+      "column": 869,
+      "vote_fraction": 0.896,
+      "contact_votes": 125
+    },
+    {
+      "body_id": 123056,
+      "column": 752,
+      "vote_fraction": 0.951048951048951,
+      "contact_votes": 143
+    },
+    {
+      "body_id": 141528,
+      "column": 527,
+      "vote_fraction": 0.8978102189781022,
+      "contact_votes": 137
+    },
+    {
+      "body_id": 63281,
+      "column": 816,
+      "vote_fraction": 0.9701492537313433,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 46758,
+      "column": 828,
+      "vote_fraction": 0.8740157480314961,
+      "contact_votes": 127
+    },
+    {
+      "body_id": 26377,
+      "column": 174,
+      "vote_fraction": 0.9657534246575342,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 28467,
+      "column": 791,
+      "vote_fraction": 0.8880597014925373,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 41862,
+      "column": 673,
+      "vote_fraction": 0.9591836734693877,
+      "contact_votes": 147
+    },
+    {
+      "body_id": 32410,
+      "column": 630,
+      "vote_fraction": 0.9735449735449735,
+      "contact_votes": 189
+    },
+    {
+      "body_id": 84907,
+      "column": 793,
+      "vote_fraction": 0.9624060150375939,
+      "contact_votes": 133
+    },
+    {
+      "body_id": 542932,
+      "column": 595,
+      "vote_fraction": 0.8992248062015504,
+      "contact_votes": 129
+    },
+    {
+      "body_id": 47327,
+      "column": 866,
+      "vote_fraction": 0.9473684210526315,
+      "contact_votes": 133
+    },
+    {
+      "body_id": 306492491,
+      "column": 469,
+      "vote_fraction": 0.9150326797385621,
+      "contact_votes": 153
+    },
+    {
+      "body_id": 542775,
+      "column": 662,
+      "vote_fraction": 0.9766355140186916,
+      "contact_votes": 214
+    },
+    {
+      "body_id": 95487,
+      "column": 796,
+      "vote_fraction": 0.8974358974358975,
+      "contact_votes": 117
+    },
+    {
+      "body_id": 107385,
+      "column": 345,
+      "vote_fraction": 0.930635838150289,
+      "contact_votes": 173
+    },
+    {
+      "body_id": 41967,
+      "column": 797,
+      "vote_fraction": 0.9084967320261438,
+      "contact_votes": 153
+    },
+    {
+      "body_id": 41633,
+      "column": 867,
+      "vote_fraction": 0.9272727272727272,
+      "contact_votes": 165
+    },
+    {
+      "body_id": 64159,
+      "column": 878,
+      "vote_fraction": 0.8811188811188811,
+      "contact_votes": 143
+    },
+    {
+      "body_id": 114623,
+      "column": 836,
+      "vote_fraction": 0.9363636363636364,
+      "contact_votes": 110
+    },
+    {
+      "body_id": 104892,
+      "column": 587,
+      "vote_fraction": 0.9606299212598425,
+      "contact_votes": 127
+    },
+    {
+      "body_id": 49496,
+      "column": 540,
+      "vote_fraction": 0.9807692307692307,
+      "contact_votes": 156
+    },
+    {
+      "body_id": 91349,
+      "column": 766,
+      "vote_fraction": 0.9173553719008265,
+      "contact_votes": 121
+    },
+    {
+      "body_id": 219181,
+      "column": 660,
+      "vote_fraction": 0.9896907216494846,
+      "contact_votes": 194
+    },
+    {
+      "body_id": 32707,
+      "column": 362,
+      "vote_fraction": 0.9714285714285714,
+      "contact_votes": 140
+    },
+    {
+      "body_id": 551193,
+      "column": 666,
+      "vote_fraction": 0.9239766081871345,
+      "contact_votes": 171
+    },
+    {
+      "body_id": 52019,
+      "column": 855,
+      "vote_fraction": 0.9148936170212766,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 119442,
+      "column": 798,
+      "vote_fraction": 0.9761904761904762,
+      "contact_votes": 168
+    },
+    {
+      "body_id": 926460,
+      "column": 561,
+      "vote_fraction": 0.83125,
+      "contact_votes": 160
+    },
+    {
+      "body_id": 550409,
+      "column": 208,
+      "vote_fraction": 0.9333333333333333,
+      "contact_votes": 150
+    },
+    {
+      "body_id": 657845905,
+      "column": 217,
+      "vote_fraction": 0.965034965034965,
+      "contact_votes": 143
+    },
+    {
+      "body_id": 544973,
+      "column": 655,
+      "vote_fraction": 0.9192546583850931,
+      "contact_votes": 161
+    },
+    {
+      "body_id": 40341,
+      "column": 723,
+      "vote_fraction": 0.9496402877697842,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 553734,
+      "column": 573,
+      "vote_fraction": 0.9627329192546584,
+      "contact_votes": 161
+    },
+    {
+      "body_id": 235846,
+      "column": 626,
+      "vote_fraction": 0.8717948717948718,
+      "contact_votes": 117
+    },
+    {
+      "body_id": 533861,
+      "column": 331,
+      "vote_fraction": 0.9774436090225563,
+      "contact_votes": 133
+    },
+    {
+      "body_id": 65554,
+      "column": 727,
+      "vote_fraction": 0.9119496855345912,
+      "contact_votes": 159
+    },
+    {
+      "body_id": 533419,
+      "column": 667,
+      "vote_fraction": 0.9259259259259259,
+      "contact_votes": 135
+    },
+    {
+      "body_id": 55600,
+      "column": 821,
+      "vote_fraction": 0.9621212121212122,
+      "contact_votes": 132
+    },
+    {
+      "body_id": 40686,
+      "column": 868,
+      "vote_fraction": 0.9225352112676056,
+      "contact_votes": 142
+    },
+    {
+      "body_id": 31003,
+      "column": 862,
+      "vote_fraction": 0.8921568627450981,
+      "contact_votes": 102
+    },
+    {
+      "body_id": 124009,
+      "column": 189,
+      "vote_fraction": 0.965034965034965,
+      "contact_votes": 143
+    },
+    {
+      "body_id": 559892,
+      "column": 473,
+      "vote_fraction": 0.9315068493150684,
+      "contact_votes": 219
+    },
+    {
+      "body_id": 110518,
+      "column": 496,
+      "vote_fraction": 0.967948717948718,
+      "contact_votes": 156
+    },
+    {
+      "body_id": 126098,
+      "column": 354,
+      "vote_fraction": 0.9811320754716981,
+      "contact_votes": 159
+    },
+    {
+      "body_id": 904871777,
+      "column": 499,
+      "vote_fraction": 0.9487179487179487,
+      "contact_votes": 195
+    },
+    {
+      "body_id": 141017,
+      "column": 754,
+      "vote_fraction": 0.8524590163934426,
+      "contact_votes": 122
+    },
+    {
+      "body_id": 25300,
+      "column": 861,
+      "vote_fraction": 0.853448275862069,
+      "contact_votes": 116
+    },
+    {
+      "body_id": 77396,
+      "column": 827,
+      "vote_fraction": 0.8383838383838383,
+      "contact_votes": 99
+    },
+    {
+      "body_id": 482023,
+      "column": 704,
+      "vote_fraction": 0.8809523809523809,
+      "contact_votes": 126
+    },
+    {
+      "body_id": 479766006,
+      "column": 594,
+      "vote_fraction": 0.9191176470588235,
+      "contact_votes": 136
+    },
+    {
+      "body_id": 53243,
+      "column": 101,
+      "vote_fraction": 0.8533333333333334,
+      "contact_votes": 150
+    },
+    {
+      "body_id": 107601,
+      "column": 700,
+      "vote_fraction": 0.9545454545454546,
+      "contact_votes": 154
+    },
+    {
+      "body_id": 552630,
+      "column": 77,
+      "vote_fraction": 0.8141592920353983,
+      "contact_votes": 113
+    },
+    {
+      "body_id": 29587,
+      "column": 807,
+      "vote_fraction": 0.832,
+      "contact_votes": 125
+    },
+    {
+      "body_id": 55584,
+      "column": 563,
+      "vote_fraction": 0.9567901234567902,
+      "contact_votes": 162
+    },
+    {
+      "body_id": 132445,
+      "column": 638,
+      "vote_fraction": 0.9402173913043478,
+      "contact_votes": 184
+    },
+    {
+      "body_id": 518277,
+      "column": 665,
+      "vote_fraction": 0.9644970414201184,
+      "contact_votes": 169
+    },
+    {
+      "body_id": 98378,
+      "column": 447,
+      "vote_fraction": 0.9702380952380952,
+      "contact_votes": 168
+    },
+    {
+      "body_id": 76964,
+      "column": 823,
+      "vote_fraction": 0.9469026548672567,
+      "contact_votes": 113
+    },
+    {
+      "body_id": 542719,
+      "column": 668,
+      "vote_fraction": 0.9060773480662984,
+      "contact_votes": 181
+    },
+    {
+      "body_id": 23600,
+      "column": 263,
+      "vote_fraction": 0.9236641221374046,
+      "contact_votes": 131
+    },
+    {
+      "body_id": 49153,
+      "column": 213,
+      "vote_fraction": 0.9565217391304348,
+      "contact_votes": 161
+    },
+    {
+      "body_id": 539757,
+      "column": 472,
+      "vote_fraction": 0.9236111111111112,
+      "contact_votes": 144
+    },
+    {
+      "body_id": 77833,
+      "column": 370,
+      "vote_fraction": 0.8938547486033519,
+      "contact_votes": 179
+    },
+    {
+      "body_id": 76595,
+      "column": 530,
+      "vote_fraction": 0.9813664596273292,
+      "contact_votes": 161
+    },
+    {
+      "body_id": 43707,
+      "column": 858,
+      "vote_fraction": 0.9065420560747663,
+      "contact_votes": 107
+    },
+    {
+      "body_id": 194805,
+      "column": 249,
+      "vote_fraction": 0.9717514124293786,
+      "contact_votes": 177
+    },
+    {
+      "body_id": 109613,
+      "column": 653,
+      "vote_fraction": 0.9148936170212766,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 83526,
+      "column": 759,
+      "vote_fraction": 0.9618320610687023,
+      "contact_votes": 131
+    },
+    {
+      "body_id": 116141,
+      "column": 357,
+      "vote_fraction": 0.907608695652174,
+      "contact_votes": 184
+    },
+    {
+      "body_id": 542771,
+      "column": 319,
+      "vote_fraction": 0.934640522875817,
+      "contact_votes": 153
+    },
+    {
+      "body_id": 63454,
+      "column": 606,
+      "vote_fraction": 0.9927536231884058,
+      "contact_votes": 138
+    },
+    {
+      "body_id": 116268,
+      "column": 545,
+      "vote_fraction": 0.9705882352941176,
+      "contact_votes": 136
+    },
+    {
+      "body_id": 107969,
+      "column": 232,
+      "vote_fraction": 0.9536423841059603,
+      "contact_votes": 151
+    },
+    {
+      "body_id": 529970,
+      "column": 261,
+      "vote_fraction": 0.9714285714285714,
+      "contact_votes": 140
+    },
+    {
+      "body_id": 529973,
+      "column": 262,
+      "vote_fraction": 0.9736842105263158,
+      "contact_votes": 152
+    },
+    {
+      "body_id": 543059,
+      "column": 230,
+      "vote_fraction": 0.8692307692307693,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 38758,
+      "column": 734,
+      "vote_fraction": 0.9512195121951219,
+      "contact_votes": 123
+    },
+    {
+      "body_id": 552754,
+      "column": 877,
+      "vote_fraction": 0.8046875,
+      "contact_votes": 128
+    },
+    {
+      "body_id": 225234,
+      "column": 512,
+      "vote_fraction": 0.9064748201438849,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 549107,
+      "column": 598,
+      "vote_fraction": 0.9375,
+      "contact_votes": 160
+    },
+    {
+      "body_id": 60261,
+      "column": 296,
+      "vote_fraction": 0.9207317073170732,
+      "contact_votes": 164
+    },
+    {
+      "body_id": 93876,
+      "column": 265,
+      "vote_fraction": 0.9217391304347826,
+      "contact_votes": 115
+    },
+    {
+      "body_id": 106898,
+      "column": 295,
+      "vote_fraction": 0.8554216867469879,
+      "contact_votes": 166
+    },
+    {
+      "body_id": 550856,
+      "column": 326,
+      "vote_fraction": 0.9239766081871345,
+      "contact_votes": 171
+    },
+    {
+      "body_id": 560580,
+      "column": 266,
+      "vote_fraction": 0.9375,
+      "contact_votes": 160
+    },
+    {
+      "body_id": 535175,
+      "column": 483,
+      "vote_fraction": 0.9558823529411765,
+      "contact_votes": 136
+    },
+    {
+      "body_id": 436049,
+      "column": 806,
+      "vote_fraction": 0.9152542372881356,
+      "contact_votes": 118
+    },
+    {
+      "body_id": 69470,
+      "column": 576,
+      "vote_fraction": 0.9565217391304348,
+      "contact_votes": 138
+    },
+    {
+      "body_id": 37281,
+      "column": 141,
+      "vote_fraction": 0.9574468085106383,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 111136,
+      "column": 142,
+      "vote_fraction": 0.8699186991869918,
+      "contact_votes": 123
+    },
+    {
+      "body_id": 112235,
+      "column": 169,
+      "vote_fraction": 0.8461538461538461,
+      "contact_votes": 169
+    },
+    {
+      "body_id": 124675,
+      "column": 168,
+      "vote_fraction": 0.8719512195121951,
+      "contact_votes": 164
+    },
+    {
+      "body_id": 519475,
+      "column": 140,
+      "vote_fraction": 0.8881118881118881,
+      "contact_votes": 143
+    },
+    {
+      "body_id": 544317,
+      "column": 167,
+      "vote_fraction": 0.9295774647887324,
+      "contact_votes": 142
+    },
+    {
+      "body_id": 98008,
+      "column": 557,
+      "vote_fraction": 0.9448275862068966,
+      "contact_votes": 145
+    },
+    {
+      "body_id": 110340,
+      "column": 438,
+      "vote_fraction": 0.9724137931034482,
+      "contact_votes": 145
+    },
+    {
+      "body_id": 129298,
+      "column": 163,
+      "vote_fraction": 0.9403973509933775,
+      "contact_votes": 151
+    },
+    {
+      "body_id": 119872,
+      "column": 546,
+      "vote_fraction": 0.9851851851851852,
+      "contact_votes": 135
+    },
+    {
+      "body_id": 90450,
+      "column": 328,
+      "vote_fraction": 0.856353591160221,
+      "contact_votes": 181
+    },
+    {
+      "body_id": 480819,
+      "column": 346,
+      "vote_fraction": 0.9719101123595506,
+      "contact_votes": 178
+    },
+    {
+      "body_id": 524954,
+      "column": 173,
+      "vote_fraction": 0.9136690647482014,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 121403,
+      "column": 353,
+      "vote_fraction": 0.9554140127388535,
+      "contact_votes": 157
+    },
+    {
+      "body_id": 26971,
+      "column": 865,
+      "vote_fraction": 0.8387096774193549,
+      "contact_votes": 124
+    },
+    {
+      "body_id": 139815,
+      "column": 256,
+      "vote_fraction": 0.9617834394904459,
+      "contact_votes": 157
+    },
+    {
+      "body_id": 588024,
+      "column": 577,
+      "vote_fraction": 0.9787234042553191,
+      "contact_votes": 94
+    },
+    {
+      "body_id": 548173,
+      "column": 698,
+      "vote_fraction": 0.9683544303797469,
+      "contact_votes": 158
+    },
+    {
+      "body_id": 69800,
+      "column": 33,
+      "vote_fraction": 0.900990099009901,
+      "contact_votes": 101
+    },
+    {
+      "body_id": 525566,
+      "column": 455,
+      "vote_fraction": 0.9214285714285714,
+      "contact_votes": 140
+    },
+    {
+      "body_id": 96882,
+      "column": 412,
+      "vote_fraction": 0.9395973154362416,
+      "contact_votes": 149
+    },
+    {
+      "body_id": 123266,
+      "column": 279,
+      "vote_fraction": 0.9116022099447514,
+      "contact_votes": 181
+    },
+    {
+      "body_id": 241359,
+      "column": 278,
+      "vote_fraction": 0.9463087248322147,
+      "contact_votes": 149
+    },
+    {
+      "body_id": 373355,
+      "column": 309,
+      "vote_fraction": 0.9295774647887324,
+      "contact_votes": 142
+    },
+    {
+      "body_id": 548999,
+      "column": 247,
+      "vote_fraction": 0.9085714285714286,
+      "contact_votes": 175
+    },
+    {
+      "body_id": 127499,
+      "column": 269,
+      "vote_fraction": 0.9591836734693877,
+      "contact_votes": 147
+    },
+    {
+      "body_id": 148396,
+      "column": 111,
+      "vote_fraction": 0.9090909090909091,
+      "contact_votes": 143
+    },
+    {
+      "body_id": 133004,
+      "column": 58,
+      "vote_fraction": 0.937984496124031,
+      "contact_votes": 129
+    },
+    {
+      "body_id": 182023,
+      "column": 115,
+      "vote_fraction": 0.9421487603305785,
+      "contact_votes": 121
+    },
+    {
+      "body_id": 531415,
+      "column": 811,
+      "vote_fraction": 0.9207920792079208,
+      "contact_votes": 101
+    },
+    {
+      "body_id": 522314,
+      "column": 317,
+      "vote_fraction": 0.9671052631578947,
+      "contact_votes": 152
+    },
+    {
+      "body_id": 108295,
+      "column": 818,
+      "vote_fraction": 0.9076923076923077,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 541586,
+      "column": 91,
+      "vote_fraction": 0.9256756756756757,
+      "contact_votes": 148
+    },
+    {
+      "body_id": 542893,
+      "column": 482,
+      "vote_fraction": 0.9594594594594594,
+      "contact_votes": 148
+    },
+    {
+      "body_id": 545664,
+      "column": 714,
+      "vote_fraction": 0.9642857142857143,
+      "contact_votes": 112
+    },
+    {
+      "body_id": 557180,
+      "column": 448,
+      "vote_fraction": 0.98125,
+      "contact_votes": 160
+    },
+    {
+      "body_id": 524598,
+      "column": 760,
+      "vote_fraction": 0.9186991869918699,
+      "contact_votes": 123
+    },
+    {
+      "body_id": 286460,
+      "column": 215,
+      "vote_fraction": 0.8235294117647058,
+      "contact_votes": 102
+    },
+    {
+      "body_id": 865912614,
+      "column": 730,
+      "vote_fraction": 0.9090909090909091,
+      "contact_votes": 121
+    },
+    {
+      "body_id": 149519,
+      "column": 218,
+      "vote_fraction": 0.9420289855072463,
+      "contact_votes": 138
+    },
+    {
+      "body_id": 88602,
+      "column": 511,
+      "vote_fraction": 0.9166666666666666,
+      "contact_votes": 120
+    },
+    {
+      "body_id": 59577,
+      "column": 71,
+      "vote_fraction": 0.8571428571428571,
+      "contact_votes": 133
+    },
+    {
+      "body_id": 545485,
+      "column": 845,
+      "vote_fraction": 0.8404255319148937,
+      "contact_votes": 94
+    },
+    {
+      "body_id": 535176,
+      "column": 513,
+      "vote_fraction": 0.8970588235294118,
+      "contact_votes": 136
+    },
+    {
+      "body_id": 537649,
+      "column": 251,
+      "vote_fraction": 0.9328859060402684,
+      "contact_votes": 149
+    },
+    {
+      "body_id": 534677,
+      "column": 440,
+      "vote_fraction": 0.9444444444444444,
+      "contact_votes": 180
+    },
+    {
+      "body_id": 122283,
+      "column": 162,
+      "vote_fraction": 0.95,
+      "contact_votes": 180
+    },
+    {
+      "body_id": 161474,
+      "column": 310,
+      "vote_fraction": 0.9655172413793104,
+      "contact_votes": 116
+    },
+    {
+      "body_id": 28370,
+      "column": 658,
+      "vote_fraction": 0.9186046511627907,
+      "contact_votes": 172
+    },
+    {
+      "body_id": 520543,
+      "column": 684,
+      "vote_fraction": 0.9015151515151515,
+      "contact_votes": 132
+    },
+    {
+      "body_id": 526046,
+      "column": 656,
+      "vote_fraction": 0.9259259259259259,
+      "contact_votes": 135
+    },
+    {
+      "body_id": 542122,
+      "column": 713,
+      "vote_fraction": 0.910958904109589,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 549341,
+      "column": 685,
+      "vote_fraction": 0.9935483870967742,
+      "contact_votes": 155
+    },
+    {
+      "body_id": 589913,
+      "column": 683,
+      "vote_fraction": 0.8888888888888888,
+      "contact_votes": 144
+    },
+    {
+      "body_id": 97947,
+      "column": 411,
+      "vote_fraction": 0.9324324324324325,
+      "contact_votes": 148
+    },
+    {
+      "body_id": 29916,
+      "column": 476,
+      "vote_fraction": 0.959731543624161,
+      "contact_votes": 149
+    },
+    {
+      "body_id": 535305,
+      "column": 274,
+      "vote_fraction": 0.9945054945054945,
+      "contact_votes": 182
+    },
+    {
+      "body_id": 121395,
+      "column": 170,
+      "vote_fraction": 0.9322033898305084,
+      "contact_votes": 118
+    },
+    {
+      "body_id": 134136,
+      "column": 166,
+      "vote_fraction": 0.9027777777777778,
+      "contact_votes": 144
+    },
+    {
+      "body_id": 136399,
+      "column": 197,
+      "vote_fraction": 0.9315068493150684,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 137149,
+      "column": 257,
+      "vote_fraction": 0.8953488372093024,
+      "contact_votes": 172
+    },
+    {
+      "body_id": 150037,
+      "column": 258,
+      "vote_fraction": 0.9337748344370861,
+      "contact_votes": 151
+    },
+    {
+      "body_id": 152129,
+      "column": 196,
+      "vote_fraction": 0.9635416666666666,
+      "contact_votes": 192
+    },
+    {
+      "body_id": 531211,
+      "column": 226,
+      "vote_fraction": 0.8280254777070064,
+      "contact_votes": 157
+    },
+    {
+      "body_id": 544141,
+      "column": 225,
+      "vote_fraction": 0.9763779527559056,
+      "contact_votes": 127
+    },
+    {
+      "body_id": 588669,
+      "column": 227,
+      "vote_fraction": 0.9324324324324325,
+      "contact_votes": 148
+    },
+    {
+      "body_id": 111025,
+      "column": 778,
+      "vote_fraction": 0.8859649122807017,
+      "contact_votes": 114
+    },
+    {
+      "body_id": 534083,
+      "column": 687,
+      "vote_fraction": 0.96,
+      "contact_votes": 100
+    },
+    {
+      "body_id": 76617,
+      "column": 790,
+      "vote_fraction": 0.8814814814814815,
+      "contact_votes": 135
+    },
+    {
+      "body_id": 537438,
+      "column": 125,
+      "vote_fraction": 0.9716981132075472,
+      "contact_votes": 106
+    },
+    {
+      "body_id": 559582,
+      "column": 539,
+      "vote_fraction": 0.9731543624161074,
+      "contact_votes": 149
+    },
+    {
+      "body_id": 74472,
+      "column": 398,
+      "vote_fraction": 0.9591836734693877,
+      "contact_votes": 147
+    },
+    {
+      "body_id": 113465,
+      "column": 643,
+      "vote_fraction": 0.9813664596273292,
+      "contact_votes": 161
+    },
+    {
+      "body_id": 26466,
+      "column": 659,
+      "vote_fraction": 0.9815950920245399,
+      "contact_votes": 163
+    },
+    {
+      "body_id": 164531,
+      "column": 454,
+      "vote_fraction": 0.9072164948453608,
+      "contact_votes": 97
+    },
+    {
+      "body_id": 532151,
+      "column": 629,
+      "vote_fraction": 0.9741379310344828,
+      "contact_votes": 116
+    },
+    {
+      "body_id": 518931,
+      "column": 567,
+      "vote_fraction": 0.8636363636363636,
+      "contact_votes": 154
+    },
+    {
+      "body_id": 143499,
+      "column": 42,
+      "vote_fraction": 0.9134615384615384,
+      "contact_votes": 104
+    },
+    {
+      "body_id": 531221,
+      "column": 63,
+      "vote_fraction": 0.9343065693430657,
+      "contact_votes": 137
+    },
+    {
+      "body_id": 564332,
+      "column": 43,
+      "vote_fraction": 0.815068493150685,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 149555,
+      "column": 348,
+      "vote_fraction": 0.9700598802395209,
+      "contact_votes": 167
+    },
+    {
+      "body_id": 137797,
+      "column": 136,
+      "vote_fraction": 0.9416058394160584,
+      "contact_votes": 137
+    },
+    {
+      "body_id": 303252,
+      "column": 467,
+      "vote_fraction": 0.8601398601398601,
+      "contact_votes": 143
+    },
+    {
+      "body_id": 156994,
+      "column": 470,
+      "vote_fraction": 0.8865248226950354,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 69556,
+      "column": 241,
+      "vote_fraction": 0.9533333333333334,
+      "contact_votes": 150
+    },
+    {
+      "body_id": 135828,
+      "column": 349,
+      "vote_fraction": 0.9829545454545454,
+      "contact_votes": 176
+    },
+    {
+      "body_id": 540417,
+      "column": 640,
+      "vote_fraction": 0.9951456310679612,
+      "contact_votes": 206
+    },
+    {
+      "body_id": 532216,
+      "column": 664,
+      "vote_fraction": 0.9487179487179487,
+      "contact_votes": 156
+    },
+    {
+      "body_id": 543050,
+      "column": 80,
+      "vote_fraction": 0.8313953488372093,
+      "contact_votes": 172
+    },
+    {
+      "body_id": 751515936,
+      "column": 826,
+      "vote_fraction": 0.9473684210526315,
+      "contact_votes": 57
+    },
+    {
+      "body_id": 82782,
+      "column": 452,
+      "vote_fraction": 0.8939393939393939,
+      "contact_votes": 132
+    },
+    {
+      "body_id": 57515,
+      "column": 617,
+      "vote_fraction": 0.8333333333333334,
+      "contact_votes": 138
+    },
+    {
+      "body_id": 16491,
+      "column": 271,
+      "vote_fraction": 0.8425925925925926,
+      "contact_votes": 108
+    },
+    {
+      "body_id": 49887,
+      "column": 209,
+      "vote_fraction": 0.9478260869565217,
+      "contact_votes": 115
+    },
+    {
+      "body_id": 86712,
+      "column": 834,
+      "vote_fraction": 0.9032258064516129,
+      "contact_votes": 93
+    },
+    {
+      "body_id": 124620,
+      "column": 5,
+      "vote_fraction": 0.9883720930232558,
+      "contact_votes": 86
+    },
+    {
+      "body_id": 141948,
+      "column": 165,
+      "vote_fraction": 0.9136690647482014,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 78871,
+      "column": 694,
+      "vote_fraction": 0.9696969696969697,
+      "contact_votes": 132
+    },
+    {
+      "body_id": 90943,
+      "column": 155,
+      "vote_fraction": 0.8015873015873016,
+      "contact_votes": 126
+    },
+    {
+      "body_id": 59394,
+      "column": 755,
+      "vote_fraction": 0.8476190476190476,
+      "contact_votes": 105
+    },
+    {
+      "body_id": 160404,
+      "column": 22,
+      "vote_fraction": 0.875,
+      "contact_votes": 72
+    },
+    {
+      "body_id": 136973,
+      "column": 11,
+      "vote_fraction": 0.9454545454545454,
+      "contact_votes": 55
+    },
+    {
+      "body_id": 46848,
+      "column": 339,
+      "vote_fraction": 0.9285714285714286,
+      "contact_votes": 112
+    },
+    {
+      "body_id": 551202,
+      "column": 771,
+      "vote_fraction": 0.9702970297029703,
+      "contact_votes": 101
+    },
+    {
+      "body_id": 108463,
+      "column": 293,
+      "vote_fraction": 0.953757225433526,
+      "contact_votes": 173
+    },
+    {
+      "body_id": 953131,
+      "column": 709,
+      "vote_fraction": 0.9158878504672897,
+      "contact_votes": 107
+    },
+    {
+      "body_id": 150867,
+      "column": 21,
+      "vote_fraction": 0.9259259259259259,
+      "contact_votes": 81
+    },
+    {
+      "body_id": 539299,
+      "column": 717,
+      "vote_fraction": 0.9872611464968153,
+      "contact_votes": 157
+    },
+    {
+      "body_id": 242067,
+      "column": 597,
+      "vote_fraction": 0.9240506329113924,
+      "contact_votes": 158
+    },
+    {
+      "body_id": 94158,
+      "column": 146,
+      "vote_fraction": 0.9080459770114943,
+      "contact_votes": 87
+    },
+    {
+      "body_id": 532591,
+      "column": 175,
+      "vote_fraction": 0.9435483870967742,
+      "contact_votes": 124
+    },
+    {
+      "body_id": 552756,
+      "column": 804,
+      "vote_fraction": 0.85,
+      "contact_votes": 80
+    },
+    {
+      "body_id": 125828,
+      "column": 611,
+      "vote_fraction": 0.9567307692307693,
+      "contact_votes": 208
+    },
+    {
+      "body_id": 141740,
+      "column": 1,
+      "vote_fraction": 0.88,
+      "contact_votes": 50
+    },
+    {
+      "body_id": 37491,
+      "column": 856,
+      "vote_fraction": 0.9158878504672897,
+      "contact_votes": 107
+    },
+    {
+      "body_id": 526137,
+      "column": 28,
+      "vote_fraction": 0.9454545454545454,
+      "contact_votes": 110
+    },
+    {
+      "body_id": 552846,
+      "column": 315,
+      "vote_fraction": 0.9612903225806452,
+      "contact_votes": 155
+    },
+    {
+      "body_id": 126047,
+      "column": 612,
+      "vote_fraction": 0.9820627802690582,
+      "contact_votes": 223
+    },
+    {
+      "body_id": 161846,
+      "column": 372,
+      "vote_fraction": 0.9166666666666666,
+      "contact_votes": 96
+    },
+    {
+      "body_id": 569180,
+      "column": 276,
+      "vote_fraction": 0.9923664122137404,
+      "contact_votes": 131
+    },
+    {
+      "body_id": 522868,
+      "column": 426,
+      "vote_fraction": 0.9908256880733946,
+      "contact_votes": 109
+    },
+    {
+      "body_id": 28989,
+      "column": 833,
+      "vote_fraction": 0.9298245614035088,
+      "contact_votes": 171
+    },
+    {
+      "body_id": 45778,
+      "column": 863,
+      "vote_fraction": 0.9014084507042254,
+      "contact_votes": 142
+    },
+    {
+      "body_id": 137434,
+      "column": 186,
+      "vote_fraction": 0.9383561643835616,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 156634,
+      "column": 2,
+      "vote_fraction": 1.0,
+      "contact_votes": 61
+    },
+    {
+      "body_id": 42213,
+      "column": 695,
+      "vote_fraction": 0.9202127659574468,
+      "contact_votes": 188
+    },
+    {
+      "body_id": 20118,
+      "column": 570,
+      "vote_fraction": 0.9466666666666667,
+      "contact_votes": 150
+    },
+    {
+      "body_id": 543236,
+      "column": 751,
+      "vote_fraction": 0.9219858156028369,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 184061,
+      "column": 191,
+      "vote_fraction": 0.9395973154362416,
+      "contact_votes": 149
+    },
+    {
+      "body_id": 542164,
+      "column": 715,
+      "vote_fraction": 0.9454545454545454,
+      "contact_votes": 110
+    },
+    {
+      "body_id": 73075,
+      "column": 237,
+      "vote_fraction": 0.9375,
+      "contact_votes": 176
+    },
+    {
+      "body_id": 18799,
+      "column": 220,
+      "vote_fraction": 0.9012345679012346,
+      "contact_votes": 162
+    },
+    {
+      "body_id": 12265,
+      "column": 542,
+      "vote_fraction": 0.9526627218934911,
+      "contact_votes": 169
+    },
+    {
+      "body_id": 136380,
+      "column": 514,
+      "vote_fraction": 0.9416666666666667,
+      "contact_votes": 120
+    },
+    {
+      "body_id": 214831,
+      "column": 544,
+      "vote_fraction": 0.984375,
+      "contact_votes": 128
+    },
+    {
+      "body_id": 115749,
+      "column": 144,
+      "vote_fraction": 0.9408284023668639,
+      "contact_votes": 169
+    },
+    {
+      "body_id": 164699,
+      "column": 67,
+      "vote_fraction": 0.8923076923076924,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 129614,
+      "column": 188,
+      "vote_fraction": 0.9704142011834319,
+      "contact_votes": 169
+    },
+    {
+      "body_id": 151306,
+      "column": 57,
+      "vote_fraction": 0.8383838383838383,
+      "contact_votes": 99
+    },
+    {
+      "body_id": 541742,
+      "column": 137,
+      "vote_fraction": 0.9805825242718447,
+      "contact_votes": 103
+    },
+    {
+      "body_id": 15338,
+      "column": 143,
+      "vote_fraction": 0.925531914893617,
+      "contact_votes": 94
+    },
+    {
+      "body_id": 107615,
+      "column": 92,
+      "vote_fraction": 0.9119496855345912,
+      "contact_votes": 159
+    },
+    {
+      "body_id": 108994,
+      "column": 116,
+      "vote_fraction": 0.8716216216216216,
+      "contact_votes": 148
+    },
+    {
+      "body_id": 121890,
+      "column": 117,
+      "vote_fraction": 0.8692307692307693,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 544433,
+      "column": 118,
+      "vote_fraction": 0.8827586206896552,
+      "contact_votes": 145
+    },
+    {
+      "body_id": 515695,
+      "column": 461,
+      "vote_fraction": 1.0,
+      "contact_votes": 156
+    },
+    {
+      "body_id": 65065,
+      "column": 615,
+      "vote_fraction": 0.9753694581280788,
+      "contact_votes": 203
+    },
+    {
+      "body_id": 126684,
+      "column": 484,
+      "vote_fraction": 0.9527027027027027,
+      "contact_votes": 148
+    },
+    {
+      "body_id": 552643,
+      "column": 56,
+      "vote_fraction": 0.8165137614678899,
+      "contact_votes": 109
+    },
+    {
+      "body_id": 22348,
+      "column": 122,
+      "vote_fraction": 0.9753086419753086,
+      "contact_votes": 81
+    },
+    {
+      "body_id": 126966,
+      "column": 81,
+      "vote_fraction": 0.8866666666666667,
+      "contact_votes": 150
+    },
+    {
+      "body_id": 135070,
+      "column": 103,
+      "vote_fraction": 0.8507462686567164,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 138976,
+      "column": 105,
+      "vote_fraction": 0.8760330578512396,
+      "contact_votes": 121
+    },
+    {
+      "body_id": 518084,
+      "column": 130,
+      "vote_fraction": 0.8561151079136691,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 549657,
+      "column": 79,
+      "vote_fraction": 0.9216867469879518,
+      "contact_votes": 166
+    },
+    {
+      "body_id": 284598,
+      "column": 320,
+      "vote_fraction": 0.9782608695652174,
+      "contact_votes": 138
+    },
+    {
+      "body_id": 138540,
+      "column": 549,
+      "vote_fraction": 0.948905109489051,
+      "contact_votes": 137
+    },
+    {
+      "body_id": 553452,
+      "column": 711,
+      "vote_fraction": 0.9177215189873418,
+      "contact_votes": 158
+    },
+    {
+      "body_id": 187064,
+      "column": 780,
+      "vote_fraction": 0.8266666666666667,
+      "contact_votes": 75
+    },
+    {
+      "body_id": 63041,
+      "column": 369,
+      "vote_fraction": 0.9351145038167938,
+      "contact_votes": 262
+    },
+    {
+      "body_id": 112454,
+      "column": 779,
+      "vote_fraction": 0.8333333333333334,
+      "contact_votes": 90
+    },
+    {
+      "body_id": 86812,
+      "column": 74,
+      "vote_fraction": 0.94,
+      "contact_votes": 100
+    },
+    {
+      "body_id": 27494,
+      "column": 46,
+      "vote_fraction": 0.8518518518518519,
+      "contact_votes": 135
+    },
+    {
+      "body_id": 97691,
+      "column": 120,
+      "vote_fraction": 0.9459459459459459,
+      "contact_votes": 148
+    },
+    {
+      "body_id": 1000913514,
+      "column": 403,
+      "vote_fraction": 0.8850574712643678,
+      "contact_votes": 87
+    },
+    {
+      "body_id": 518082,
+      "column": 129,
+      "vote_fraction": 0.864406779661017,
+      "contact_votes": 118
+    },
+    {
+      "body_id": 36527,
+      "column": 446,
+      "vote_fraction": 0.9896373056994818,
+      "contact_votes": 193
+    },
+    {
+      "body_id": 61773,
+      "column": 99,
+      "vote_fraction": 0.9142857142857143,
+      "contact_votes": 140
+    },
+    {
+      "body_id": 525795,
+      "column": 54,
+      "vote_fraction": 1.0,
+      "contact_votes": 69
+    },
+    {
+      "body_id": 534138,
+      "column": 98,
+      "vote_fraction": 0.9035087719298246,
+      "contact_votes": 114
+    },
+    {
+      "body_id": 954136,
+      "column": 75,
+      "vote_fraction": 0.816,
+      "contact_votes": 125
+    },
+    {
+      "body_id": 543168,
+      "column": 109,
+      "vote_fraction": 0.9495798319327731,
+      "contact_votes": 119
+    },
+    {
+      "body_id": 130349,
+      "column": 24,
+      "vote_fraction": 0.8488372093023255,
+      "contact_votes": 86
+    },
+    {
+      "body_id": 215770,
+      "column": 40,
+      "vote_fraction": 0.9252336448598131,
+      "contact_votes": 107
+    },
+    {
+      "body_id": 519473,
+      "column": 182,
+      "vote_fraction": 0.936,
+      "contact_votes": 125
+    },
+    {
+      "body_id": 15373,
+      "column": 525,
+      "vote_fraction": 0.9941520467836257,
+      "contact_votes": 171
+    },
+    {
+      "body_id": 535234,
+      "column": 639,
+      "vote_fraction": 0.9657142857142857,
+      "contact_votes": 175
+    },
+    {
+      "body_id": 50301,
+      "column": 841,
+      "vote_fraction": 0.8947368421052632,
+      "contact_votes": 114
+    },
+    {
+      "body_id": 74958,
+      "column": 582,
+      "vote_fraction": 0.9570552147239264,
+      "contact_votes": 163
+    },
+    {
+      "body_id": 517173,
+      "column": 633,
+      "vote_fraction": 0.9601990049751243,
+      "contact_votes": 201
+    },
+    {
+      "body_id": 155344,
+      "column": 342,
+      "vote_fraction": 0.8899082568807339,
+      "contact_votes": 109
+    },
+    {
+      "body_id": 189217,
+      "column": 272,
+      "vote_fraction": 0.9142857142857143,
+      "contact_votes": 140
+    },
+    {
+      "body_id": 527102,
+      "column": 661,
+      "vote_fraction": 0.9421965317919075,
+      "contact_votes": 173
+    },
+    {
+      "body_id": 201906,
+      "column": 634,
+      "vote_fraction": 0.9831932773109243,
+      "contact_votes": 119
+    },
+    {
+      "body_id": 529302,
+      "column": 837,
+      "vote_fraction": 0.908256880733945,
+      "contact_votes": 109
+    },
+    {
+      "body_id": 562721,
+      "column": 85,
+      "vote_fraction": 0.9041095890410958,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 139463,
+      "column": 45,
+      "vote_fraction": 0.968,
+      "contact_votes": 125
+    },
+    {
+      "body_id": 540079,
+      "column": 690,
+      "vote_fraction": 0.9754601226993865,
+      "contact_votes": 163
+    },
+    {
+      "body_id": 205441,
+      "column": 286,
+      "vote_fraction": 0.9928057553956835,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 59360,
+      "column": 696,
+      "vote_fraction": 0.9593023255813954,
+      "contact_votes": 172
+    },
+    {
+      "body_id": 132737,
+      "column": 134,
+      "vote_fraction": 0.968503937007874,
+      "contact_votes": 127
+    },
+    {
+      "body_id": 932312,
+      "column": 646,
+      "vote_fraction": 0.8160919540229885,
+      "contact_votes": 87
+    },
+    {
+      "body_id": 107524,
+      "column": 604,
+      "vote_fraction": 0.925,
+      "contact_votes": 120
+    },
+    {
+      "body_id": 305077709,
+      "column": 674,
+      "vote_fraction": 0.946236559139785,
+      "contact_votes": 93
+    },
+    {
+      "body_id": 516728,
+      "column": 581,
+      "vote_fraction": 0.9715639810426541,
+      "contact_votes": 211
+    },
+    {
+      "body_id": 21975,
+      "column": 18,
+      "vote_fraction": 0.8378378378378378,
+      "contact_votes": 37
+    },
+    {
+      "body_id": 139665,
+      "column": 3,
+      "vote_fraction": 0.8983050847457628,
+      "contact_votes": 59
+    },
+    {
+      "body_id": 550413,
+      "column": 809,
+      "vote_fraction": 0.9447852760736196,
+      "contact_votes": 163
+    },
+    {
+      "body_id": 69462,
+      "column": 735,
+      "vote_fraction": 0.9609375,
+      "contact_votes": 128
+    },
+    {
+      "body_id": 74589,
+      "column": 820,
+      "vote_fraction": 0.8933333333333333,
+      "contact_votes": 150
+    },
+    {
+      "body_id": 519600,
+      "column": 769,
+      "vote_fraction": 0.9212598425196851,
+      "contact_votes": 127
+    },
+    {
+      "body_id": 76612,
+      "column": 688,
+      "vote_fraction": 0.9712230215827338,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 137736,
+      "column": 390,
+      "vote_fraction": 0.9383561643835616,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 73200,
+      "column": 479,
+      "vote_fraction": 0.9625,
+      "contact_votes": 160
+    },
+    {
+      "body_id": 566993,
+      "column": 552,
+      "vote_fraction": 0.9508196721311475,
+      "contact_votes": 183
+    },
+    {
+      "body_id": 548422,
+      "column": 246,
+      "vote_fraction": 0.96875,
+      "contact_votes": 128
+    },
+    {
+      "body_id": 542009,
+      "column": 126,
+      "vote_fraction": 0.8771929824561403,
+      "contact_votes": 114
+    },
+    {
+      "body_id": 51267,
+      "column": 603,
+      "vote_fraction": 0.9502762430939227,
+      "contact_votes": 181
+    },
+    {
+      "body_id": 515726,
+      "column": 399,
+      "vote_fraction": 0.9457364341085271,
+      "contact_votes": 129
+    },
+    {
+      "body_id": 147276,
+      "column": 859,
+      "vote_fraction": 0.8482142857142857,
+      "contact_votes": 112
+    },
+    {
+      "body_id": 536877,
+      "column": 34,
+      "vote_fraction": 0.9166666666666666,
+      "contact_votes": 60
+    },
+    {
+      "body_id": 19693,
+      "column": 153,
+      "vote_fraction": 0.9383561643835616,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 169181,
+      "column": 133,
+      "vote_fraction": 0.848,
+      "contact_votes": 125
+    },
+    {
+      "body_id": 94787,
+      "column": 49,
+      "vote_fraction": 0.9009009009009009,
+      "contact_votes": 111
+    },
+    {
+      "body_id": 107065,
+      "column": 854,
+      "vote_fraction": 0.86,
+      "contact_votes": 100
+    },
+    {
+      "body_id": 78140,
+      "column": 842,
+      "vote_fraction": 0.9150943396226415,
+      "contact_votes": 106
+    },
+    {
+      "body_id": 21915,
+      "column": 795,
+      "vote_fraction": 0.950354609929078,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 120780,
+      "column": 418,
+      "vote_fraction": 0.88125,
+      "contact_votes": 160
+    },
+    {
+      "body_id": 580468,
+      "column": 637,
+      "vote_fraction": 0.9767441860465116,
+      "contact_votes": 129
+    },
+    {
+      "body_id": 173492,
+      "column": 781,
+      "vote_fraction": 0.9285714285714286,
+      "contact_votes": 56
+    },
+    {
+      "body_id": 44263,
+      "column": 835,
+      "vote_fraction": 0.9043478260869565,
+      "contact_votes": 115
+    },
+    {
+      "body_id": 67178,
+      "column": 794,
+      "vote_fraction": 0.953125,
+      "contact_votes": 128
+    },
+    {
+      "body_id": 132667,
+      "column": 108,
+      "vote_fraction": 0.9402985074626866,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 530898,
+      "column": 491,
+      "vote_fraction": 0.9248554913294798,
+      "contact_votes": 173
+    },
+    {
+      "body_id": 97812,
+      "column": 609,
+      "vote_fraction": 0.9777777777777777,
+      "contact_votes": 180
+    },
+    {
+      "body_id": 107020,
+      "column": 201,
+      "vote_fraction": 0.9477611940298507,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 25313,
+      "column": 553,
+      "vote_fraction": 0.9591836734693877,
+      "contact_votes": 147
+    },
+    {
+      "body_id": 83061,
+      "column": 460,
+      "vote_fraction": 0.9393939393939394,
+      "contact_votes": 132
+    },
+    {
+      "body_id": 542292,
+      "column": 64,
+      "vote_fraction": 0.9142857142857143,
+      "contact_votes": 105
+    },
+    {
+      "body_id": 84204,
+      "column": 767,
+      "vote_fraction": 0.9642857142857143,
+      "contact_votes": 140
+    },
+    {
+      "body_id": 103896,
+      "column": 580,
+      "vote_fraction": 0.9634146341463414,
+      "contact_votes": 164
+    },
+    {
+      "body_id": 529068,
+      "column": 60,
+      "vote_fraction": 0.9557522123893806,
+      "contact_votes": 113
+    },
+    {
+      "body_id": 900842,
+      "column": 558,
+      "vote_fraction": 0.9622641509433962,
+      "contact_votes": 53
+    },
+    {
+      "body_id": 47190,
+      "column": 268,
+      "vote_fraction": 0.965034965034965,
+      "contact_votes": 143
+    },
+    {
+      "body_id": 119522,
+      "column": 26,
+      "vote_fraction": 0.9652173913043478,
+      "contact_votes": 115
+    },
+    {
+      "body_id": 525952,
+      "column": 768,
+      "vote_fraction": 0.8888888888888888,
+      "contact_votes": 117
+    },
+    {
+      "body_id": 113676,
+      "column": 819,
+      "vote_fraction": 0.954954954954955,
+      "contact_votes": 111
+    },
+    {
+      "body_id": 91081,
+      "column": 571,
+      "vote_fraction": 0.9868421052631579,
+      "contact_votes": 152
+    },
+    {
+      "body_id": 516111,
+      "column": 601,
+      "vote_fraction": 0.9784172661870504,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 22487,
+      "column": 815,
+      "vote_fraction": 0.9504132231404959,
+      "contact_votes": 121
+    },
+    {
+      "body_id": 44415,
+      "column": 205,
+      "vote_fraction": 0.9858156028368794,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 120401,
+      "column": 492,
+      "vote_fraction": 0.9872611464968153,
+      "contact_votes": 157
+    },
+    {
+      "body_id": 183259,
+      "column": 686,
+      "vote_fraction": 0.9507042253521126,
+      "contact_votes": 142
+    },
+    {
+      "body_id": 74086,
+      "column": 148,
+      "vote_fraction": 0.9541984732824428,
+      "contact_votes": 131
+    },
+    {
+      "body_id": 515266,
+      "column": 456,
+      "vote_fraction": 0.9572649572649573,
+      "contact_votes": 117
+    },
+    {
+      "body_id": 23224,
+      "column": 742,
+      "vote_fraction": 0.9304347826086956,
+      "contact_votes": 115
+    },
+    {
+      "body_id": 70637,
+      "column": 149,
+      "vote_fraction": 0.8,
+      "contact_votes": 175
+    },
+    {
+      "body_id": 229067154,
+      "column": 589,
+      "vote_fraction": 0.8936170212765957,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 21215,
+      "column": 740,
+      "vote_fraction": 0.9719626168224299,
+      "contact_votes": 107
+    },
+    {
+      "body_id": 135214,
+      "column": 770,
+      "vote_fraction": 0.9043478260869565,
+      "contact_votes": 115
+    },
+    {
+      "body_id": 73820,
+      "column": 204,
+      "vote_fraction": 0.9365079365079365,
+      "contact_votes": 126
+    },
+    {
+      "body_id": 532552,
+      "column": 605,
+      "vote_fraction": 0.9344262295081968,
+      "contact_votes": 122
+    },
+    {
+      "body_id": 112255,
+      "column": 636,
+      "vote_fraction": 0.9424460431654677,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 83942,
+      "column": 579,
+      "vote_fraction": 0.927536231884058,
+      "contact_votes": 138
+    },
+    {
+      "body_id": 522867,
+      "column": 367,
+      "vote_fraction": 0.9907407407407407,
+      "contact_votes": 108
+    },
+    {
+      "body_id": 521172,
+      "column": 330,
+      "vote_fraction": 0.9137931034482759,
+      "contact_votes": 116
+    },
+    {
+      "body_id": 517144,
+      "column": 297,
+      "vote_fraction": 0.9784172661870504,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 539070,
+      "column": 509,
+      "vote_fraction": 0.9856115107913669,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 10694,
+      "column": 361,
+      "vote_fraction": 0.9387755102040817,
+      "contact_votes": 147
+    },
+    {
+      "body_id": 929955,
+      "column": 206,
+      "vote_fraction": 0.9727272727272728,
+      "contact_votes": 110
+    },
+    {
+      "body_id": 519467,
+      "column": 207,
+      "vote_fraction": 0.9642857142857143,
+      "contact_votes": 112
+    },
+    {
+      "body_id": 200466,
+      "column": 305,
+      "vote_fraction": 0.9726027397260274,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 76293,
+      "column": 608,
+      "vote_fraction": 0.9504132231404959,
+      "contact_votes": 121
+    },
+    {
+      "body_id": 536194,
+      "column": 300,
+      "vote_fraction": 0.9552238805970149,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 129355,
+      "column": 83,
+      "vote_fraction": 0.9652173913043478,
+      "contact_votes": 115
+    },
+    {
+      "body_id": 737802086,
+      "column": 676,
+      "vote_fraction": 0.8783783783783784,
+      "contact_votes": 148
+    },
+    {
+      "body_id": 63892,
+      "column": 443,
+      "vote_fraction": 0.8977272727272727,
+      "contact_votes": 176
+    },
+    {
+      "body_id": 31850,
+      "column": 520,
+      "vote_fraction": 0.8972602739726028,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 95992,
+      "column": 623,
+      "vote_fraction": 0.9862068965517241,
+      "contact_votes": 145
+    },
+    {
+      "body_id": 85970,
+      "column": 619,
+      "vote_fraction": 0.8082901554404145,
+      "contact_votes": 193
+    },
+    {
+      "body_id": 550972,
+      "column": 50,
+      "vote_fraction": 0.9381443298969072,
+      "contact_votes": 97
+    },
+    {
+      "body_id": 521133,
+      "column": 458,
+      "vote_fraction": 1.0,
+      "contact_votes": 113
+    },
+    {
+      "body_id": 41664,
+      "column": 487,
+      "vote_fraction": 0.96,
+      "contact_votes": 125
+    },
+    {
+      "body_id": 524098,
+      "column": 304,
+      "vote_fraction": 0.930635838150289,
+      "contact_votes": 173
+    },
+    {
+      "body_id": 527171,
+      "column": 106,
+      "vote_fraction": 0.8848920863309353,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 874200303,
+      "column": 590,
+      "vote_fraction": 0.9298245614035088,
+      "contact_votes": 171
+    },
+    {
+      "body_id": 52555,
+      "column": 389,
+      "vote_fraction": 0.9603174603174603,
+      "contact_votes": 126
+    },
+    {
+      "body_id": 517959,
+      "column": 172,
+      "vote_fraction": 0.9784172661870504,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 532086,
+      "column": 181,
+      "vote_fraction": 0.9836065573770492,
+      "contact_votes": 122
+    },
+    {
+      "body_id": 183338,
+      "column": 287,
+      "vote_fraction": 0.9607843137254902,
+      "contact_votes": 153
+    },
+    {
+      "body_id": 548016,
+      "column": 528,
+      "vote_fraction": 0.8394160583941606,
+      "contact_votes": 137
+    },
+    {
+      "body_id": 197203,
+      "column": 417,
+      "vote_fraction": 0.9289940828402367,
+      "contact_votes": 169
+    },
+    {
+      "body_id": 517043,
+      "column": 517,
+      "vote_fraction": 0.959349593495935,
+      "contact_votes": 123
+    },
+    {
+      "body_id": 125806,
+      "column": 489,
+      "vote_fraction": 0.9027777777777778,
+      "contact_votes": 144
+    },
+    {
+      "body_id": 136954,
+      "column": 490,
+      "vote_fraction": 0.8790322580645161,
+      "contact_votes": 124
+    },
+    {
+      "body_id": 517911,
+      "column": 550,
+      "vote_fraction": 0.8714285714285714,
+      "contact_votes": 140
+    },
+    {
+      "body_id": 522872,
+      "column": 519,
+      "vote_fraction": 0.8617886178861789,
+      "contact_votes": 123
+    },
+    {
+      "body_id": 550452,
+      "column": 459,
+      "vote_fraction": 0.823076923076923,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 586861,
+      "column": 551,
+      "vote_fraction": 0.84375,
+      "contact_votes": 96
+    },
+    {
+      "body_id": 518098,
+      "column": 94,
+      "vote_fraction": 0.943089430894309,
+      "contact_votes": 123
+    },
+    {
+      "body_id": 926426,
+      "column": 618,
+      "vote_fraction": 0.8766233766233766,
+      "contact_votes": 154
+    },
+    {
+      "body_id": 956900,
+      "column": 138,
+      "vote_fraction": 0.9587628865979382,
+      "contact_votes": 97
+    },
+    {
+      "body_id": 74526,
+      "column": 569,
+      "vote_fraction": 0.9186046511627907,
+      "contact_votes": 172
+    },
+    {
+      "body_id": 67571,
+      "column": 177,
+      "vote_fraction": 0.9076923076923077,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 124873,
+      "column": 113,
+      "vote_fraction": 0.9104477611940298,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 104831,
+      "column": 119,
+      "vote_fraction": 0.9516129032258065,
+      "contact_votes": 124
+    },
+    {
+      "body_id": 520108,
+      "column": 548,
+      "vote_fraction": 0.9692307692307692,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 126628,
+      "column": 516,
+      "vote_fraction": 0.9649122807017544,
+      "contact_votes": 114
+    },
+    {
+      "body_id": 522870,
+      "column": 395,
+      "vote_fraction": 0.9519230769230769,
+      "contact_votes": 104
+    },
+    {
+      "body_id": 76035,
+      "column": 505,
+      "vote_fraction": 0.9408284023668639,
+      "contact_votes": 169
+    },
+    {
+      "body_id": 78387,
+      "column": 474,
+      "vote_fraction": 0.9822485207100592,
+      "contact_votes": 169
+    },
+    {
+      "body_id": 234831,
+      "column": 504,
+      "vote_fraction": 0.9312169312169312,
+      "contact_votes": 189
+    },
+    {
+      "body_id": 74924,
+      "column": 562,
+      "vote_fraction": 0.8795180722891566,
+      "contact_votes": 166
+    },
+    {
+      "body_id": 39943,
+      "column": 151,
+      "vote_fraction": 0.9711538461538461,
+      "contact_votes": 104
+    },
+    {
+      "body_id": 289173,
+      "column": 311,
+      "vote_fraction": 0.9148936170212766,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 121946,
+      "column": 107,
+      "vote_fraction": 0.8698224852071006,
+      "contact_votes": 169
+    },
+    {
+      "body_id": 512102,
+      "column": 233,
+      "vote_fraction": 0.9051094890510949,
+      "contact_votes": 137
+    },
+    {
+      "body_id": 153795,
+      "column": 377,
+      "vote_fraction": 0.9407894736842105,
+      "contact_votes": 152
+    },
+    {
+      "body_id": 482321392,
+      "column": 621,
+      "vote_fraction": 0.9202453987730062,
+      "contact_votes": 163
+    },
+    {
+      "body_id": 403212,
+      "column": 652,
+      "vote_fraction": 0.930379746835443,
+      "contact_votes": 158
+    },
+    {
+      "body_id": 931939,
+      "column": 468,
+      "vote_fraction": 0.9085365853658537,
+      "contact_votes": 164
+    },
+    {
+      "body_id": 90396,
+      "column": 379,
+      "vote_fraction": 0.9526627218934911,
+      "contact_votes": 169
+    },
+    {
+      "body_id": 130327,
+      "column": 292,
+      "vote_fraction": 0.9681528662420382,
+      "contact_votes": 157
+    },
+    {
+      "body_id": 37664,
+      "column": 131,
+      "vote_fraction": 0.869281045751634,
+      "contact_votes": 153
+    },
+    {
+      "body_id": 97301,
+      "column": 159,
+      "vote_fraction": 0.9038461538461539,
+      "contact_votes": 156
+    },
+    {
+      "body_id": 519312,
+      "column": 158,
+      "vote_fraction": 0.9594594594594594,
+      "contact_votes": 148
+    },
+    {
+      "body_id": 532698,
+      "column": 427,
+      "vote_fraction": 0.9784172661870504,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 70861,
+      "column": 273,
+      "vote_fraction": 0.9274193548387096,
+      "contact_votes": 124
+    },
+    {
+      "body_id": 521066,
+      "column": 222,
+      "vote_fraction": 0.9802631578947368,
+      "contact_votes": 152
+    },
+    {
+      "body_id": 140445,
+      "column": 135,
+      "vote_fraction": 0.9925925925925926,
+      "contact_votes": 135
+    },
+    {
+      "body_id": 517471,
+      "column": 114,
+      "vote_fraction": 0.8955223880597015,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 535204,
+      "column": 264,
+      "vote_fraction": 0.8794326241134752,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 198701,
+      "column": 380,
+      "vote_fraction": 0.9293478260869565,
+      "contact_votes": 184
+    },
+    {
+      "body_id": 536327,
+      "column": 248,
+      "vote_fraction": 0.9440559440559441,
+      "contact_votes": 143
+    },
+    {
+      "body_id": 582287537,
+      "column": 436,
+      "vote_fraction": 0.90625,
+      "contact_votes": 96
+    },
+    {
+      "body_id": 87253,
+      "column": 792,
+      "vote_fraction": 0.952,
+      "contact_votes": 125
+    },
+    {
+      "body_id": 114224,
+      "column": 314,
+      "vote_fraction": 0.95625,
+      "contact_votes": 160
+    },
+    {
+      "body_id": 104560,
+      "column": 449,
+      "vote_fraction": 0.967741935483871,
+      "contact_votes": 155
+    },
+    {
+      "body_id": 541550,
+      "column": 41,
+      "vote_fraction": 0.8652482269503546,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 163612,
+      "column": 128,
+      "vote_fraction": 0.8961038961038961,
+      "contact_votes": 77
+    },
+    {
+      "body_id": 86526,
+      "column": 381,
+      "vote_fraction": 0.9354838709677419,
+      "contact_votes": 186
+    },
+    {
+      "body_id": 137721,
+      "column": 255,
+      "vote_fraction": 0.946236559139785,
+      "contact_votes": 186
+    },
+    {
+      "body_id": 28530,
+      "column": 503,
+      "vote_fraction": 0.9156626506024096,
+      "contact_votes": 166
+    },
+    {
+      "body_id": 361539,
+      "column": 588,
+      "vote_fraction": 0.9217391304347826,
+      "contact_votes": 115
+    },
+    {
+      "body_id": 114650,
+      "column": 392,
+      "vote_fraction": 0.9612903225806452,
+      "contact_votes": 155
+    },
+    {
+      "body_id": 130103,
+      "column": 12,
+      "vote_fraction": 0.8875,
+      "contact_votes": 80
+    },
+    {
+      "body_id": 529971,
+      "column": 260,
+      "vote_fraction": 0.8313253012048193,
+      "contact_votes": 166
+    },
+    {
+      "body_id": 162466,
+      "column": 37,
+      "vote_fraction": 0.8924731182795699,
+      "contact_votes": 93
+    },
+    {
+      "body_id": 19603,
+      "column": 16,
+      "vote_fraction": 0.9649122807017544,
+      "contact_votes": 114
+    },
+    {
+      "body_id": 535944,
+      "column": 707,
+      "vote_fraction": 0.946969696969697,
+      "contact_votes": 132
+    },
+    {
+      "body_id": 82519,
+      "column": 365,
+      "vote_fraction": 0.9925925925925926,
+      "contact_votes": 135
+    },
+    {
+      "body_id": 527079,
+      "column": 179,
+      "vote_fraction": 0.8867924528301887,
+      "contact_votes": 106
+    },
+    {
+      "body_id": 534536,
+      "column": 132,
+      "vote_fraction": 0.9552238805970149,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 16082,
+      "column": 682,
+      "vote_fraction": 0.9285714285714286,
+      "contact_votes": 112
+    },
+    {
+      "body_id": 16503,
+      "column": 221,
+      "vote_fraction": 0.9539473684210527,
+      "contact_votes": 152
+    },
+    {
+      "body_id": 16844,
+      "column": 681,
+      "vote_fraction": 0.9354838709677419,
+      "contact_votes": 124
+    },
+    {
+      "body_id": 17745,
+      "column": 451,
+      "vote_fraction": 0.9602649006622517,
+      "contact_votes": 151
+    },
+    {
+      "body_id": 18174,
+      "column": 70,
+      "vote_fraction": 0.8923076923076924,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 20086,
+      "column": 654,
+      "vote_fraction": 0.9882352941176471,
+      "contact_votes": 85
+    },
+    {
+      "body_id": 27738,
+      "column": 471,
+      "vote_fraction": 0.9720670391061452,
+      "contact_votes": 179
+    },
+    {
+      "body_id": 28008,
+      "column": 96,
+      "vote_fraction": 0.9514563106796117,
+      "contact_votes": 103
+    },
+    {
+      "body_id": 28493,
+      "column": 235,
+      "vote_fraction": 0.9726027397260274,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 35783,
+      "column": 325,
+      "vote_fraction": 0.9861111111111112,
+      "contact_votes": 144
+    },
+    {
+      "body_id": 36129,
+      "column": 290,
+      "vote_fraction": 0.9115646258503401,
+      "contact_votes": 147
+    },
+    {
+      "body_id": 36359,
+      "column": 61,
+      "vote_fraction": 0.9130434782608695,
+      "contact_votes": 138
+    },
+    {
+      "body_id": 37054,
+      "column": 537,
+      "vote_fraction": 0.9259259259259259,
+      "contact_votes": 189
+    },
+    {
+      "body_id": 37564,
+      "column": 737,
+      "vote_fraction": 0.9296875,
+      "contact_votes": 128
+    },
+    {
+      "body_id": 37812,
+      "column": 323,
+      "vote_fraction": 0.9652777777777778,
+      "contact_votes": 144
+    },
+    {
+      "body_id": 40787,
+      "column": 47,
+      "vote_fraction": 0.9487179487179487,
+      "contact_votes": 117
+    },
+    {
+      "body_id": 42342,
+      "column": 439,
+      "vote_fraction": 0.9574468085106383,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 43680,
+      "column": 416,
+      "vote_fraction": 0.9162303664921466,
+      "contact_votes": 191
+    },
+    {
+      "body_id": 44241,
+      "column": 82,
+      "vote_fraction": 0.9626865671641791,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 45521,
+      "column": 534,
+      "vote_fraction": 0.924812030075188,
+      "contact_votes": 133
+    },
+    {
+      "body_id": 46474,
+      "column": 65,
+      "vote_fraction": 0.9811320754716981,
+      "contact_votes": 106
+    },
+    {
+      "body_id": 48029,
+      "column": 198,
+      "vote_fraction": 0.9784172661870504,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 49193,
+      "column": 384,
+      "vote_fraction": 1.0,
+      "contact_votes": 178
+    },
+    {
+      "body_id": 49197,
+      "column": 366,
+      "vote_fraction": 0.9328358208955224,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 50496,
+      "column": 234,
+      "vote_fraction": 0.9369369369369369,
+      "contact_votes": 111
+    },
+    {
+      "body_id": 53413,
+      "column": 97,
+      "vote_fraction": 0.967741935483871,
+      "contact_votes": 124
+    },
+    {
+      "body_id": 53625,
+      "column": 203,
+      "vote_fraction": 0.9253731343283582,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 54044,
+      "column": 475,
+      "vote_fraction": 0.9425287356321839,
+      "contact_votes": 174
+    },
+    {
+      "body_id": 62273,
+      "column": 593,
+      "vote_fraction": 0.9057971014492754,
+      "contact_votes": 138
+    },
+    {
+      "body_id": 66993,
+      "column": 627,
+      "vote_fraction": 0.9411764705882353,
+      "contact_votes": 136
+    },
+    {
+      "body_id": 71707,
+      "column": 805,
+      "vote_fraction": 0.9545454545454546,
+      "contact_votes": 110
+    },
+    {
+      "body_id": 72365,
+      "column": 763,
+      "vote_fraction": 0.9923664122137404,
+      "contact_votes": 131
+    },
+    {
+      "body_id": 72969,
+      "column": 786,
+      "vote_fraction": 0.95,
+      "contact_votes": 100
+    },
+    {
+      "body_id": 73202,
+      "column": 620,
+      "vote_fraction": 0.8947368421052632,
+      "contact_votes": 171
+    },
+    {
+      "body_id": 74858,
+      "column": 813,
+      "vote_fraction": 0.9424460431654677,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 75101,
+      "column": 199,
+      "vote_fraction": 0.9659863945578231,
+      "contact_votes": 147
+    },
+    {
+      "body_id": 80260,
+      "column": 397,
+      "vote_fraction": 0.9122807017543859,
+      "contact_votes": 114
+    },
+    {
+      "body_id": 82774,
+      "column": 814,
+      "vote_fraction": 0.925,
+      "contact_votes": 120
+    },
+    {
+      "body_id": 83294,
+      "column": 14,
+      "vote_fraction": 0.9278350515463918,
+      "contact_votes": 97
+    },
+    {
+      "body_id": 84312,
+      "column": 648,
+      "vote_fraction": 0.9305555555555556,
+      "contact_votes": 144
+    },
+    {
+      "body_id": 84561,
+      "column": 650,
+      "vote_fraction": 0.935251798561151,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 84749,
+      "column": 765,
+      "vote_fraction": 0.9,
+      "contact_votes": 110
+    },
+    {
+      "body_id": 86147,
+      "column": 502,
+      "vote_fraction": 0.8963730569948186,
+      "contact_votes": 193
+    },
+    {
+      "body_id": 86155,
+      "column": 445,
+      "vote_fraction": 0.9876543209876543,
+      "contact_votes": 162
+    },
+    {
+      "body_id": 86378,
+      "column": 533,
+      "vote_fraction": 0.9652777777777778,
+      "contact_votes": 144
+    },
+    {
+      "body_id": 88263,
+      "column": 333,
+      "vote_fraction": 0.9292035398230089,
+      "contact_votes": 113
+    },
+    {
+      "body_id": 88668,
+      "column": 739,
+      "vote_fraction": 0.9477611940298507,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 88757,
+      "column": 121,
+      "vote_fraction": 0.9763779527559056,
+      "contact_votes": 127
+    },
+    {
+      "body_id": 89802,
+      "column": 592,
+      "vote_fraction": 0.9044943820224719,
+      "contact_votes": 178
+    },
+    {
+      "body_id": 90198,
+      "column": 51,
+      "vote_fraction": 0.9642857142857143,
+      "contact_votes": 84
+    },
+    {
+      "body_id": 96772,
+      "column": 202,
+      "vote_fraction": 0.9929577464788732,
+      "contact_votes": 142
+    },
+    {
+      "body_id": 98801,
+      "column": 36,
+      "vote_fraction": 1.0,
+      "contact_votes": 9
+    },
+    {
+      "body_id": 99664,
+      "column": 93,
+      "vote_fraction": 0.9699248120300752,
+      "contact_votes": 133
+    },
+    {
+      "body_id": 99733,
+      "column": 706,
+      "vote_fraction": 0.8527131782945736,
+      "contact_votes": 129
+    },
+    {
+      "body_id": 101433,
+      "column": 364,
+      "vote_fraction": 0.9104477611940298,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 102056,
+      "column": 409,
+      "vote_fraction": 0.9726027397260274,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 102163,
+      "column": 72,
+      "vote_fraction": 0.84375,
+      "contact_votes": 96
+    },
+    {
+      "body_id": 102757,
+      "column": 624,
+      "vote_fraction": 0.9912280701754386,
+      "contact_votes": 114
+    },
+    {
+      "body_id": 102951,
+      "column": 393,
+      "vote_fraction": 0.9133858267716536,
+      "contact_votes": 127
+    },
+    {
+      "body_id": 104690,
+      "column": 703,
+      "vote_fraction": 0.9052631578947369,
+      "contact_votes": 95
+    },
+    {
+      "body_id": 104809,
+      "column": 87,
+      "vote_fraction": 0.9375,
+      "contact_votes": 128
+    },
+    {
+      "body_id": 104992,
+      "column": 575,
+      "vote_fraction": 0.956140350877193,
+      "contact_votes": 114
+    },
+    {
+      "body_id": 106005,
+      "column": 27,
+      "vote_fraction": 0.9270833333333334,
+      "contact_votes": 96
+    },
+    {
+      "body_id": 111678,
+      "column": 171,
+      "vote_fraction": 0.9714285714285714,
+      "contact_votes": 140
+    },
+    {
+      "body_id": 112229,
+      "column": 423,
+      "vote_fraction": 0.8787878787878788,
+      "contact_votes": 132
+    },
+    {
+      "body_id": 113245,
+      "column": 223,
+      "vote_fraction": 0.9226190476190477,
+      "contact_votes": 168
+    },
+    {
+      "body_id": 113854,
+      "column": 52,
+      "vote_fraction": 1.0,
+      "contact_votes": 82
+    },
+    {
+      "body_id": 114312,
+      "column": 731,
+      "vote_fraction": 0.9914529914529915,
+      "contact_votes": 117
+    },
+    {
+      "body_id": 114323,
+      "column": 32,
+      "vote_fraction": 0.9191919191919192,
+      "contact_votes": 99
+    },
+    {
+      "body_id": 114332,
+      "column": 252,
+      "vote_fraction": 0.9375,
+      "contact_votes": 160
+    },
+    {
+      "body_id": 115756,
+      "column": 253,
+      "vote_fraction": 0.9556962025316456,
+      "contact_votes": 158
+    },
+    {
+      "body_id": 116340,
+      "column": 29,
+      "vote_fraction": 0.9603960396039604,
+      "contact_votes": 101
+    },
+    {
+      "body_id": 116905,
+      "column": 231,
+      "vote_fraction": 0.9635036496350365,
+      "contact_votes": 137
+    },
+    {
+      "body_id": 117461,
+      "column": 53,
+      "vote_fraction": 0.8412698412698413,
+      "contact_votes": 63
+    },
+    {
+      "body_id": 119062,
+      "column": 515,
+      "vote_fraction": 0.920863309352518,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 119258,
+      "column": 388,
+      "vote_fraction": 0.953757225433526,
+      "contact_votes": 173
+    },
+    {
+      "body_id": 119482,
+      "column": 347,
+      "vote_fraction": 0.9052631578947369,
+      "contact_votes": 190
+    },
+    {
+      "body_id": 119892,
+      "column": 187,
+      "vote_fraction": 0.916030534351145,
+      "contact_votes": 131
+    },
+    {
+      "body_id": 119970,
+      "column": 457,
+      "vote_fraction": 0.9307692307692308,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 120523,
+      "column": 386,
+      "vote_fraction": 0.9398496240601504,
+      "contact_votes": 133
+    },
+    {
+      "body_id": 120559,
+      "column": 25,
+      "vote_fraction": 0.8666666666666667,
+      "contact_votes": 120
+    },
+    {
+      "body_id": 121747,
+      "column": 547,
+      "vote_fraction": 0.9247311827956989,
+      "contact_votes": 93
+    },
+    {
+      "body_id": 122802,
+      "column": 39,
+      "vote_fraction": 0.9153846153846154,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 124208,
+      "column": 281,
+      "vote_fraction": 0.9393939393939394,
+      "contact_votes": 165
+    },
+    {
+      "body_id": 125174,
+      "column": 425,
+      "vote_fraction": 0.9836065573770492,
+      "contact_votes": 122
+    },
+    {
+      "body_id": 126414,
+      "column": 62,
+      "vote_fraction": 0.9770992366412213,
+      "contact_votes": 131
+    },
+    {
+      "body_id": 126624,
+      "column": 219,
+      "vote_fraction": 0.9308176100628931,
+      "contact_votes": 159
+    },
+    {
+      "body_id": 127451,
+      "column": 139,
+      "vote_fraction": 0.9727272727272728,
+      "contact_votes": 110
+    },
+    {
+      "body_id": 128062,
+      "column": 192,
+      "vote_fraction": 0.9428571428571428,
+      "contact_votes": 140
+    },
+    {
+      "body_id": 128261,
+      "column": 351,
+      "vote_fraction": 0.9556962025316456,
+      "contact_votes": 158
+    },
+    {
+      "body_id": 128615,
+      "column": 294,
+      "vote_fraction": 0.9269662921348315,
+      "contact_votes": 178
+    },
+    {
+      "body_id": 129134,
+      "column": 190,
+      "vote_fraction": 0.961038961038961,
+      "contact_votes": 154
+    },
+    {
+      "body_id": 129747,
+      "column": 518,
+      "vote_fraction": 0.9624060150375939,
+      "contact_votes": 133
+    },
+    {
+      "body_id": 130475,
+      "column": 59,
+      "vote_fraction": 0.9478260869565217,
+      "contact_votes": 115
+    },
+    {
+      "body_id": 130699,
+      "column": 161,
+      "vote_fraction": 0.9291338582677166,
+      "contact_votes": 127
+    },
+    {
+      "body_id": 131431,
+      "column": 453,
+      "vote_fraction": 0.9866666666666667,
+      "contact_votes": 150
+    },
+    {
+      "body_id": 132783,
+      "column": 343,
+      "vote_fraction": 0.9281045751633987,
+      "contact_votes": 153
+    },
+    {
+      "body_id": 132876,
+      "column": 15,
+      "vote_fraction": 0.9130434782608695,
+      "contact_votes": 69
+    },
+    {
+      "body_id": 134384,
+      "column": 89,
+      "vote_fraction": 0.9136690647482014,
+      "contact_votes": 139
+    },
+    {
+      "body_id": 135419,
+      "column": 421,
+      "vote_fraction": 0.954248366013072,
+      "contact_votes": 153
+    },
+    {
+      "body_id": 136036,
+      "column": 66,
+      "vote_fraction": 0.883495145631068,
+      "contact_votes": 103
+    },
+    {
+      "body_id": 136138,
+      "column": 157,
+      "vote_fraction": 0.9420289855072463,
+      "contact_votes": 138
+    },
+    {
+      "body_id": 140092,
+      "column": 312,
+      "vote_fraction": 0.9532710280373832,
+      "contact_votes": 107
+    },
+    {
+      "body_id": 140476,
+      "column": 23,
+      "vote_fraction": 0.8875,
+      "contact_votes": 80
+    },
+    {
+      "body_id": 141439,
+      "column": 376,
+      "vote_fraction": 0.9473684210526315,
+      "contact_votes": 171
+    },
+    {
+      "body_id": 142318,
+      "column": 156,
+      "vote_fraction": 0.8880597014925373,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 143357,
+      "column": 410,
+      "vote_fraction": 0.9517241379310345,
+      "contact_votes": 145
+    },
+    {
+      "body_id": 145159,
+      "column": 784,
+      "vote_fraction": 0.9457364341085271,
+      "contact_votes": 129
+    },
+    {
+      "body_id": 147620,
+      "column": 185,
+      "vote_fraction": 0.9328358208955224,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 148796,
+      "column": 313,
+      "vote_fraction": 0.9302325581395349,
+      "contact_votes": 172
+    },
+    {
+      "body_id": 150575,
+      "column": 112,
+      "vote_fraction": 0.8029197080291971,
+      "contact_votes": 137
+    },
+    {
+      "body_id": 158985,
+      "column": 318,
+      "vote_fraction": 0.9753086419753086,
+      "contact_votes": 162
+    },
+    {
+      "body_id": 163034,
+      "column": 228,
+      "vote_fraction": 0.9794520547945206,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 164343,
+      "column": 374,
+      "vote_fraction": 0.9435483870967742,
+      "contact_votes": 124
+    },
+    {
+      "body_id": 168163,
+      "column": 321,
+      "vote_fraction": 0.9747899159663865,
+      "contact_votes": 119
+    },
+    {
+      "body_id": 169220,
+      "column": 229,
+      "vote_fraction": 0.9124087591240876,
+      "contact_votes": 137
+    },
+    {
+      "body_id": 170949,
+      "column": 341,
+      "vote_fraction": 0.9380530973451328,
+      "contact_votes": 113
+    },
+    {
+      "body_id": 184209,
+      "column": 324,
+      "vote_fraction": 0.9209039548022598,
+      "contact_votes": 177
+    },
+    {
+      "body_id": 199558,
+      "column": 193,
+      "vote_fraction": 0.9051724137931034,
+      "contact_votes": 116
+    },
+    {
+      "body_id": 200798,
+      "column": 283,
+      "vote_fraction": 0.958041958041958,
+      "contact_votes": 143
+    },
+    {
+      "body_id": 231094,
+      "column": 535,
+      "vote_fraction": 0.9423076923076923,
+      "contact_votes": 156
+    },
+    {
+      "body_id": 246622,
+      "column": 277,
+      "vote_fraction": 0.883495145631068,
+      "contact_votes": 103
+    },
+    {
+      "body_id": 255794,
+      "column": 498,
+      "vote_fraction": 0.8604651162790697,
+      "contact_votes": 172
+    },
+    {
+      "body_id": 267764,
+      "column": 327,
+      "vote_fraction": 0.9431818181818182,
+      "contact_votes": 176
+    },
+    {
+      "body_id": 277462,
+      "column": 308,
+      "vote_fraction": 0.8067226890756303,
+      "contact_votes": 119
+    },
+    {
+      "body_id": 301257,
+      "column": 216,
+      "vote_fraction": 0.9130434782608695,
+      "contact_votes": 115
+    },
+    {
+      "body_id": 335591,
+      "column": 651,
+      "vote_fraction": 0.9025974025974026,
+      "contact_votes": 154
+    },
+    {
+      "body_id": 339260,
+      "column": 434,
+      "vote_fraction": 0.8214285714285714,
+      "contact_votes": 84
+    },
+    {
+      "body_id": 340937,
+      "column": 340,
+      "vote_fraction": 0.9148936170212766,
+      "contact_votes": 94
+    },
+    {
+      "body_id": 389263,
+      "column": 344,
+      "vote_fraction": 0.8959537572254336,
+      "contact_votes": 173
+    },
+    {
+      "body_id": 394886,
+      "column": 501,
+      "vote_fraction": 0.8924050632911392,
+      "contact_votes": 158
+    },
+    {
+      "body_id": 405975,
+      "column": 373,
+      "vote_fraction": 0.8632478632478633,
+      "contact_votes": 117
+    },
+    {
+      "body_id": 416075,
+      "column": 404,
+      "vote_fraction": 0.9841269841269841,
+      "contact_votes": 126
+    },
+    {
+      "body_id": 425774,
+      "column": 375,
+      "vote_fraction": 0.89937106918239,
+      "contact_votes": 159
+    },
+    {
+      "body_id": 433423,
+      "column": 559,
+      "vote_fraction": 0.9122807017543859,
+      "contact_votes": 114
+    },
+    {
+      "body_id": 459687,
+      "column": 435,
+      "vote_fraction": 0.8333333333333334,
+      "contact_votes": 102
+    },
+    {
+      "body_id": 470219,
+      "column": 529,
+      "vote_fraction": 0.8529411764705882,
+      "contact_votes": 170
+    },
+    {
+      "body_id": 483867,
+      "column": 783,
+      "vote_fraction": 0.8813559322033898,
+      "contact_votes": 118
+    },
+    {
+      "body_id": 512341,
+      "column": 394,
+      "vote_fraction": 0.9652173913043478,
+      "contact_votes": 115
+    },
+    {
+      "body_id": 512992,
+      "column": 607,
+      "vote_fraction": 0.9612403100775194,
+      "contact_votes": 129
+    },
+    {
+      "body_id": 512993,
+      "column": 578,
+      "vote_fraction": 0.9489795918367347,
+      "contact_votes": 98
+    },
+    {
+      "body_id": 514058,
+      "column": 387,
+      "vote_fraction": 0.9705882352941176,
+      "contact_votes": 170
+    },
+    {
+      "body_id": 514651,
+      "column": 356,
+      "vote_fraction": 0.9076923076923077,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 514730,
+      "column": 485,
+      "vote_fraction": 0.9,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 514886,
+      "column": 415,
+      "vote_fraction": 0.9448818897637795,
+      "contact_votes": 127
+    },
+    {
+      "body_id": 515630,
+      "column": 596,
+      "vote_fraction": 0.9150943396226415,
+      "contact_votes": 106
+    },
+    {
+      "body_id": 516115,
+      "column": 541,
+      "vote_fraction": 0.903448275862069,
+      "contact_votes": 145
+    },
+    {
+      "body_id": 516805,
+      "column": 352,
+      "vote_fraction": 0.9741935483870968,
+      "contact_votes": 155
+    },
+    {
+      "body_id": 516965,
+      "column": 84,
+      "vote_fraction": 0.8707482993197279,
+      "contact_votes": 147
+    },
+    {
+      "body_id": 517661,
+      "column": 211,
+      "vote_fraction": 0.8877551020408163,
+      "contact_votes": 98
+    },
+    {
+      "body_id": 517897,
+      "column": 285,
+      "vote_fraction": 0.9349112426035503,
+      "contact_votes": 169
+    },
+    {
+      "body_id": 518534,
+      "column": 110,
+      "vote_fraction": 0.9455782312925171,
+      "contact_votes": 147
+    },
+    {
+      "body_id": 518755,
+      "column": 358,
+      "vote_fraction": 0.9044943820224719,
+      "contact_votes": 178
+    },
+    {
+      "body_id": 518800,
+      "column": 507,
+      "vote_fraction": 0.9833333333333333,
+      "contact_votes": 120
+    },
+    {
+      "body_id": 518856,
+      "column": 316,
+      "vote_fraction": 0.9423076923076923,
+      "contact_votes": 156
+    },
+    {
+      "body_id": 519086,
+      "column": 282,
+      "vote_fraction": 0.9319727891156463,
+      "contact_votes": 147
+    },
+    {
+      "body_id": 519485,
+      "column": 13,
+      "vote_fraction": 0.8842105263157894,
+      "contact_votes": 95
+    },
+    {
+      "body_id": 520459,
+      "column": 31,
+      "vote_fraction": 0.9425287356321839,
+      "contact_votes": 87
+    },
+    {
+      "body_id": 520594,
+      "column": 73,
+      "vote_fraction": 0.9304347826086956,
+      "contact_votes": 115
+    },
+    {
+      "body_id": 520715,
+      "column": 95,
+      "vote_fraction": 0.928,
+      "contact_votes": 125
+    },
+    {
+      "body_id": 524315,
+      "column": 568,
+      "vote_fraction": 0.9038461538461539,
+      "contact_votes": 156
+    },
+    {
+      "body_id": 526337,
+      "column": 441,
+      "vote_fraction": 0.8727272727272727,
+      "contact_votes": 165
+    },
+    {
+      "body_id": 526868,
+      "column": 710,
+      "vote_fraction": 0.9298245614035088,
+      "contact_votes": 114
+    },
+    {
+      "body_id": 527658,
+      "column": 574,
+      "vote_fraction": 0.9574468085106383,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 529081,
+      "column": 566,
+      "vote_fraction": 1.0,
+      "contact_votes": 104
+    },
+    {
+      "body_id": 529852,
+      "column": 194,
+      "vote_fraction": 0.9300699300699301,
+      "contact_votes": 143
+    },
+    {
+      "body_id": 530530,
+      "column": 359,
+      "vote_fraction": 0.9929078014184397,
+      "contact_votes": 141
+    },
+    {
+      "body_id": 531070,
+      "column": 564,
+      "vote_fraction": 0.9183673469387755,
+      "contact_votes": 147
+    },
+    {
+      "body_id": 531492,
+      "column": 30,
+      "vote_fraction": 0.8673469387755102,
+      "contact_votes": 98
+    },
+    {
+      "body_id": 531653,
+      "column": 284,
+      "vote_fraction": 0.8910891089108911,
+      "contact_votes": 202
+    },
+    {
+      "body_id": 531922,
+      "column": 536,
+      "vote_fraction": 0.9515151515151515,
+      "contact_votes": 165
+    },
+    {
+      "body_id": 532252,
+      "column": 481,
+      "vote_fraction": 0.9675324675324676,
+      "contact_votes": 154
+    },
+    {
+      "body_id": 532494,
+      "column": 382,
+      "vote_fraction": 0.9615384615384616,
+      "contact_votes": 182
+    },
+    {
+      "body_id": 532605,
+      "column": 145,
+      "vote_fraction": 0.9172413793103448,
+      "contact_votes": 145
+    },
+    {
+      "body_id": 532724,
+      "column": 738,
+      "vote_fraction": 0.9090909090909091,
+      "contact_votes": 132
+    },
+    {
+      "body_id": 533314,
+      "column": 385,
+      "vote_fraction": 0.9704142011834319,
+      "contact_votes": 169
+    },
+    {
+      "body_id": 533612,
+      "column": 391,
+      "vote_fraction": 0.9476744186046512,
+      "contact_votes": 172
+    },
+    {
+      "body_id": 533653,
+      "column": 200,
+      "vote_fraction": 0.8975903614457831,
+      "contact_votes": 166
+    },
+    {
+      "body_id": 533843,
+      "column": 259,
+      "vote_fraction": 0.9345238095238095,
+      "contact_votes": 168
+    },
+    {
+      "body_id": 534460,
+      "column": 288,
+      "vote_fraction": 0.9411764705882353,
+      "contact_votes": 153
+    },
+    {
+      "body_id": 535230,
+      "column": 38,
+      "vote_fraction": 0.9101123595505618,
+      "contact_votes": 89
+    },
+    {
+      "body_id": 536956,
+      "column": 68,
+      "vote_fraction": 0.9178082191780822,
+      "contact_votes": 146
+    },
+    {
+      "body_id": 537822,
+      "column": 789,
+      "vote_fraction": 0.9263157894736842,
+      "contact_votes": 95
+    },
+    {
+      "body_id": 539323,
+      "column": 422,
+      "vote_fraction": 0.8943089430894309,
+      "contact_votes": 123
+    },
+    {
+      "body_id": 540019,
+      "column": 761,
+      "vote_fraction": 0.9811320754716981,
+      "contact_votes": 106
+    },
+    {
+      "body_id": 542375,
+      "column": 329,
+      "vote_fraction": 0.9583333333333334,
+      "contact_votes": 144
+    },
+    {
+      "body_id": 542430,
+      "column": 420,
+      "vote_fraction": 0.9341317365269461,
+      "contact_votes": 167
+    },
+    {
+      "body_id": 542662,
+      "column": 291,
+      "vote_fraction": 0.9763313609467456,
+      "contact_votes": 169
+    },
+    {
+      "body_id": 543102,
+      "column": 102,
+      "vote_fraction": 0.8468468468468469,
+      "contact_votes": 111
+    },
+    {
+      "body_id": 544963,
+      "column": 164,
+      "vote_fraction": 0.9370629370629371,
+      "contact_votes": 143
+    },
+    {
+      "body_id": 545552,
+      "column": 378,
+      "vote_fraction": 0.8916256157635468,
+      "contact_votes": 203
+    },
+    {
+      "body_id": 548288,
+      "column": 599,
+      "vote_fraction": 0.9435483870967742,
+      "contact_votes": 124
+    },
+    {
+      "body_id": 548542,
+      "column": 250,
+      "vote_fraction": 0.9594594594594594,
+      "contact_votes": 148
+    },
+    {
+      "body_id": 548720,
+      "column": 396,
+      "vote_fraction": 0.94,
+      "contact_votes": 100
+    },
+    {
+      "body_id": 548751,
+      "column": 254,
+      "vote_fraction": 0.95,
+      "contact_votes": 140
+    },
+    {
+      "body_id": 549279,
+      "column": 787,
+      "vote_fraction": 0.8648648648648649,
+      "contact_votes": 148
+    },
+    {
+      "body_id": 550303,
+      "column": 810,
+      "vote_fraction": 0.8333333333333334,
+      "contact_votes": 120
+    },
+    {
+      "body_id": 550599,
+      "column": 785,
+      "vote_fraction": 0.9523809523809523,
+      "contact_votes": 126
+    },
+    {
+      "body_id": 550981,
+      "column": 764,
+      "vote_fraction": 0.8888888888888888,
+      "contact_votes": 144
+    },
+    {
+      "body_id": 550999,
+      "column": 69,
+      "vote_fraction": 0.9180327868852459,
+      "contact_votes": 122
+    },
+    {
+      "body_id": 551129,
+      "column": 788,
+      "vote_fraction": 0.9606299212598425,
+      "contact_votes": 127
+    },
+    {
+      "body_id": 551147,
+      "column": 88,
+      "vote_fraction": 0.9384615384615385,
+      "contact_votes": 130
+    },
+    {
+      "body_id": 551812,
+      "column": 48,
+      "vote_fraction": 0.9797979797979798,
+      "contact_votes": 99
+    },
+    {
+      "body_id": 551868,
+      "column": 538,
+      "vote_fraction": 0.9166666666666666,
+      "contact_votes": 144
+    },
+    {
+      "body_id": 552442,
+      "column": 289,
+      "vote_fraction": 0.9340659340659341,
+      "contact_votes": 182
+    },
+    {
+      "body_id": 552688,
+      "column": 160,
+      "vote_fraction": 0.9253731343283582,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 553747,
+      "column": 733,
+      "vote_fraction": 0.941747572815534,
+      "contact_votes": 103
+    },
+    {
+      "body_id": 556827,
+      "column": 680,
+      "vote_fraction": 0.9344262295081968,
+      "contact_votes": 122
+    },
+    {
+      "body_id": 556830,
+      "column": 679,
+      "vote_fraction": 0.9529411764705882,
+      "contact_votes": 85
+    },
+    {
+      "body_id": 556896,
+      "column": 408,
+      "vote_fraction": 0.9006211180124224,
+      "contact_votes": 161
+    },
+    {
+      "body_id": 556923,
+      "column": 450,
+      "vote_fraction": 0.9328358208955224,
+      "contact_votes": 134
+    },
+    {
+      "body_id": 557184,
+      "column": 478,
+      "vote_fraction": 0.9444444444444444,
+      "contact_votes": 180
+    },
+    {
+      "body_id": 558541,
+      "column": 355,
+      "vote_fraction": 0.9748427672955975,
+      "contact_votes": 159
+    },
+    {
+      "body_id": 559157,
+      "column": 224,
+      "vote_fraction": 0.9518072289156626,
+      "contact_votes": 166
+    },
+    {
+      "body_id": 561317,
+      "column": 86,
+      "vote_fraction": 0.9166666666666666,
+      "contact_votes": 156
+    },
+    {
+      "body_id": 568435,
+      "column": 506,
+      "vote_fraction": 0.948905109489051,
+      "contact_votes": 137
+    },
+    {
+      "body_id": 583331,
+      "column": 708,
+      "vote_fraction": 0.8925619834710744,
+      "contact_votes": 121
+    },
+    {
+      "body_id": 584674,
+      "column": 424,
+      "vote_fraction": 0.8909090909090909,
+      "contact_votes": 110
+    },
+    {
+      "body_id": 901410,
+      "column": 280,
+      "vote_fraction": 0.9666666666666667,
+      "contact_votes": 180
+    },
+    {
+      "body_id": 902123,
+      "column": 413,
+      "vote_fraction": 0.9565217391304348,
+      "contact_votes": 161
+    },
+    {
+      "body_id": 902206,
+      "column": 757,
+      "vote_fraction": 0.8247422680412371,
+      "contact_votes": 97
+    },
+    {
+      "body_id": 926388,
+      "column": 308,
+      "vote_fraction": 0.9444444444444444,
+      "contact_votes": 18
+    },
+    {
+      "body_id": 275544626,
+      "column": 560,
+      "vote_fraction": 0.9357142857142857,
+      "contact_votes": 140
+    },
+    {
+      "body_id": 358266679,
+      "column": 405,
+      "vote_fraction": 0.9477124183006536,
+      "contact_votes": 153
+    },
+    {
+      "body_id": 515785115,
+      "column": 383,
+      "vote_fraction": 0.9090909090909091,
+      "contact_votes": 165
+    },
+    {
+      "body_id": 570538072,
+      "column": 756,
+      "vote_fraction": 0.8817204301075269,
+      "contact_votes": 93
+    },
+    {
+      "body_id": 576116304,
+      "column": 732,
+      "vote_fraction": 0.9722222222222222,
+      "contact_votes": 72
+    },
+    {
+      "body_id": 687921699,
+      "column": 677,
+      "vote_fraction": 0.9401709401709402,
+      "contact_votes": 117
+    },
+    {
+      "body_id": 843389664,
+      "column": 437,
+      "vote_fraction": 0.918918918918919,
+      "contact_votes": 185
+    },
+    {
+      "body_id": 905120662,
+      "column": 647,
+      "vote_fraction": 0.934640522875817,
+      "contact_votes": 153
+    }
+  ]
+}

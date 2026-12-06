@@ -1,0 +1,118 @@
+{
+  "counts": {
+    "neurons": 166700,
+    "compiled_neurons": 166700,
+    "edges_source": 25582938,
+    "declared_edges": -1,
+    "graph_npz_edges": 25582938,
+    "retina_compiled": -1,
+    "retina_declared": -1,
+    "match": true
+  },
+  "artifacts": {
+    "ptr_identical": true,
+    "compiled_edges": 25582938,
+    "npz_edges": 25582938,
+    "row_sets_identical_frac": 1.0
+  },
+  "threshold": {
+    "min_contacts": 5,
+    "contacts_ge_min": 6242118,
+    "net_threshold_edges": 6242118,
+    "net_nonzero_edges": 6197663,
+    "match": true
+  },
+  "signs": {
+    "inhibitory_neurons": 59649,
+    "excitatory_neurons": 104951,
+    "silent_neurons": 2100,
+    "weight_sign_agreement": 1.0,
+    "weight_nnz": 6197663
+  },
+  "weight_identity": {
+    "note": "weight == log1p(contacts) * sign(source), tested row by row",
+    "rows_tested": 200,
+    "rows_matching": 4,
+    "frac_matching": 0.02
+  },
+  "reach": {
+    "curve": [
+      {
+        "hop": 1,
+        "reached": 36431,
+        "frac": 0.21854229154169166,
+        "target_hit": 0.00076103500761035
+      },
+      {
+        "hop": 2,
+        "reached": 95866,
+        "frac": 0.5750809838032394,
+        "target_hit": 0.0243531202435312
+      },
+      {
+        "hop": 3,
+        "reached": 121454,
+        "frac": 0.7285782843431313,
+        "target_hit": 0.6095890410958904
+      },
+      {
+        "hop": 4,
+        "reached": 155121,
+        "frac": 0.9305398920215957,
+        "target_hit": 0.9961948249619482
+      },
+      {
+        "hop": 5,
+        "reached": 161367,
+        "frac": 0.9680083983203359,
+        "target_hit": 1.0
+      },
+      {
+        "hop": 6,
+        "reached": 161539,
+        "frac": 0.9690401919616077,
+        "target_hit": 1.0
+      },
+      {
+        "hop": 7,
+        "reached": 161552,
+        "frac": 0.9691181763647271,
+        "target_hit": 1.0
+      },
+      {
+        "hop": 8,
+        "reached": 161556,
+        "frac": 0.9691421715656868,
+        "target_hit": 1.0
+      },
+      {
+        "hop": 9,
+        "reached": 161556,
+        "frac": 0.9691421715656868,
+        "target_hit": 1.0
+      }
+    ],
+    "hops_to_first_dn": 1,
+    "frac_dn_reached": 1.0,
+    "frac_vnc_motor_reached": 0.9901129943502824,
+    "frac_all": 0.9691421715656868
+  },
+  "retina": {
+    "left_cols": 852,
+    "right_cols": 919,
+    "left_cells": 2524,
+    "right_cells": 2742,
+    "left_mean": 0.9978164434432983,
+    "right_mean": 0.4052102267742157,
+    "ratio": 2.4624660916981793
+  },
+  "depth": {
+    "descending_neuron": 0.00010661247506504878,
+    "vnc_motor": 1.7788956029107794e-05,
+    "_all": 0.009230291470885277,
+    "_named_cells": 0.00011651954264380038
+  },
+  "blind": {
+    "max_abs": 0.0
+  }
+}

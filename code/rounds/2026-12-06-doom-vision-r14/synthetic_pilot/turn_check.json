@@ -1,0 +1,61 @@
+{
+  "engine": "synthetic",
+  "direction_correct": 8,
+  "total": 8,
+  "rows": [
+    {
+      "target_bearing_deg": -40,
+      "first_turn_deg": -0.5869243294000626,
+      "correct": true
+    },
+    {
+      "target_bearing_deg": -30,
+      "first_turn_deg": -0.7132504507899284,
+      "correct": true
+    },
+    {
+      "target_bearing_deg": -20,
+      "first_turn_deg": -1.8120485544204712,
+      "correct": true
+    },
+    {
+      "target_bearing_deg": -12,
+      "first_turn_deg": -0.516655370593071,
+      "correct": true
+    },
+    {
+      "target_bearing_deg": 12,
+      "first_turn_deg": 0.6344284303486347,
+      "correct": true
+    },
+    {
+      "target_bearing_deg": 20,
+      "first_turn_deg": 0.6020361185073853,
+      "correct": true
+    },
+    {
+      "target_bearing_deg": 30,
+      "first_turn_deg": 0.6613226607441902,
+      "correct": true
+    },
+    {
+      "target_bearing_deg": 40,
+      "first_turn_deg": 0.5019969865679741,
+      "correct": true
+    }
+  ],
+  "colour_probe": {
+    "lamina_drive_max_diff": 1.1920928955078125e-07,
+    "r8_blue_drive_mean_diff": 2.2285714149475098,
+    "r8_green_drive_mean_diff": 1.200000524520874,
+    "dn_state_l2": 0.009633525274693966,
+    "vnc_state_l2": 0.00015971063112374395
+  },
+  "grayscale_probe": {
+    "lamina_drive_max_diff": 1.1920928955078125e-07,
+    "r8_blue_drive_mean_diff": 0.0,
+    "r8_green_drive_mean_diff": 0.0,
+    "dn_state_l2": 5.128609537052853e-09,
+    "vnc_state_l2": 1.231895002673511e-10
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "interface": "r15-proportional-mask-fov",
+  "engine": "offline_geometry_only",
+  "readout_sha256": "68f634c4903bdbe5aafdb62dfedc4c3efcb6cdfbd7a62edbfa14e58172851d46",
+  "graph_manifest_sha256": "6b77b2e91c4e01baafaea01793d1f22475773af4b479284ac3539bed41f6117e",
+  "training_steps": 0,
+  "results": {
+    "90": {
+      "covered": 1670,
+      "total": 1771,
+      "artificial_drive_before": 0.3882818818092346,
+      "masked_drive_max": 2.9802322387695312e-08,
+      "masked_white_black_drive_difference": 0.0,
+      "frozen_blank_action": [
+        -1.1604053185010343e-07,
+        -4.4044628566553e-07
+      ]
+    },
+    "120": {
+      "covered": 1759,
+      "total": 1771,
+      "artificial_drive_before": 0.38828182220458984,
+      "masked_drive_max": 2.9802322387695312e-08,
+      "masked_white_black_drive_difference": 0.0,
+      "frozen_blank_action": [
+        -1.2517325842509308e-07,
+        -4.7245018208741385e-07
+      ]
+    }
+  }
+}

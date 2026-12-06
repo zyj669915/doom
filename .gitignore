@@ -63,3 +63,6 @@ diagnostics/**/*.npz
 diagnostics/**/*.feather
 diagnostics/**/*.bin
 diagnostics/**/*.wad
+
+# 实验脚本的运行缓存（可重算，不入库）
+code/rounds/**/work*/
