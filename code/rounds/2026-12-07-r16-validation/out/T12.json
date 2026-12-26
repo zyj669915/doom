@@ -1,0 +1,89 @@
+{
+  "test_id": "T12",
+  "status": "PASS",
+  "expected": "7 项注入错误全部被对应测试判定为 FAIL（退出码非 0）",
+  "observed": {
+    "cases": [
+      {
+        "test": "t00_named_only.py",
+        "corrupt": "trained",
+        "description": "具名模式回退训练读出",
+        "exit_code": 1,
+        "reported_status": null,
+        "detected": true,
+        "reason": "poison-guard 拦截"
+      },
+      {
+        "test": "t01_identity.py",
+        "corrupt": "index",
+        "description": "互换两个具名细胞的 index",
+        "exit_code": 1,
+        "reported_status": "FAIL",
+        "detected": true,
+        "reason": "未通过项: all_id_match; 动作细胞数=10"
+      },
+      {
+        "test": "t02_matrix.py",
+        "corrupt": "sign",
+        "description": "翻转 0.1% 边的符号",
+        "exit_code": 1,
+        "reported_status": "FAIL",
+        "detected": true,
+        "reason": "缺边=0 多边=0 max_rel=1.959e-01 负对照检出=False"
+      },
+      {
+        "test": "t02_matrix.py",
+        "corrupt": "transpose",
+        "description": "W 转置（post/pre 颠倒）",
+        "exit_code": 1,
+        "reported_status": "FAIL",
+        "detected": true,
+        "reason": "缺边=5241418 多边=5241418 max_rel=2.000e+00 负对照检出=False"
+      },
+      {
+        "test": "t03_vision.py",
+        "corrupt": "lr",
+        "description": "左右眼列镜像",
+        "exit_code": 1,
+        "reported_status": "FAIL",
+        "detected": true,
+        "reason": "注入不一致或串线：max_inj_diff=3.53e+00 leak=3.53e+00"
+      },
+      {
+        "test": "t03_vision.py",
+        "corrupt": "truncate",
+        "description": "只保留前 10% 视野列",
+        "exit_code": 1,
+        "reported_status": "FAIL",
+        "detected": true,
+        "reason": "注入不一致或串线：max_inj_diff=3.53e+00 leak=2.72e-08"
+      },
+      {
+        "test": "t05_decoder.py",
+        "corrupt": "action",
+        "description": "解码时交换 L/R",
+        "exit_code": 1,
+        "reported_status": "FAIL",
+        "detected": true,
+        "reason": "9 条不符合"
+      }
+    ],
+    "blocked": [
+      {
+        "test": "t10_closedloop.py",
+        "corrupt": "frozen_feedback",
+        "description": "闭环反馈冻结（每步复用同一帧），本应使 natural_loop=False",
+        "detected": null,
+        "reason": "每轮需重启 Doom 约 6 分钟，未在本次自动执行；T10 已单独记录 frozen_input 组，可人工比对"
+      }
+    ],
+    "all_detected": true,
+    "n": 7,
+    "note": "每条注入错误都必须被对应测试判为 FAIL；否则验收器无效"
+  },
+  "n": 7,
+  "tolerance": "100% 检出，无漏检",
+  "run_id": "20261206T232327",
+  "reason": "检出 7/7；1 项（frozen_feedback）标 BLOCKED",
+  "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T12_negative_controls.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T12_summary.json"
+}

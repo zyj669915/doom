@@ -1,0 +1,79 @@
+{
+  "test_id": "T04",
+  "status": "PASS",
+  "expected": "玩具网络手算一致(1e-12)；真实网络 1/2/5/12/15 子步 rel<1e-3、无 NaN、饱和<5%；视觉刺激对 DN 产生远超数值噪声的可重复响应；切断 DN 入边使响应<5%",
+  "observed": {
+    "toy_ok": true,
+    "oracle": [
+      {
+        "step": 1,
+        "max_abs_all": 4.274033127416032e-08,
+        "max_abs_pick": 4.274033127416032e-08,
+        "rmse_pick": 1.1224160877705664e-08,
+        "rel": 5.708465673131109e-08
+      },
+      {
+        "step": 2,
+        "max_abs_all": 2.7541636438144224e-07,
+        "max_abs_pick": 5.34254140927004e-08,
+        "rmse_pick": 1.403020109713208e-08,
+        "rel": 5.702686807546868e-08
+      },
+      {
+        "step": 5,
+        "max_abs_all": 1.889988067160786e-07,
+        "max_abs_pick": 5.252964633403636e-08,
+        "rmse_pick": 1.3363488159224182e-08,
+        "rel": 5.25964998800098e-08
+      },
+      {
+        "step": 12,
+        "max_abs_all": 2.1369456615349947e-07,
+        "max_abs_pick": 5.2289719410014755e-08,
+        "rmse_pick": 1.3445724641436612e-08,
+        "rel": 5.230460333542311e-08
+      },
+      {
+        "step": 15,
+        "max_abs_all": 2.5556263794079825e-07,
+        "max_abs_pick": 5.228842226649694e-08,
+        "rmse_pick": 1.3440720546948707e-08,
+        "rel": 5.230330268300105e-08
+      }
+    ],
+    "finite": true,
+    "sat": 0.00017396520695860828,
+    "causal": {
+      "steps": 15,
+      "dn_delta_l2": 0.14332062120197972,
+      "dn_delta_max": 0.13342127869447634,
+      "named_delta": 0.0020101395471955243,
+      "motors_delta_l2": 0.0010850959149321293,
+      "whole_delta_l2": 63.35410448194898,
+      "latency_first_nonzero": 2,
+      "det_repeat_max_diff": 0.0,
+      "numerical_noise": 1e-15,
+      "snr": 143320621201979.72
+    },
+    "ablation": [
+      {
+        "condition": "normal",
+        "dn_l2": 0.14332062460445744
+      },
+      {
+        "condition": "ablate_all_DN_inputs",
+        "dn_l2": 0.0
+      },
+      {
+        "condition": "random_ablate_same_nnz",
+        "dn_l2": 0.09931405075394749
+      }
+    ],
+    "ablation_ok": true
+  },
+  "n": 5,
+  "tolerance": "rel<1e-3；SNR>100；消融<5%",
+  "run_id": "20261206T224232",
+  "reason": "",
+  "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T04_oracle_diff.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T04_states.npz;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\figures\\T04_response_traces.png;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T04_ablation.csv"
+}

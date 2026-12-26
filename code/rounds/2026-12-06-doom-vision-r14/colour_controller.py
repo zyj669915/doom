@@ -19,8 +19,12 @@ def linear_rgb(x):
     return np.where(x<=.04045,x/12.92,((x+.055)/1.055)**2.4)
 
 
+VISUAL_BASELINE=96/255
+NEURAL_SUBSTEPS=5
+
+
 class ColourConnectome(Connectome):
-    def __init__(self,root=DEFAULT_ROOT,readout='vnc',baseline=.5,colour=True):
+    def __init__(self,root=DEFAULT_ROOT,readout='vnc',baseline=VISUAL_BASELINE,colour=True):
         super().__init__(root,min_contacts=5,gain=.9,infer_all_lamina=True,readout=readout)
         a,m=read_graph(root);nt=np.asarray(m['strings']['type'])[a['neuron_type']]
         col=a['neuron_column'];self.colour=colour;self.baseline=np.float32(linear_rgb(baseline))

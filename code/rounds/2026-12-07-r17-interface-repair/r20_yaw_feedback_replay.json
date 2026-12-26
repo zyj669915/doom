@@ -1,0 +1,2933 @@
+{
+  "scope": "offline optical feedback, ideal yaw only, no engine action or translation",
+  "source_views_sha256": "3d4239dce3ac6f77ff44b82953b43fdd29213b44fbb5bb48bdd38b284fb5cc41",
+  "calibration_sha256": "70e1da80afd1e320632db75215937c075c81bdb8fca7833163cd87a618b3cb70",
+  "stimulus_speed_deg_s": 60,
+  "model_seconds_per_step": 0.05,
+  "trials": [
+    {
+      "arm": "r19",
+      "direction": -1,
+      "simulated_moving_yaw": -30.39954725081659,
+      "simulated_direction_correct": true,
+      "moving_saturated": 2,
+      "stationary_before_yaw": 0.0,
+      "late_tail_abs_yaw": 88.67718498652931,
+      "rows": [
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 2.0,
+          "view_shift": 2.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.45376682327633255,
+          "ideal_yaw_change": -6.8065023491449885,
+          "yaw_after": -6.8065023491449885
+        },
+        {
+          "world": -1.0,
+          "view_shift": 5.8065023491449885,
+          "yaw_before": -6.8065023491449885,
+          "turn_command": -0.22345440697782115,
+          "ideal_yaw_change": -3.3518161046673174,
+          "yaw_after": -10.158318453812306
+        },
+        {
+          "world": -4.0,
+          "view_shift": 6.158318453812306,
+          "yaw_before": -10.158318453812306,
+          "turn_command": 0.5442023723862064,
+          "ideal_yaw_change": 8.163035585793097,
+          "yaw_after": -1.9952828680192098
+        },
+        {
+          "world": -7.0,
+          "view_shift": -5.00471713198079,
+          "yaw_before": -1.9952828680192098,
+          "turn_command": -0.2610536965360769,
+          "ideal_yaw_change": -3.9158054480411537,
+          "yaw_after": -5.911088316060363
+        },
+        {
+          "world": -10.0,
+          "view_shift": -4.088911683939637,
+          "yaw_before": -5.911088316060363,
+          "turn_command": -0.7314633985336033,
+          "ideal_yaw_change": -10.971950978004049,
+          "yaw_after": -16.88303929406441
+        },
+        {
+          "world": -13.0,
+          "view_shift": 3.8830392940644103,
+          "yaw_before": -16.88303929406441,
+          "turn_command": 0.6969562398656012,
+          "ideal_yaw_change": 10.454343597984018,
+          "yaw_after": -6.428695696080393
+        },
+        {
+          "world": -16.0,
+          "view_shift": -9.571304303919607,
+          "yaw_before": -6.428695696080393,
+          "turn_command": 0.47630048839643785,
+          "ideal_yaw_change": 7.1445073259465675,
+          "yaw_after": 0.7158116298661747
+        },
+        {
+          "world": -19.0,
+          "view_shift": -19.715811629866174,
+          "yaw_before": 0.7158116298661747,
+          "turn_command": 0.8317552725163796,
+          "ideal_yaw_change": 12.476329087745693,
+          "yaw_after": 13.192140717611867
+        },
+        {
+          "world": -22.0,
+          "view_shift": -35.19214071761186,
+          "yaw_before": 13.192140717611867,
+          "turn_command": 1.0,
+          "ideal_yaw_change": 15.0,
+          "yaw_after": 28.192140717611867
+        },
+        {
+          "world": -25.0,
+          "view_shift": -53.19214071761186,
+          "yaw_before": 28.192140717611867,
+          "turn_command": 0.777038630633642,
+          "ideal_yaw_change": 11.65557945950463,
+          "yaw_after": 39.8477201771165
+        },
+        {
+          "world": -28.0,
+          "view_shift": -67.8477201771165,
+          "yaw_before": 39.8477201771165,
+          "turn_command": -0.04606128890310311,
+          "ideal_yaw_change": -0.6909193335465467,
+          "yaw_after": 39.156800843569954
+        },
+        {
+          "world": -31.0,
+          "view_shift": -70.15680084356995,
+          "yaw_before": 39.156800843569954,
+          "turn_command": -0.7919258652150869,
+          "ideal_yaw_change": -11.878887978226304,
+          "yaw_after": 27.27791286534365
+        },
+        {
+          "world": -34.0,
+          "view_shift": -61.27791286534365,
+          "yaw_before": 27.27791286534365,
+          "turn_command": 0.11771235435533427,
+          "ideal_yaw_change": 1.765685315330014,
+          "yaw_after": 29.043598180673666
+        },
+        {
+          "world": -37.0,
+          "view_shift": -66.04359818067367,
+          "yaw_before": 29.043598180673666,
+          "turn_command": -0.07215484026087961,
+          "ideal_yaw_change": -1.0823226039131941,
+          "yaw_after": 27.96127557676047
+        },
+        {
+          "world": -40.0,
+          "view_shift": -67.96127557676047,
+          "yaw_before": 27.96127557676047,
+          "turn_command": -0.8090079960321004,
+          "ideal_yaw_change": -12.135119940481506,
+          "yaw_after": 15.826155636278965
+        },
+        {
+          "world": -43.0,
+          "view_shift": -58.82615563627897,
+          "yaw_before": 15.826155636278965,
+          "turn_command": 0.3257012161975375,
+          "ideal_yaw_change": 4.885518242963062,
+          "yaw_after": 20.711673879242028
+        },
+        {
+          "world": -46.0,
+          "view_shift": -66.71167387924203,
+          "yaw_before": 20.711673879242028,
+          "turn_command": -0.015712190069524803,
+          "ideal_yaw_change": -0.23568285104287207,
+          "yaw_after": 20.475991028199157
+        },
+        {
+          "world": -49.0,
+          "view_shift": -69.47599102819916,
+          "yaw_before": 20.475991028199157,
+          "turn_command": -0.7468140898083266,
+          "ideal_yaw_change": -11.2022113471249,
+          "yaw_after": 9.273779681074258
+        },
+        {
+          "world": -52.0,
+          "view_shift": -61.27377968107426,
+          "yaw_before": 9.273779681074258,
+          "turn_command": 0.20978942305664094,
+          "ideal_yaw_change": 3.146841345849614,
+          "yaw_after": 12.420621026923872
+        },
+        {
+          "world": -55.0,
+          "view_shift": -67.42062102692387,
+          "yaw_before": 12.420621026923872,
+          "turn_command": 0.02484182788919169,
+          "ideal_yaw_change": 0.3726274183378753,
+          "yaw_after": 12.793248445261748
+        },
+        {
+          "world": -58.0,
+          "view_shift": -70.79324844526175,
+          "yaw_before": 12.793248445261748,
+          "turn_command": -0.574573968367795,
+          "ideal_yaw_change": -8.618609525516923,
+          "yaw_after": 4.174638919744824
+        },
+        {
+          "world": -61.0,
+          "view_shift": -65.17463891974482,
+          "yaw_before": 4.174638919744824,
+          "turn_command": 0.1303416114532428,
+          "ideal_yaw_change": 1.955124171798642,
+          "yaw_after": 6.129763091543467
+        },
+        {
+          "world": -64.0,
+          "view_shift": -70.12976309154347,
+          "yaw_before": 6.129763091543467,
+          "turn_command": 0.11132834672979296,
+          "ideal_yaw_change": 1.6699252009468943,
+          "yaw_after": 7.7996882924903606
+        },
+        {
+          "world": -67.0,
+          "view_shift": -74.79968829249036,
+          "yaw_before": 7.7996882924903606,
+          "turn_command": 0.2592707932661873,
+          "ideal_yaw_change": 3.8890618989928094,
+          "yaw_after": 11.68875019148317
+        },
+        {
+          "world": -70.0,
+          "view_shift": -81.68875019148317,
+          "yaw_before": 11.68875019148317,
+          "turn_command": -0.023932503805999206,
+          "ideal_yaw_change": -0.3589875570899881,
+          "yaw_after": 11.329762634393182
+        },
+        {
+          "world": -73.0,
+          "view_shift": -84.32976263439318,
+          "yaw_before": 11.329762634393182,
+          "turn_command": -1.0,
+          "ideal_yaw_change": -15.0,
+          "yaw_after": -3.670237365606818
+        },
+        {
+          "world": -76.0,
+          "view_shift": -72.32976263439318,
+          "yaw_before": -3.670237365606818,
+          "turn_command": -0.6417593435048723,
+          "ideal_yaw_change": -9.626390152573084,
+          "yaw_after": -13.296627518179902
+        },
+        {
+          "world": -79.0,
+          "view_shift": -65.7033724818201,
+          "yaw_before": -13.296627518179902,
+          "turn_command": -0.0995605214740752,
+          "ideal_yaw_change": -1.493407822111128,
+          "yaw_after": -14.79003534029103
+        },
+        {
+          "world": -82.0,
+          "view_shift": -67.20996465970897,
+          "yaw_before": -14.79003534029103,
+          "turn_command": -0.4102638341964516,
+          "ideal_yaw_change": -6.153957512946774,
+          "yaw_after": -20.943992853237805
+        },
+        {
+          "world": -85.0,
+          "view_shift": -64.0560071467622,
+          "yaw_before": -20.943992853237805,
+          "turn_command": -0.630370293171919,
+          "ideal_yaw_change": -9.455554397578783,
+          "yaw_after": -30.39954725081659
+        },
+        {
+          "world": -85.0,
+          "view_shift": -54.60045274918341,
+          "yaw_before": -30.39954725081659,
+          "turn_command": 0.29579603706028124,
+          "ideal_yaw_change": 4.4369405559042185,
+          "yaw_after": -25.96260669491237
+        },
+        {
+          "world": -85.0,
+          "view_shift": -59.03739330508763,
+          "yaw_before": -25.96260669491237,
+          "turn_command": -0.10627357562971097,
+          "ideal_yaw_change": -1.5941036344456645,
+          "yaw_after": -27.556710329358033
+        },
+        {
+          "world": -85.0,
+          "view_shift": -57.44328967064197,
+          "yaw_before": -27.556710329358033,
+          "turn_command": -1.0,
+          "ideal_yaw_change": -15.0,
+          "yaw_after": -42.55671032935803
+        },
+        {
+          "world": -85.0,
+          "view_shift": -42.44328967064197,
+          "yaw_before": -42.55671032935803,
+          "turn_command": -0.3287493824095284,
+          "ideal_yaw_change": -4.931240736142926,
+          "yaw_after": -47.48795106550096
+        },
+        {
+          "world": -85.0,
+          "view_shift": -37.51204893449904,
+          "yaw_before": -47.48795106550096,
+          "turn_command": 0.6226285715097641,
+          "ideal_yaw_change": 9.339428572646462,
+          "yaw_after": -38.1485224928545
+        },
+        {
+          "world": -85.0,
+          "view_shift": -46.8514775071455,
+          "yaw_before": -38.1485224928545,
+          "turn_command": 0.4181968127197303,
+          "ideal_yaw_change": 6.272952190795954,
+          "yaw_after": -31.87557030205854
+        },
+        {
+          "world": -85.0,
+          "view_shift": -53.12442969794146,
+          "yaw_before": -31.87557030205854,
+          "turn_command": -0.16279165068442503,
+          "ideal_yaw_change": -2.4418747602663755,
+          "yaw_after": -34.317445062324914
+        },
+        {
+          "world": -85.0,
+          "view_shift": -50.682554937675086,
+          "yaw_before": -34.317445062324914,
+          "turn_command": -1.0,
+          "ideal_yaw_change": -15.0,
+          "yaw_after": -49.317445062324914
+        },
+        {
+          "world": -85.0,
+          "view_shift": -35.682554937675086,
+          "yaw_before": -49.317445062324914,
+          "turn_command": -0.9358296661266048,
+          "ideal_yaw_change": -14.037444991899072,
+          "yaw_after": -63.354890054223986
+        },
+        {
+          "world": -85.0,
+          "view_shift": -21.645109945776014,
+          "yaw_before": -63.354890054223986,
+          "turn_command": 0.26529460118495757,
+          "ideal_yaw_change": 3.9794190177743634,
+          "yaw_after": -59.375471036449625
+        },
+        {
+          "world": -85.0,
+          "view_shift": -25.624528963550375,
+          "yaw_before": -59.375471036449625,
+          "turn_command": 0.3251956223975167,
+          "ideal_yaw_change": 4.877934335962751,
+          "yaw_after": -54.497536700486876
+        },
+        {
+          "world": -85.0,
+          "view_shift": -30.502463299513124,
+          "yaw_before": -54.497536700486876,
+          "turn_command": -0.7743637609199286,
+          "ideal_yaw_change": -11.61545641379893,
+          "yaw_after": -66.1129931142858
+        },
+        {
+          "world": -85.0,
+          "view_shift": -18.8870068857142,
+          "yaw_before": -66.1129931142858,
+          "turn_command": -0.23028621252657264,
+          "ideal_yaw_change": -3.4542931878985894,
+          "yaw_after": -69.56728630218439
+        },
+        {
+          "world": -85.0,
+          "view_shift": -15.432713697815615,
+          "yaw_before": -69.56728630218439,
+          "turn_command": 0.8452608201277477,
+          "ideal_yaw_change": 12.678912301916215,
+          "yaw_after": -56.88837400026817
+        },
+        {
+          "world": -85.0,
+          "view_shift": -28.111625999731828,
+          "yaw_before": -56.88837400026817,
+          "turn_command": 0.4806459644032449,
+          "ideal_yaw_change": 7.2096894660486734,
+          "yaw_after": -49.6786845342195
+        },
+        {
+          "world": -85.0,
+          "view_shift": -35.3213154657805,
+          "yaw_before": -49.6786845342195,
+          "turn_command": -0.7077238279351401,
+          "ideal_yaw_change": -10.615857419027101,
+          "yaw_after": -60.2945419532466
+        },
+        {
+          "world": -85.0,
+          "view_shift": -24.7054580467534,
+          "yaw_before": -60.2945419532466,
+          "turn_command": -0.02874301525331346,
+          "ideal_yaw_change": -0.4311452287997019,
+          "yaw_after": -60.7256871820463
+        },
+        {
+          "world": -85.0,
+          "view_shift": -24.2743128179537,
+          "yaw_before": -60.7256871820463,
+          "turn_command": 0.21853671232190866,
+          "ideal_yaw_change": 3.2780506848286297,
+          "yaw_after": -57.44763649721767
+        },
+        {
+          "world": -85.0,
+          "view_shift": -27.552363502782327,
+          "yaw_before": -57.44763649721767,
+          "turn_command": -0.6208044577891143,
+          "ideal_yaw_change": -9.312066866836714,
+          "yaw_after": -66.75970336405439
+        },
+        {
+          "world": -85.0,
+          "view_shift": -18.24029663594561,
+          "yaw_before": -66.75970336405439,
+          "turn_command": -0.3282661313148542,
+          "ideal_yaw_change": -4.923991969722813,
+          "yaw_after": -71.6836953337772
+        },
+        {
+          "world": -85.0,
+          "view_shift": -13.316304666222806,
+          "yaw_before": -71.6836953337772,
+          "turn_command": 0.6528525546254607,
+          "ideal_yaw_change": 9.79278831938191,
+          "yaw_after": -61.89090701439528
+        },
+        {
+          "world": -85.0,
+          "view_shift": -23.10909298560472,
+          "yaw_before": -61.89090701439528,
+          "turn_command": 0.6230432586419097,
+          "ideal_yaw_change": 9.345648879628644,
+          "yaw_after": -52.54525813476664
+        },
+        {
+          "world": -85.0,
+          "view_shift": -32.45474186523336,
+          "yaw_before": -52.54525813476664,
+          "turn_command": -0.33488701966589823,
+          "ideal_yaw_change": -5.023305294988473,
+          "yaw_after": -57.568563429755116
+        },
+        {
+          "world": -85.0,
+          "view_shift": -27.431436570244884,
+          "yaw_before": -57.568563429755116,
+          "turn_command": -0.7874738323504843,
+          "ideal_yaw_change": -11.812107485257265,
+          "yaw_after": -69.38067091501239
+        },
+        {
+          "world": -85.0,
+          "view_shift": -15.619329084987612,
+          "yaw_before": -69.38067091501239,
+          "turn_command": 0.010859824660351583,
+          "ideal_yaw_change": 0.16289736990527376,
+          "yaw_after": -69.21777354510711
+        },
+        {
+          "world": -85.0,
+          "view_shift": -15.782226454892893,
+          "yaw_before": -69.21777354510711,
+          "turn_command": 0.6247849943617789,
+          "ideal_yaw_change": 9.371774915426684,
+          "yaw_after": -59.84599862968042
+        },
+        {
+          "world": -85.0,
+          "view_shift": -25.154001370319577,
+          "yaw_before": -59.84599862968042,
+          "turn_command": 0.05292299626757385,
+          "ideal_yaw_change": 0.7938449440136077,
+          "yaw_after": -59.052153685666816
+        },
+        {
+          "world": -85.0,
+          "view_shift": -25.947846314333184,
+          "yaw_before": -59.052153685666816,
+          "turn_command": -1.0,
+          "ideal_yaw_change": -15.0,
+          "yaw_after": -74.05215368566681
+        },
+        {
+          "world": -85.0,
+          "view_shift": -10.94784631433319,
+          "yaw_before": -74.05215368566681,
+          "turn_command": -0.845379775299378,
+          "ideal_yaw_change": -12.68069662949067,
+          "yaw_after": -86.73285031515748
+        },
+        {
+          "world": -85.0,
+          "view_shift": 1.732850315157478,
+          "yaw_before": -86.73285031515748,
+          "turn_command": -0.16678937651105416,
+          "ideal_yaw_change": -2.5018406476658126,
+          "yaw_after": -89.2346909628233
+        },
+        {
+          "world": -85.0,
+          "view_shift": 4.234690962823294,
+          "yaw_before": -89.2346909628233,
+          "turn_command": -0.5732951831124732,
+          "ideal_yaw_change": -8.599427746687098,
+          "yaw_after": -97.83411870951039
+        },
+        {
+          "world": -85.0,
+          "view_shift": 12.834118709510392,
+          "yaw_before": -97.83411870951039,
+          "turn_command": -0.21513141461043936,
+          "ideal_yaw_change": -3.2269712191565905,
+          "yaw_after": -101.06108992866699
+        },
+        {
+          "world": -85.0,
+          "view_shift": 16.061089928666988,
+          "yaw_before": -101.06108992866699,
+          "turn_command": 0.9883012457935568,
+          "ideal_yaw_change": 14.824518686903353,
+          "yaw_after": -86.23657124176364
+        },
+        {
+          "world": -85.0,
+          "view_shift": 1.2365712417636416,
+          "yaw_before": -86.23657124176364,
+          "turn_command": 0.49267371237187263,
+          "ideal_yaw_change": 7.39010568557809,
+          "yaw_after": -78.84646555618555
+        },
+        {
+          "world": -85.0,
+          "view_shift": -6.153534443814451,
+          "yaw_before": -78.84646555618555,
+          "turn_command": -1.0,
+          "ideal_yaw_change": -15.0,
+          "yaw_after": -93.84646555618555
+        },
+        {
+          "world": -85.0,
+          "view_shift": 8.84646555618555,
+          "yaw_before": -93.84646555618555,
+          "turn_command": -0.046066778052774954,
+          "ideal_yaw_change": -0.6910016707916243,
+          "yaw_after": -94.53746722697717
+        },
+        {
+          "world": -85.0,
+          "view_shift": 9.53746722697717,
+          "yaw_before": -94.53746722697717,
+          "turn_command": 0.5942974366076874,
+          "ideal_yaw_change": 8.91446154911531,
+          "yaw_after": -85.62300567786185
+        },
+        {
+          "world": -85.0,
+          "view_shift": 0.6230056778618547,
+          "yaw_before": -85.62300567786185,
+          "turn_command": -1.0,
+          "ideal_yaw_change": -15.0,
+          "yaw_after": -100.62300567786185
+        },
+        {
+          "world": -85.0,
+          "view_shift": 15.623005677861855,
+          "yaw_before": -100.62300567786185,
+          "turn_command": -0.49024132997410935,
+          "ideal_yaw_change": -7.35361994961164,
+          "yaw_after": -107.9766256274735
+        },
+        {
+          "world": -85.0,
+          "view_shift": 22.976625627473496,
+          "yaw_before": -107.9766256274735,
+          "turn_command": 0.7519498467801791,
+          "ideal_yaw_change": 11.279247701702687,
+          "yaw_after": -96.69737792577081
+        },
+        {
+          "world": -85.0,
+          "view_shift": 11.697377925770809,
+          "yaw_before": -96.69737792577081,
+          "turn_command": 0.718349016651205,
+          "ideal_yaw_change": 10.775235249768075,
+          "yaw_after": -85.92214267600274
+        },
+        {
+          "world": -85.0,
+          "view_shift": 0.9221426760027356,
+          "yaw_before": -85.92214267600274,
+          "turn_command": -0.07472842776276974,
+          "ideal_yaw_change": -1.120926416441546,
+          "yaw_after": -87.04306909244428
+        },
+        {
+          "world": -85.0,
+          "view_shift": 2.0430690924442843,
+          "yaw_before": -87.04306909244428,
+          "turn_command": -1.0,
+          "ideal_yaw_change": -15.0,
+          "yaw_after": -102.04306909244428
+        },
+        {
+          "world": -85.0,
+          "view_shift": 17.043069092444284,
+          "yaw_before": -102.04306909244428,
+          "turn_command": -0.7732144458075898,
+          "ideal_yaw_change": -11.598216687113847,
+          "yaw_after": -113.64128577955813
+        },
+        {
+          "world": -85.0,
+          "view_shift": 28.64128577955813,
+          "yaw_before": -113.64128577955813,
+          "turn_command": 0.4629650507989721,
+          "ideal_yaw_change": 6.944475761984582,
+          "yaw_after": -106.69681001757355
+        }
+      ]
+    },
+    {
+      "arm": "r20",
+      "direction": -1,
+      "simulated_moving_yaw": -53.03532362301246,
+      "simulated_direction_correct": true,
+      "moving_saturated": 0,
+      "stationary_before_yaw": 0.0,
+      "late_tail_abs_yaw": 0.5994984517289978,
+      "rows": [
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 2.0,
+          "view_shift": 2.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.09820353468052827,
+          "ideal_yaw_change": -1.473053020207924,
+          "yaw_after": -1.473053020207924
+        },
+        {
+          "world": -1.0,
+          "view_shift": 0.47305302020792395,
+          "yaw_before": -1.473053020207924,
+          "turn_command": -0.23540147366006958,
+          "ideal_yaw_change": -3.5310221049010435,
+          "yaw_after": -5.004075125108967
+        },
+        {
+          "world": -4.0,
+          "view_shift": 1.004075125108967,
+          "yaw_before": -5.004075125108967,
+          "turn_command": -0.14334129002619875,
+          "ideal_yaw_change": -2.1501193503929814,
+          "yaw_after": -7.154194475501948
+        },
+        {
+          "world": -7.0,
+          "view_shift": 0.15419447550194842,
+          "yaw_before": -7.154194475501948,
+          "turn_command": -0.06651493225731545,
+          "ideal_yaw_change": -0.9977239838597317,
+          "yaw_after": -8.15191845936168
+        },
+        {
+          "world": -10.0,
+          "view_shift": -1.8480815406383204,
+          "yaw_before": -8.15191845936168,
+          "turn_command": -0.07729867955123512,
+          "ideal_yaw_change": -1.1594801932685268,
+          "yaw_after": -9.311398652630206
+        },
+        {
+          "world": -13.0,
+          "view_shift": -3.6886013473697936,
+          "yaw_before": -9.311398652630206,
+          "turn_command": -0.07506409764249194,
+          "ideal_yaw_change": -1.1259614646373792,
+          "yaw_after": -10.437360117267586
+        },
+        {
+          "world": -16.0,
+          "view_shift": -5.562639882732414,
+          "yaw_before": -10.437360117267586,
+          "turn_command": -0.1219611643529939,
+          "ideal_yaw_change": -1.8294174652949085,
+          "yaw_after": -12.266777582562494
+        },
+        {
+          "world": -19.0,
+          "view_shift": -6.733222417437506,
+          "yaw_before": -12.266777582562494,
+          "turn_command": -0.06847557644542775,
+          "ideal_yaw_change": -1.0271336466814163,
+          "yaw_after": -13.29391122924391
+        },
+        {
+          "world": -22.0,
+          "view_shift": -8.70608877075609,
+          "yaw_before": -13.29391122924391,
+          "turn_command": -0.010733729761566202,
+          "ideal_yaw_change": -0.16100594642349303,
+          "yaw_after": -13.454917175667404
+        },
+        {
+          "world": -25.0,
+          "view_shift": -11.545082824332596,
+          "yaw_before": -13.454917175667404,
+          "turn_command": -0.005973455586858358,
+          "ideal_yaw_change": -0.08960183380287537,
+          "yaw_after": -13.54451900947028
+        },
+        {
+          "world": -28.0,
+          "view_shift": -14.45548099052972,
+          "yaw_before": -13.54451900947028,
+          "turn_command": 0.02148225532420875,
+          "ideal_yaw_change": 0.3222338298631312,
+          "yaw_after": -13.222285179607148
+        },
+        {
+          "world": -31.0,
+          "view_shift": -17.777714820392852,
+          "yaw_before": -13.222285179607148,
+          "turn_command": -0.00023196057716552883,
+          "ideal_yaw_change": -0.0034794086574829325,
+          "yaw_after": -13.225764588264632
+        },
+        {
+          "world": -34.0,
+          "view_shift": -20.77423541173537,
+          "yaw_before": -13.225764588264632,
+          "turn_command": -0.14682692116478194,
+          "ideal_yaw_change": -2.202403817471729,
+          "yaw_after": -15.428168405736361
+        },
+        {
+          "world": -37.0,
+          "view_shift": -21.57183159426364,
+          "yaw_before": -15.428168405736361,
+          "turn_command": -0.27399967062026986,
+          "ideal_yaw_change": -4.1099950593040475,
+          "yaw_after": -19.53816346504041
+        },
+        {
+          "world": -40.0,
+          "view_shift": -20.46183653495959,
+          "yaw_before": -19.53816346504041,
+          "turn_command": -0.20787026479717488,
+          "ideal_yaw_change": -3.118053971957623,
+          "yaw_after": -22.65621743699803
+        },
+        {
+          "world": -43.0,
+          "view_shift": -20.34378256300197,
+          "yaw_before": -22.65621743699803,
+          "turn_command": -0.13572330009011258,
+          "ideal_yaw_change": -2.035849501351689,
+          "yaw_after": -24.69206693834972
+        },
+        {
+          "world": -46.0,
+          "view_shift": -21.30793306165028,
+          "yaw_before": -24.69206693834972,
+          "turn_command": -0.13452093513645477,
+          "ideal_yaw_change": -2.0178140270468217,
+          "yaw_after": -26.70988096539654
+        },
+        {
+          "world": -49.0,
+          "view_shift": -22.29011903460346,
+          "yaw_before": -26.70988096539654,
+          "turn_command": -0.13905293282904418,
+          "ideal_yaw_change": -2.0857939924356628,
+          "yaw_after": -28.7956749578322
+        },
+        {
+          "world": -52.0,
+          "view_shift": -23.2043250421678,
+          "yaw_before": -28.7956749578322,
+          "turn_command": -0.13693150685980784,
+          "ideal_yaw_change": -2.0539726028971175,
+          "yaw_after": -30.84964756072932
+        },
+        {
+          "world": -55.0,
+          "view_shift": -24.15035243927068,
+          "yaw_before": -30.84964756072932,
+          "turn_command": -0.1659398818567679,
+          "ideal_yaw_change": -2.4890982278515184,
+          "yaw_after": -33.33874578858084
+        },
+        {
+          "world": -58.0,
+          "view_shift": -24.661254211419163,
+          "yaw_before": -33.33874578858084,
+          "turn_command": -0.1869521513822787,
+          "ideal_yaw_change": -2.8042822707341806,
+          "yaw_after": -36.143028059315014
+        },
+        {
+          "world": -61.0,
+          "view_shift": -24.856971940684986,
+          "yaw_before": -36.143028059315014,
+          "turn_command": -0.15420959324353867,
+          "ideal_yaw_change": -2.31314389865308,
+          "yaw_after": -38.456171957968095
+        },
+        {
+          "world": -64.0,
+          "view_shift": -25.543828042031905,
+          "yaw_before": -38.456171957968095,
+          "turn_command": -0.11116773145435356,
+          "ideal_yaw_change": -1.6675159718153034,
+          "yaw_after": -40.1236879297834
+        },
+        {
+          "world": -67.0,
+          "view_shift": -26.8763120702166,
+          "yaw_before": -40.1236879297834,
+          "turn_command": -0.12486717258407509,
+          "ideal_yaw_change": -1.8730075887611264,
+          "yaw_after": -41.99669551854453
+        },
+        {
+          "world": -70.0,
+          "view_shift": -28.003304481455473,
+          "yaw_before": -41.99669551854453,
+          "turn_command": -0.14265266878443716,
+          "ideal_yaw_change": -2.1397900317665575,
+          "yaw_after": -44.136485550311086
+        },
+        {
+          "world": -73.0,
+          "view_shift": -28.863514449688914,
+          "yaw_before": -44.136485550311086,
+          "turn_command": -0.15665645627415029,
+          "ideal_yaw_change": -2.349846844112254,
+          "yaw_after": -46.48633239442334
+        },
+        {
+          "world": -76.0,
+          "view_shift": -29.513667605576657,
+          "yaw_before": -46.48633239442334,
+          "turn_command": -0.12792498632840846,
+          "ideal_yaw_change": -1.918874794926127,
+          "yaw_after": -48.40520718934947
+        },
+        {
+          "world": -79.0,
+          "view_shift": -30.59479281065053,
+          "yaw_before": -48.40520718934947,
+          "turn_command": -0.12148480195026781,
+          "ideal_yaw_change": -1.822272029254017,
+          "yaw_after": -50.227479218603484
+        },
+        {
+          "world": -82.0,
+          "view_shift": -31.772520781396516,
+          "yaw_before": -50.227479218603484,
+          "turn_command": -0.1333574073037196,
+          "ideal_yaw_change": -2.0003611095557936,
+          "yaw_after": -52.227840328159274
+        },
+        {
+          "world": -85.0,
+          "view_shift": -32.772159671840726,
+          "yaw_before": -52.227840328159274,
+          "turn_command": -0.053832219656878844,
+          "ideal_yaw_change": -0.8074832948531827,
+          "yaw_after": -53.03532362301246
+        },
+        {
+          "world": -85.0,
+          "view_shift": -31.96467637698754,
+          "yaw_before": -53.03532362301246,
+          "turn_command": 0.010207840048811473,
+          "ideal_yaw_change": 0.1531176007321721,
+          "yaw_after": -52.882206022280286
+        },
+        {
+          "world": -85.0,
+          "view_shift": -32.117793977719714,
+          "yaw_before": -52.882206022280286,
+          "turn_command": 0.011204491745611774,
+          "ideal_yaw_change": 0.1680673761841766,
+          "yaw_after": -52.71413864609611
+        },
+        {
+          "world": -85.0,
+          "view_shift": -32.28586135390389,
+          "yaw_before": -52.71413864609611,
+          "turn_command": 0.04001319399034549,
+          "ideal_yaw_change": 0.6001979098551823,
+          "yaw_after": -52.11394073624093
+        },
+        {
+          "world": -85.0,
+          "view_shift": -32.88605926375907,
+          "yaw_before": -52.11394073624093,
+          "turn_command": 0.0788907953928595,
+          "ideal_yaw_change": 1.1833619308928924,
+          "yaw_after": -50.930578805348034
+        },
+        {
+          "world": -85.0,
+          "view_shift": -34.069421194651966,
+          "yaw_before": -50.930578805348034,
+          "turn_command": 0.03531268980121061,
+          "ideal_yaw_change": 0.5296903470181592,
+          "yaw_after": -50.400888458329874
+        },
+        {
+          "world": -85.0,
+          "view_shift": -34.599111541670126,
+          "yaw_before": -50.400888458329874,
+          "turn_command": 0.011420159858088065,
+          "ideal_yaw_change": 0.17130239787132098,
+          "yaw_after": -50.22958606045855
+        },
+        {
+          "world": -85.0,
+          "view_shift": -34.77041393954145,
+          "yaw_before": -50.22958606045855,
+          "turn_command": 0.026210939869409717,
+          "ideal_yaw_change": 0.39316409804114577,
+          "yaw_after": -49.836421962417404
+        },
+        {
+          "world": -85.0,
+          "view_shift": -35.163578037582596,
+          "yaw_before": -49.836421962417404,
+          "turn_command": 0.036457462916215974,
+          "ideal_yaw_change": 0.5468619437432396,
+          "yaw_after": -49.289560018674166
+        },
+        {
+          "world": -85.0,
+          "view_shift": -35.710439981325834,
+          "yaw_before": -49.289560018674166,
+          "turn_command": 0.04560535316743768,
+          "ideal_yaw_change": 0.6840802975115653,
+          "yaw_after": -48.6054797211626
+        },
+        {
+          "world": -85.0,
+          "view_shift": -36.3945202788374,
+          "yaw_before": -48.6054797211626,
+          "turn_command": 0.02908997101740392,
+          "ideal_yaw_change": 0.43634956526105884,
+          "yaw_after": -48.16913015590154
+        },
+        {
+          "world": -85.0,
+          "view_shift": -36.83086984409846,
+          "yaw_before": -48.16913015590154,
+          "turn_command": 0.003411783973296392,
+          "ideal_yaw_change": 0.051176759599445884,
+          "yaw_after": -48.1179533963021
+        },
+        {
+          "world": -85.0,
+          "view_shift": -36.8820466036979,
+          "yaw_before": -48.1179533963021,
+          "turn_command": -0.002239432138714488,
+          "ideal_yaw_change": -0.03359148208071732,
+          "yaw_after": -48.151544878382815
+        },
+        {
+          "world": -85.0,
+          "view_shift": -36.848455121617185,
+          "yaw_before": -48.151544878382815,
+          "turn_command": 0.010542320226557454,
+          "ideal_yaw_change": 0.1581348033983618,
+          "yaw_after": -47.99341007498445
+        },
+        {
+          "world": -85.0,
+          "view_shift": -37.00658992501555,
+          "yaw_before": -47.99341007498445,
+          "turn_command": 0.016245121096839028,
+          "ideal_yaw_change": 0.2436768164525854,
+          "yaw_after": -47.74973325853187
+        },
+        {
+          "world": -85.0,
+          "view_shift": -37.25026674146813,
+          "yaw_before": -47.74973325853187,
+          "turn_command": 0.011378052731430534,
+          "ideal_yaw_change": 0.17067079097145801,
+          "yaw_after": -47.57906246756041
+        },
+        {
+          "world": -85.0,
+          "view_shift": -37.42093753243959,
+          "yaw_before": -47.57906246756041,
+          "turn_command": 0.0047674975263879375,
+          "ideal_yaw_change": 0.07151246289581906,
+          "yaw_after": -47.507550004664594
+        },
+        {
+          "world": -85.0,
+          "view_shift": -37.492449995335406,
+          "yaw_before": -47.507550004664594,
+          "turn_command": -0.0009967668247705232,
+          "ideal_yaw_change": -0.014951502371557849,
+          "yaw_after": -47.522501507036154
+        },
+        {
+          "world": -85.0,
+          "view_shift": -37.477498492963846,
+          "yaw_before": -47.522501507036154,
+          "turn_command": -0.0014925375749928309,
+          "ideal_yaw_change": -0.022388063624892464,
+          "yaw_after": -47.54488957066105
+        },
+        {
+          "world": -85.0,
+          "view_shift": -37.45511042933895,
+          "yaw_before": -47.54488957066105,
+          "turn_command": 0.002244497769404281,
+          "ideal_yaw_change": 0.033667466541064214,
+          "yaw_after": -47.51122210411999
+        },
+        {
+          "world": -85.0,
+          "view_shift": -37.48877789588001,
+          "yaw_before": -47.51122210411999,
+          "turn_command": 0.004735131711533431,
+          "ideal_yaw_change": 0.07102697567300147,
+          "yaw_after": -47.44019512844699
+        },
+        {
+          "world": -85.0,
+          "view_shift": -37.55980487155301,
+          "yaw_before": -47.44019512844699,
+          "turn_command": 0.004588105865948229,
+          "ideal_yaw_change": 0.06882158798922344,
+          "yaw_after": -47.37137354045776
+        },
+        {
+          "world": -85.0,
+          "view_shift": -37.62862645954224,
+          "yaw_before": -47.37137354045776,
+          "turn_command": 0.0042323381551275475,
+          "ideal_yaw_change": 0.06348507232691321,
+          "yaw_after": -47.30788846813085
+        },
+        {
+          "world": -85.0,
+          "view_shift": -37.69211153186915,
+          "yaw_before": -47.30788846813085,
+          "turn_command": 0.00988501007889092,
+          "ideal_yaw_change": 0.1482751511833638,
+          "yaw_after": -47.159613316947485
+        },
+        {
+          "world": -85.0,
+          "view_shift": -37.840386683052515,
+          "yaw_before": -47.159613316947485,
+          "turn_command": 0.014436223001091052,
+          "ideal_yaw_change": 0.2165433450163658,
+          "yaw_after": -46.943069971931116
+        },
+        {
+          "world": -85.0,
+          "view_shift": -38.056930028068884,
+          "yaw_before": -46.943069971931116,
+          "turn_command": 0.0052889845227330244,
+          "ideal_yaw_change": 0.07933476784099537,
+          "yaw_after": -46.86373520409012
+        },
+        {
+          "world": -85.0,
+          "view_shift": -38.13626479590988,
+          "yaw_before": -46.86373520409012,
+          "turn_command": 3.368978651206543e-05,
+          "ideal_yaw_change": 0.0005053467976809814,
+          "yaw_after": -46.86322985729244
+        },
+        {
+          "world": -85.0,
+          "view_shift": -38.13677014270756,
+          "yaw_before": -46.86322985729244,
+          "turn_command": 0.00988851219746898,
+          "ideal_yaw_change": 0.14832768296203472,
+          "yaw_after": -46.714902174330405
+        },
+        {
+          "world": -85.0,
+          "view_shift": -38.285097825669595,
+          "yaw_before": -46.714902174330405,
+          "turn_command": 0.018475107171287027,
+          "ideal_yaw_change": 0.2771266075693054,
+          "yaw_after": -46.4377755667611
+        },
+        {
+          "world": -85.0,
+          "view_shift": -38.5622244332389,
+          "yaw_before": -46.4377755667611,
+          "turn_command": 0.016159734209440165,
+          "ideal_yaw_change": 0.24239601314160247,
+          "yaw_after": -46.195379553619496
+        },
+        {
+          "world": -85.0,
+          "view_shift": -38.804620446380504,
+          "yaw_before": -46.195379553619496,
+          "turn_command": 0.010752533687218764,
+          "ideal_yaw_change": 0.16128800530828147,
+          "yaw_after": -46.03409154831122
+        },
+        {
+          "world": -85.0,
+          "view_shift": -38.96590845168878,
+          "yaw_before": -46.03409154831122,
+          "turn_command": 0.011487154588018186,
+          "ideal_yaw_change": 0.17230731882027278,
+          "yaw_after": -45.861784229490944
+        },
+        {
+          "world": -85.0,
+          "view_shift": -39.138215770509056,
+          "yaw_before": -45.861784229490944,
+          "turn_command": 0.019766634095625374,
+          "ideal_yaw_change": 0.2964995114343806,
+          "yaw_after": -45.56528471805656
+        },
+        {
+          "world": -85.0,
+          "view_shift": -39.43471528194344,
+          "yaw_before": -45.56528471805656,
+          "turn_command": 0.01563243046524472,
+          "ideal_yaw_change": 0.23448645697867082,
+          "yaw_after": -45.33079826107789
+        },
+        {
+          "world": -85.0,
+          "view_shift": -39.66920173892211,
+          "yaw_before": -45.33079826107789,
+          "turn_command": -0.001950670763466086,
+          "ideal_yaw_change": -0.02926006145199129,
+          "yaw_after": -45.36005832252988
+        },
+        {
+          "world": -85.0,
+          "view_shift": -39.63994167747012,
+          "yaw_before": -45.36005832252988,
+          "turn_command": -0.014539639485697593,
+          "ideal_yaw_change": -0.2180945922854639,
+          "yaw_after": -45.57815291481534
+        },
+        {
+          "world": -85.0,
+          "view_shift": -39.42184708518466,
+          "yaw_before": -45.57815291481534,
+          "turn_command": 0.01202590010270587,
+          "ideal_yaw_change": 0.18038850154058805,
+          "yaw_after": -45.39776441327475
+        },
+        {
+          "world": -85.0,
+          "view_shift": -39.60223558672525,
+          "yaw_before": -45.39776441327475,
+          "turn_command": 0.013275903896300153,
+          "ideal_yaw_change": 0.1991385584445023,
+          "yaw_after": -45.19862585483025
+        },
+        {
+          "world": -85.0,
+          "view_shift": -39.80137414516975,
+          "yaw_before": -45.19862585483025,
+          "turn_command": -0.0058801499377012035,
+          "ideal_yaw_change": -0.08820224906551805,
+          "yaw_after": -45.286828103895765
+        },
+        {
+          "world": -85.0,
+          "view_shift": -39.713171896104235,
+          "yaw_before": -45.286828103895765,
+          "turn_command": -0.00393519657778859,
+          "ideal_yaw_change": -0.059027948666828846,
+          "yaw_after": -45.345856052562596
+        },
+        {
+          "world": -85.0,
+          "view_shift": -39.654143947437404,
+          "yaw_before": -45.345856052562596,
+          "turn_command": 0.00047654437919513864,
+          "ideal_yaw_change": 0.00714816568792708,
+          "yaw_after": -45.338707886874666
+        },
+        {
+          "world": -85.0,
+          "view_shift": -39.661292113125334,
+          "yaw_before": -45.338707886874666,
+          "turn_command": 1.4870077186166565e-05,
+          "ideal_yaw_change": 0.00022305115779249848,
+          "yaw_after": -45.338484835716876
+        },
+        {
+          "world": -85.0,
+          "view_shift": -39.661515164283124,
+          "yaw_before": -45.338484835716876,
+          "turn_command": 0.0004911953418573332,
+          "ideal_yaw_change": 0.007367930127859998,
+          "yaw_after": -45.33111690558901
+        },
+        {
+          "world": -85.0,
+          "view_shift": -39.66888309441099,
+          "yaw_before": -45.33111690558901,
+          "turn_command": 0.00026990824167308374,
+          "ideal_yaw_change": 0.004048623625096256,
+          "yaw_after": -45.32706828196392
+        },
+        {
+          "world": -85.0,
+          "view_shift": -39.67293171803608,
+          "yaw_before": -45.32706828196392,
+          "turn_command": -0.00273330884813636,
+          "ideal_yaw_change": -0.040999632722045404,
+          "yaw_after": -45.368067914685966
+        },
+        {
+          "world": -85.0,
+          "view_shift": -39.631932085314034,
+          "yaw_before": -45.368067914685966,
+          "turn_command": -0.000863586046055958,
+          "ideal_yaw_change": -0.012953790690839372,
+          "yaw_after": -45.3810217053768
+        }
+      ]
+    },
+    {
+      "arm": "r19",
+      "direction": 1,
+      "simulated_moving_yaw": 65.9150339963181,
+      "simulated_direction_correct": true,
+      "moving_saturated": 3,
+      "stationary_before_yaw": 0.0,
+      "late_tail_abs_yaw": 70.9043854883686,
+      "rows": [
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 8.0,
+          "view_shift": 8.0,
+          "yaw_before": 0.0,
+          "turn_command": 0.42541078985732883,
+          "ideal_yaw_change": 6.381161847859932,
+          "yaw_after": 6.381161847859932
+        },
+        {
+          "world": 11.0,
+          "view_shift": 4.618838152140068,
+          "yaw_before": 6.381161847859932,
+          "turn_command": 0.18042486188347032,
+          "ideal_yaw_change": 2.7063729282520548,
+          "yaw_after": 9.087534776111987
+        },
+        {
+          "world": 14.0,
+          "view_shift": 4.912465223888013,
+          "yaw_before": 9.087534776111987,
+          "turn_command": -0.41905267711839894,
+          "ideal_yaw_change": -6.285790156775984,
+          "yaw_after": 2.801744619336003
+        },
+        {
+          "world": 17.0,
+          "view_shift": 14.198255380663998,
+          "yaw_before": 2.801744619336003,
+          "turn_command": 0.7241594317314451,
+          "ideal_yaw_change": 10.862391475971677,
+          "yaw_after": 13.66413609530768
+        },
+        {
+          "world": 20.0,
+          "view_shift": 6.335863904692321,
+          "yaw_before": 13.66413609530768,
+          "turn_command": 1.0,
+          "ideal_yaw_change": 15.0,
+          "yaw_after": 28.66413609530768
+        },
+        {
+          "world": 23.0,
+          "view_shift": -5.664136095307679,
+          "yaw_before": 28.66413609530768,
+          "turn_command": -0.26715148758521573,
+          "ideal_yaw_change": -4.007272313778236,
+          "yaw_after": 24.656863781529445
+        },
+        {
+          "world": 26.0,
+          "view_shift": 1.3431362184705549,
+          "yaw_before": 24.656863781529445,
+          "turn_command": -0.4265155868718602,
+          "ideal_yaw_change": -6.397733803077903,
+          "yaw_after": 18.25912997845154
+        },
+        {
+          "world": 29.0,
+          "view_shift": 10.74087002154846,
+          "yaw_before": 18.25912997845154,
+          "turn_command": 0.8210837048829135,
+          "ideal_yaw_change": 12.316255573243703,
+          "yaw_after": 30.57538555169524
+        },
+        {
+          "world": 32.0,
+          "view_shift": 1.4246144483047587,
+          "yaw_before": 30.57538555169524,
+          "turn_command": 0.4000230071520064,
+          "ideal_yaw_change": 6.000345107280096,
+          "yaw_after": 36.57573065897534
+        },
+        {
+          "world": 35.0,
+          "view_shift": -1.5757306589753384,
+          "yaw_before": 36.57573065897534,
+          "turn_command": -1.0,
+          "ideal_yaw_change": -15.0,
+          "yaw_after": 21.57573065897534
+        },
+        {
+          "world": 38.0,
+          "view_shift": 16.42426934102466,
+          "yaw_before": 21.57573065897534,
+          "turn_command": -0.27180377252358345,
+          "ideal_yaw_change": -4.077056587853752,
+          "yaw_after": 17.498674071121584
+        },
+        {
+          "world": 41.0,
+          "view_shift": 23.501325928878416,
+          "yaw_before": 17.498674071121584,
+          "turn_command": 0.9018557186099423,
+          "ideal_yaw_change": 13.527835779149134,
+          "yaw_after": 31.02650985027072
+        },
+        {
+          "world": 44.0,
+          "view_shift": 12.97349014972928,
+          "yaw_before": 31.02650985027072,
+          "turn_command": 0.9151872865606678,
+          "ideal_yaw_change": 13.727809298410017,
+          "yaw_after": 44.754319148680736
+        },
+        {
+          "world": 47.0,
+          "view_shift": 2.245680851319264,
+          "yaw_before": 44.754319148680736,
+          "turn_command": 0.2895118487313321,
+          "ideal_yaw_change": 4.3426777309699816,
+          "yaw_after": 49.09699687965072
+        },
+        {
+          "world": 50.0,
+          "view_shift": 0.9030031203492825,
+          "yaw_before": 49.09699687965072,
+          "turn_command": -1.0,
+          "ideal_yaw_change": -15.0,
+          "yaw_after": 34.09699687965072
+        },
+        {
+          "world": 53.0,
+          "view_shift": 18.903003120349283,
+          "yaw_before": 34.09699687965072,
+          "turn_command": -0.7332509651139215,
+          "ideal_yaw_change": -10.998764476708823,
+          "yaw_after": 23.098232402941896
+        },
+        {
+          "world": 56.0,
+          "view_shift": 32.901767597058104,
+          "yaw_before": 23.098232402941896,
+          "turn_command": 0.7521188778404726,
+          "ideal_yaw_change": 11.281783167607088,
+          "yaw_after": 34.380015570548984
+        },
+        {
+          "world": 59.0,
+          "view_shift": 24.619984429451016,
+          "yaw_before": 34.380015570548984,
+          "turn_command": 0.47641535941762847,
+          "ideal_yaw_change": 7.146230391264427,
+          "yaw_after": 41.52624596181341
+        },
+        {
+          "world": 62.0,
+          "view_shift": 20.47375403818659,
+          "yaw_before": 41.52624596181341,
+          "turn_command": -0.01789595785315994,
+          "ideal_yaw_change": -0.2684393677973991,
+          "yaw_after": 41.25780659401601
+        },
+        {
+          "world": 65.0,
+          "view_shift": 23.74219340598399,
+          "yaw_before": 41.25780659401601,
+          "turn_command": -0.035699936519946754,
+          "ideal_yaw_change": -0.5354990477992013,
+          "yaw_after": 40.72230754621681
+        },
+        {
+          "world": 68.0,
+          "view_shift": 27.27769245378319,
+          "yaw_before": 40.72230754621681,
+          "turn_command": 0.8411481020853377,
+          "ideal_yaw_change": 12.617221531280066,
+          "yaw_after": 53.33952907749688
+        },
+        {
+          "world": 71.0,
+          "view_shift": 17.660470922503123,
+          "yaw_before": 53.33952907749688,
+          "turn_command": 0.5393047552765731,
+          "ideal_yaw_change": 8.089571329148596,
+          "yaw_after": 61.429100406645475
+        },
+        {
+          "world": 74.0,
+          "view_shift": 12.570899593354525,
+          "yaw_before": 61.429100406645475,
+          "turn_command": -0.24282725712307243,
+          "ideal_yaw_change": -3.6424088568460866,
+          "yaw_after": 57.786691549799386
+        },
+        {
+          "world": 77.0,
+          "view_shift": 19.213308450200614,
+          "yaw_before": 57.786691549799386,
+          "turn_command": -0.239284694204178,
+          "ideal_yaw_change": -3.58927041306267,
+          "yaw_after": 54.197421136736715
+        },
+        {
+          "world": 80.0,
+          "view_shift": 25.802578863263285,
+          "yaw_before": 54.197421136736715,
+          "turn_command": 0.1385081319519405,
+          "ideal_yaw_change": 2.0776219792791077,
+          "yaw_after": 56.27504311601582
+        },
+        {
+          "world": 83.0,
+          "view_shift": 26.724956883984177,
+          "yaw_before": 56.27504311601582,
+          "turn_command": 0.49031932780934484,
+          "ideal_yaw_change": 7.354789917140173,
+          "yaw_after": 63.629833033156
+        },
+        {
+          "world": 86.0,
+          "view_shift": 22.370166966844003,
+          "yaw_before": 63.629833033156,
+          "turn_command": -0.033709994279237813,
+          "ideal_yaw_change": -0.5056499141885672,
+          "yaw_after": 63.12418311896743
+        },
+        {
+          "world": 89.0,
+          "view_shift": 25.87581688103257,
+          "yaw_before": 63.12418311896743,
+          "turn_command": -0.37315571520945795,
+          "ideal_yaw_change": -5.59733572814187,
+          "yaw_after": 57.52684739082556
+        },
+        {
+          "world": 92.0,
+          "view_shift": 34.47315260917444,
+          "yaw_before": 57.52684739082556,
+          "turn_command": 0.39363897378602114,
+          "ideal_yaw_change": 5.904584606790317,
+          "yaw_after": 63.431431997615874
+        },
+        {
+          "world": 95.0,
+          "view_shift": 31.568568002384126,
+          "yaw_before": 63.431431997615874,
+          "turn_command": 0.1655734665801486,
+          "ideal_yaw_change": 2.483601998702229,
+          "yaw_after": 65.9150339963181
+        },
+        {
+          "world": 95.0,
+          "view_shift": 29.0849660036819,
+          "yaw_before": 65.9150339963181,
+          "turn_command": -1.0,
+          "ideal_yaw_change": -15.0,
+          "yaw_after": 50.9150339963181
+        },
+        {
+          "world": 95.0,
+          "view_shift": 44.0849660036819,
+          "yaw_before": 50.9150339963181,
+          "turn_command": -0.8453749478936193,
+          "ideal_yaw_change": -12.68062421840429,
+          "yaw_after": 38.23440977791381
+        },
+        {
+          "world": 95.0,
+          "view_shift": 56.76559022208619,
+          "yaw_before": 38.23440977791381,
+          "turn_command": -0.3323588275819469,
+          "ideal_yaw_change": -4.985382413729203,
+          "yaw_after": 33.249027364184606
+        },
+        {
+          "world": 95.0,
+          "view_shift": 61.750972635815394,
+          "yaw_before": 33.249027364184606,
+          "turn_command": -0.9110171866335874,
+          "ideal_yaw_change": -13.665257799503811,
+          "yaw_after": 19.583769564680793
+        },
+        {
+          "world": 95.0,
+          "view_shift": 75.4162304353192,
+          "yaw_before": 19.583769564680793,
+          "turn_command": -0.18934759801468556,
+          "ideal_yaw_change": -2.8402139702202835,
+          "yaw_after": 16.74355559446051
+        },
+        {
+          "world": 95.0,
+          "view_shift": 78.2564444055395,
+          "yaw_before": 16.74355559446051,
+          "turn_command": 0.41646548150180845,
+          "ideal_yaw_change": 6.2469822225271265,
+          "yaw_after": 22.990537816987636
+        },
+        {
+          "world": 95.0,
+          "view_shift": 72.00946218301236,
+          "yaw_before": 22.990537816987636,
+          "turn_command": 0.07772979248507121,
+          "ideal_yaw_change": 1.165946887276068,
+          "yaw_after": 24.156484704263704
+        },
+        {
+          "world": 95.0,
+          "view_shift": 70.8435152957363,
+          "yaw_before": 24.156484704263704,
+          "turn_command": -0.6623073738866855,
+          "ideal_yaw_change": -9.934610608300282,
+          "yaw_after": 14.221874095963422
+        },
+        {
+          "world": 95.0,
+          "view_shift": 80.77812590403659,
+          "yaw_before": 14.221874095963422,
+          "turn_command": -0.4742242084166543,
+          "ideal_yaw_change": -7.113363126249815,
+          "yaw_after": 7.108510969713607
+        },
+        {
+          "world": 95.0,
+          "view_shift": 87.8914890302864,
+          "yaw_before": 7.108510969713607,
+          "turn_command": 0.03417350245340409,
+          "ideal_yaw_change": 0.5126025368010613,
+          "yaw_after": 7.621113506514669
+        },
+        {
+          "world": 95.0,
+          "view_shift": 87.37888649348533,
+          "yaw_before": 7.621113506514669,
+          "turn_command": 0.19863402945858588,
+          "ideal_yaw_change": 2.979510441878788,
+          "yaw_after": 10.600623948393457
+        },
+        {
+          "world": 95.0,
+          "view_shift": 84.39937605160654,
+          "yaw_before": 10.600623948393457,
+          "turn_command": -0.4344784296727107,
+          "ideal_yaw_change": -6.51717644509066,
+          "yaw_after": 4.083447503302796
+        },
+        {
+          "world": 95.0,
+          "view_shift": 90.91655249669721,
+          "yaw_before": 4.083447503302796,
+          "turn_command": 0.10283200105257138,
+          "ideal_yaw_change": 1.5424800157885707,
+          "yaw_after": 5.625927519091367
+        },
+        {
+          "world": 95.0,
+          "view_shift": 89.37407248090864,
+          "yaw_before": 5.625927519091367,
+          "turn_command": 0.10229156327159342,
+          "ideal_yaw_change": 1.5343734490739012,
+          "yaw_after": 7.160300968165268
+        },
+        {
+          "world": 95.0,
+          "view_shift": 87.83969903183473,
+          "yaw_before": 7.160300968165268,
+          "turn_command": -0.7104135155644193,
+          "ideal_yaw_change": -10.65620273346629,
+          "yaw_after": -3.4959017653010225
+        },
+        {
+          "world": 95.0,
+          "view_shift": 98.49590176530103,
+          "yaw_before": -3.4959017653010225,
+          "turn_command": 0.058898237063077674,
+          "ideal_yaw_change": 0.8834735559461651,
+          "yaw_after": -2.6124282093548574
+        },
+        {
+          "world": 95.0,
+          "view_shift": 97.61242820935486,
+          "yaw_before": -2.6124282093548574,
+          "turn_command": 0.4702675461057513,
+          "ideal_yaw_change": 7.054013191586269,
+          "yaw_after": 4.4415849822314115
+        },
+        {
+          "world": 95.0,
+          "view_shift": 90.5584150177686,
+          "yaw_before": 4.4415849822314115,
+          "turn_command": -0.6698927370989873,
+          "ideal_yaw_change": -10.04839105648481,
+          "yaw_after": -5.606806074253399
+        },
+        {
+          "world": 95.0,
+          "view_shift": 100.6068060742534,
+          "yaw_before": -5.606806074253399,
+          "turn_command": -0.5439399571403075,
+          "ideal_yaw_change": -8.159099357104612,
+          "yaw_after": -13.76590543135801
+        },
+        {
+          "world": 95.0,
+          "view_shift": 108.76590543135801,
+          "yaw_before": -13.76590543135801,
+          "turn_command": 0.17463958556430054,
+          "ideal_yaw_change": 2.619593783464508,
+          "yaw_after": -11.146311647893503
+        },
+        {
+          "world": 95.0,
+          "view_shift": 106.1463116478935,
+          "yaw_before": -11.146311647893503,
+          "turn_command": 0.2511302234250629,
+          "ideal_yaw_change": 3.766953351375944,
+          "yaw_after": -7.379358296517559
+        },
+        {
+          "world": 95.0,
+          "view_shift": 102.37935829651755,
+          "yaw_before": -7.379358296517559,
+          "turn_command": -0.043424982664497416,
+          "ideal_yaw_change": -0.6513747399674612,
+          "yaw_after": -8.030733036485021
+        },
+        {
+          "world": 95.0,
+          "view_shift": 103.03073303648502,
+          "yaw_before": -8.030733036485021,
+          "turn_command": -0.5582109740737925,
+          "ideal_yaw_change": -8.373164611106887,
+          "yaw_after": -16.403897647591908
+        },
+        {
+          "world": 95.0,
+          "view_shift": 111.4038976475919,
+          "yaw_before": -16.403897647591908,
+          "turn_command": -0.24552411775606509,
+          "ideal_yaw_change": -3.6828617663409764,
+          "yaw_after": -20.086759413932885
+        },
+        {
+          "world": 95.0,
+          "view_shift": 115.08675941393288,
+          "yaw_before": -20.086759413932885,
+          "turn_command": -0.061451019851147065,
+          "ideal_yaw_change": -0.921765297767206,
+          "yaw_after": -21.00852471170009
+        },
+        {
+          "world": 95.0,
+          "view_shift": 116.00852471170009,
+          "yaw_before": -21.00852471170009,
+          "turn_command": -0.3735994461425244,
+          "ideal_yaw_change": -5.603991692137866,
+          "yaw_after": -26.612516403837958
+        },
+        {
+          "world": 95.0,
+          "view_shift": 121.61251640383796,
+          "yaw_before": -26.612516403837958,
+          "turn_command": -0.08502315744187844,
+          "ideal_yaw_change": -1.2753473616281765,
+          "yaw_after": -27.887863765466136
+        },
+        {
+          "world": 95.0,
+          "view_shift": 122.88786376546614,
+          "yaw_before": -27.887863765466136,
+          "turn_command": 0.03507068562720123,
+          "ideal_yaw_change": 0.5260602844080184,
+          "yaw_after": -27.361803481058118
+        },
+        {
+          "world": 95.0,
+          "view_shift": 122.36180348105812,
+          "yaw_before": -27.361803481058118,
+          "turn_command": -0.6061656613925046,
+          "ideal_yaw_change": -9.09248492088757,
+          "yaw_after": -36.45428840194569
+        },
+        {
+          "world": 95.0,
+          "view_shift": 131.4542884019457,
+          "yaw_before": -36.45428840194569,
+          "turn_command": 0.09281027666700899,
+          "ideal_yaw_change": 1.3921541500051349,
+          "yaw_after": -35.062134251940556
+        },
+        {
+          "world": 95.0,
+          "view_shift": 130.06213425194056,
+          "yaw_before": -35.062134251940556,
+          "turn_command": 0.8848090624147628,
+          "ideal_yaw_change": 13.272135936221442,
+          "yaw_after": -21.789998315719114
+        },
+        {
+          "world": 95.0,
+          "view_shift": 116.78999831571912,
+          "yaw_before": -21.789998315719114,
+          "turn_command": -0.27548346551257225,
+          "ideal_yaw_change": -4.132251982688584,
+          "yaw_after": -25.922250298407697
+        },
+        {
+          "world": 95.0,
+          "view_shift": 120.9222502984077,
+          "yaw_before": -25.922250298407697,
+          "turn_command": -1.0,
+          "ideal_yaw_change": -15.0,
+          "yaw_after": -40.9222502984077
+        },
+        {
+          "world": 95.0,
+          "view_shift": 135.9222502984077,
+          "yaw_before": -40.9222502984077,
+          "turn_command": 0.07948236385932393,
+          "ideal_yaw_change": 1.192235457889859,
+          "yaw_after": -39.73001484051784
+        },
+        {
+          "world": 95.0,
+          "view_shift": 134.73001484051784,
+          "yaw_before": -39.73001484051784,
+          "turn_command": 0.9045706790651041,
+          "ideal_yaw_change": 13.568560185976562,
+          "yaw_after": -26.161454654541277
+        },
+        {
+          "world": 95.0,
+          "view_shift": 121.16145465454127,
+          "yaw_before": -26.161454654541277,
+          "turn_command": 0.4176721613385218,
+          "ideal_yaw_change": 6.265082420077827,
+          "yaw_after": -19.89637223446345
+        },
+        {
+          "world": 95.0,
+          "view_shift": 114.89637223446346,
+          "yaw_before": -19.89637223446345,
+          "turn_command": -1.0,
+          "ideal_yaw_change": -15.0,
+          "yaw_after": -34.89637223446345
+        },
+        {
+          "world": 95.0,
+          "view_shift": 129.89637223446346,
+          "yaw_before": -34.89637223446345,
+          "turn_command": -0.16447325136463994,
+          "ideal_yaw_change": -2.4670987704695992,
+          "yaw_after": -37.36347100493305
+        },
+        {
+          "world": 95.0,
+          "view_shift": 132.36347100493305,
+          "yaw_before": -37.36347100493305,
+          "turn_command": 0.7742555609637944,
+          "ideal_yaw_change": 11.613833414456916,
+          "yaw_after": -25.74963759047613
+        },
+        {
+          "world": 95.0,
+          "view_shift": 120.74963759047613,
+          "yaw_before": -25.74963759047613,
+          "turn_command": -0.4383894166383471,
+          "ideal_yaw_change": -6.575841249575206,
+          "yaw_after": -32.32547884005134
+        },
+        {
+          "world": 95.0,
+          "view_shift": 127.32547884005135,
+          "yaw_before": -32.32547884005134,
+          "turn_command": -0.9480237166684675,
+          "ideal_yaw_change": -14.220355750027013,
+          "yaw_after": -46.54583459007835
+        },
+        {
+          "world": 95.0,
+          "view_shift": 141.54583459007836,
+          "yaw_before": -46.54583459007835,
+          "turn_command": -0.22550344069768602,
+          "ideal_yaw_change": -3.38255161046529,
+          "yaw_after": -49.92838620054364
+        },
+        {
+          "world": 95.0,
+          "view_shift": 144.92838620054363,
+          "yaw_before": -49.92838620054364,
+          "turn_command": 0.3847054137981259,
+          "ideal_yaw_change": 5.7705812069718885,
+          "yaw_after": -44.15780499357175
+        },
+        {
+          "world": 95.0,
+          "view_shift": 139.15780499357174,
+          "yaw_before": -44.15780499357175,
+          "turn_command": 0.3358970575261101,
+          "ideal_yaw_change": 5.038455862891651,
+          "yaw_after": -39.1193491306801
+        },
+        {
+          "world": 95.0,
+          "view_shift": 134.1193491306801,
+          "yaw_before": -39.1193491306801,
+          "turn_command": 0.03803901356221434,
+          "ideal_yaw_change": 0.5705852034332151,
+          "yaw_after": -38.54876392724688
+        }
+      ]
+    },
+    {
+      "arm": "r20",
+      "direction": 1,
+      "simulated_moving_yaw": 47.833855497383496,
+      "simulated_direction_correct": true,
+      "moving_saturated": 0,
+      "stationary_before_yaw": 0.0,
+      "late_tail_abs_yaw": 0.9981216767207408,
+      "rows": [
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 5.0,
+          "view_shift": 5.0,
+          "yaw_before": 0.0,
+          "turn_command": -0.0,
+          "ideal_yaw_change": -0.0,
+          "yaw_after": 0.0
+        },
+        {
+          "world": 8.0,
+          "view_shift": 8.0,
+          "yaw_before": 0.0,
+          "turn_command": 0.09206676449720096,
+          "ideal_yaw_change": 1.3810014674580144,
+          "yaw_after": 1.3810014674580144
+        },
+        {
+          "world": 11.0,
+          "view_shift": 9.618998532541985,
+          "yaw_before": 1.3810014674580144,
+          "turn_command": 0.21093692111238246,
+          "ideal_yaw_change": 3.164053816685737,
+          "yaw_after": 4.545055284143752
+        },
+        {
+          "world": 14.0,
+          "view_shift": 9.454944715856248,
+          "yaw_before": 4.545055284143752,
+          "turn_command": 0.20159342472594713,
+          "ideal_yaw_change": 3.023901370889207,
+          "yaw_after": 7.568956655032959
+        },
+        {
+          "world": 17.0,
+          "view_shift": 9.43104334496704,
+          "yaw_before": 7.568956655032959,
+          "turn_command": 0.10497532660786757,
+          "ideal_yaw_change": 1.5746298991180137,
+          "yaw_after": 9.143586554150971
+        },
+        {
+          "world": 20.0,
+          "view_shift": 10.856413445849029,
+          "yaw_before": 9.143586554150971,
+          "turn_command": 0.10058033514576133,
+          "ideal_yaw_change": 1.50870502718642,
+          "yaw_after": 10.65229158133739
+        },
+        {
+          "world": 23.0,
+          "view_shift": 12.34770841866261,
+          "yaw_before": 10.65229158133739,
+          "turn_command": 0.16465464054822315,
+          "ideal_yaw_change": 2.4698196082233475,
+          "yaw_after": 13.122111189560737
+        },
+        {
+          "world": 26.0,
+          "view_shift": 12.877888810439263,
+          "yaw_before": 13.122111189560737,
+          "turn_command": 0.19783811867712647,
+          "ideal_yaw_change": 2.9675717801568973,
+          "yaw_after": 16.089682969717636
+        },
+        {
+          "world": 29.0,
+          "view_shift": 12.910317030282364,
+          "yaw_before": 16.089682969717636,
+          "turn_command": 0.1603783789834401,
+          "ideal_yaw_change": 2.4056756847516017,
+          "yaw_after": 18.495358654469236
+        },
+        {
+          "world": 32.0,
+          "view_shift": 13.504641345530764,
+          "yaw_before": 18.495358654469236,
+          "turn_command": 0.10964171856511577,
+          "ideal_yaw_change": 1.6446257784767366,
+          "yaw_after": 20.139984432945973
+        },
+        {
+          "world": 35.0,
+          "view_shift": 14.860015567054027,
+          "yaw_before": 20.139984432945973,
+          "turn_command": 0.1254321640263937,
+          "ideal_yaw_change": 1.8814824603959055,
+          "yaw_after": 22.021466893341877
+        },
+        {
+          "world": 38.0,
+          "view_shift": 15.978533106658123,
+          "yaw_before": 22.021466893341877,
+          "turn_command": 0.1671268568004708,
+          "ideal_yaw_change": 2.506902852007062,
+          "yaw_after": 24.52836974534894
+        },
+        {
+          "world": 41.0,
+          "view_shift": 16.47163025465106,
+          "yaw_before": 24.52836974534894,
+          "turn_command": 0.1599155787020288,
+          "ideal_yaw_change": 2.398733680530432,
+          "yaw_after": 26.927103425879373
+        },
+        {
+          "world": 44.0,
+          "view_shift": 17.072896574120627,
+          "yaw_before": 26.927103425879373,
+          "turn_command": 0.13709236570239583,
+          "ideal_yaw_change": 2.0563854855359374,
+          "yaw_after": 28.98348891141531
+        },
+        {
+          "world": 47.0,
+          "view_shift": 18.01651108858469,
+          "yaw_before": 28.98348891141531,
+          "turn_command": 0.10670834608672515,
+          "ideal_yaw_change": 1.6006251913008773,
+          "yaw_after": 30.58411410271619
+        },
+        {
+          "world": 50.0,
+          "view_shift": 19.41588589728381,
+          "yaw_before": 30.58411410271619,
+          "turn_command": 0.08289944083029596,
+          "ideal_yaw_change": 1.2434916124544395,
+          "yaw_after": 31.827605715170627
+        },
+        {
+          "world": 53.0,
+          "view_shift": 21.172394284829373,
+          "yaw_before": 31.827605715170627,
+          "turn_command": 0.11975575810018842,
+          "ideal_yaw_change": 1.7963363715028262,
+          "yaw_after": 33.62394208667345
+        },
+        {
+          "world": 56.0,
+          "view_shift": 22.376057913326548,
+          "yaw_before": 33.62394208667345,
+          "turn_command": 0.11936420787346146,
+          "ideal_yaw_change": 1.790463118101922,
+          "yaw_after": 35.41440520477538
+        },
+        {
+          "world": 59.0,
+          "view_shift": 23.585594795224623,
+          "yaw_before": 35.41440520477538,
+          "turn_command": 0.07870915130938946,
+          "ideal_yaw_change": 1.180637269640842,
+          "yaw_after": 36.59504247441622
+        },
+        {
+          "world": 62.0,
+          "view_shift": 25.404957525583782,
+          "yaw_before": 36.59504247441622,
+          "turn_command": 0.05598098294833482,
+          "ideal_yaw_change": 0.8397147442250222,
+          "yaw_after": 37.43475721864124
+        },
+        {
+          "world": 65.0,
+          "view_shift": 27.565242781358762,
+          "yaw_before": 37.43475721864124,
+          "turn_command": 0.06053901070361103,
+          "ideal_yaw_change": 0.9080851605541654,
+          "yaw_after": 38.3428423791954
+        },
+        {
+          "world": 68.0,
+          "view_shift": 29.657157620804597,
+          "yaw_before": 38.3428423791954,
+          "turn_command": 0.012769221985545138,
+          "ideal_yaw_change": 0.19153832978317706,
+          "yaw_after": 38.53438070897858
+        },
+        {
+          "world": 71.0,
+          "view_shift": 32.46561929102142,
+          "yaw_before": 38.53438070897858,
+          "turn_command": -0.007990802157208021,
+          "ideal_yaw_change": -0.11986203235812032,
+          "yaw_after": 38.41451867662046
+        },
+        {
+          "world": 74.0,
+          "view_shift": 35.58548132337954,
+          "yaw_before": 38.41451867662046,
+          "turn_command": -0.0024972445159032203,
+          "ideal_yaw_change": -0.03745866773854831,
+          "yaw_after": 38.37706000888191
+        },
+        {
+          "world": 77.0,
+          "view_shift": 38.62293999111809,
+          "yaw_before": 38.37706000888191,
+          "turn_command": -0.002402871147667388,
+          "ideal_yaw_change": -0.03604306721501082,
+          "yaw_after": 38.3410169416669
+        },
+        {
+          "world": 80.0,
+          "view_shift": 41.6589830583331,
+          "yaw_before": 38.3410169416669,
+          "turn_command": 0.07881961938217213,
+          "ideal_yaw_change": 1.182294290732582,
+          "yaw_after": 39.523311232399486
+        },
+        {
+          "world": 83.0,
+          "view_shift": 43.476688767600514,
+          "yaw_before": 39.523311232399486,
+          "turn_command": 0.131113860268521,
+          "ideal_yaw_change": 1.9667079040278153,
+          "yaw_after": 41.4900191364273
+        },
+        {
+          "world": 86.0,
+          "view_shift": 44.5099808635727,
+          "yaw_before": 41.4900191364273,
+          "turn_command": 0.12193365619572168,
+          "ideal_yaw_change": 1.8290048429358252,
+          "yaw_after": 43.31902397936312
+        },
+        {
+          "world": 89.0,
+          "view_shift": 45.68097602063688,
+          "yaw_before": 43.31902397936312,
+          "turn_command": 0.09234875746194192,
+          "ideal_yaw_change": 1.3852313619291288,
+          "yaw_after": 44.70425534129225
+        },
+        {
+          "world": 92.0,
+          "view_shift": 47.29574465870775,
+          "yaw_before": 44.70425534129225,
+          "turn_command": 0.12063790945989412,
+          "ideal_yaw_change": 1.8095686418984118,
+          "yaw_after": 46.51382398319066
+        },
+        {
+          "world": 95.0,
+          "view_shift": 48.48617601680934,
+          "yaw_before": 46.51382398319066,
+          "turn_command": 0.08800210094618885,
+          "ideal_yaw_change": 1.3200315141928327,
+          "yaw_after": 47.833855497383496
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.166144502616504,
+          "yaw_before": 47.833855497383496,
+          "turn_command": 0.03044457042884815,
+          "ideal_yaw_change": 0.45666855643272225,
+          "yaw_after": 48.29052405381622
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.70947594618378,
+          "yaw_before": 48.29052405381622,
+          "turn_command": 0.004430569950823355,
+          "ideal_yaw_change": 0.06645854926235031,
+          "yaw_after": 48.35698260307857
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.64301739692143,
+          "yaw_before": 48.35698260307857,
+          "turn_command": -0.016238824339628952,
+          "ideal_yaw_change": -0.2435823650944343,
+          "yaw_after": 48.11340023798414
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.88659976201586,
+          "yaw_before": 48.11340023798414,
+          "turn_command": -0.010870119268225035,
+          "ideal_yaw_change": -0.16305178902337553,
+          "yaw_after": 47.95034844896076
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.04965155103924,
+          "yaw_before": 47.95034844896076,
+          "turn_command": -0.003968165421809704,
+          "ideal_yaw_change": -0.05952248132714556,
+          "yaw_after": 47.89082596763362
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.10917403236638,
+          "yaw_before": 47.89082596763362,
+          "turn_command": 0.01873324822026172,
+          "ideal_yaw_change": 0.2809987233039258,
+          "yaw_after": 48.17182469093754
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.82817530906246,
+          "yaw_before": 48.17182469093754,
+          "turn_command": 0.004426583180628712,
+          "ideal_yaw_change": 0.06639874770943067,
+          "yaw_after": 48.23822343864697
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.76177656135303,
+          "yaw_before": 48.23822343864697,
+          "turn_command": -0.02037503899568301,
+          "ideal_yaw_change": -0.30562558493524516,
+          "yaw_after": 47.93259785371173
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.06740214628827,
+          "yaw_before": 47.93259785371173,
+          "turn_command": -0.008488397778603494,
+          "ideal_yaw_change": -0.1273259666790524,
+          "yaw_after": 47.805271887032674
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.194728112967326,
+          "yaw_before": 47.805271887032674,
+          "turn_command": 0.018210206996318628,
+          "ideal_yaw_change": 0.2731531049447794,
+          "yaw_after": 48.07842499197746
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.92157500802254,
+          "yaw_before": 48.07842499197746,
+          "turn_command": 0.013465527090867704,
+          "ideal_yaw_change": 0.20198290636301555,
+          "yaw_after": 48.28040789834047
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.71959210165953,
+          "yaw_before": 48.28040789834047,
+          "turn_command": -0.0070868767559082715,
+          "ideal_yaw_change": -0.10630315133862407,
+          "yaw_after": 48.17410474700185
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.82589525299815,
+          "yaw_before": 48.17410474700185,
+          "turn_command": -0.014308739780281866,
+          "ideal_yaw_change": -0.214631096704228,
+          "yaw_after": 47.95947365029762
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.04052634970238,
+          "yaw_before": 47.95947365029762,
+          "turn_command": -0.007266597088133937,
+          "ideal_yaw_change": -0.10899895632200907,
+          "yaw_after": 47.850474693975606
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.149525306024394,
+          "yaw_before": 47.850474693975606,
+          "turn_command": 0.018213954226059096,
+          "ideal_yaw_change": 0.27320931339088644,
+          "yaw_after": 48.12368400736649
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.87631599263351,
+          "yaw_before": 48.12368400736649,
+          "turn_command": 0.005102369510613223,
+          "ideal_yaw_change": 0.07653554265919835,
+          "yaw_after": 48.20021955002569
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.79978044997431,
+          "yaw_before": 48.20021955002569,
+          "turn_command": -0.019685499051288077,
+          "ideal_yaw_change": -0.29528248576932115,
+          "yaw_after": 47.90493706425637
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.09506293574363,
+          "yaw_before": 47.90493706425637,
+          "turn_command": -0.00996501287677913,
+          "ideal_yaw_change": -0.14947519315168695,
+          "yaw_after": 47.755461871104686
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.244538128895314,
+          "yaw_before": 47.755461871104686,
+          "turn_command": 0.016995768461009392,
+          "ideal_yaw_change": 0.2549365269151409,
+          "yaw_after": 48.010398398019824
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.989601601980176,
+          "yaw_before": 48.010398398019824,
+          "turn_command": 0.0126095543460684,
+          "ideal_yaw_change": 0.189143315191026,
+          "yaw_after": 48.19954171321085
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.80045828678915,
+          "yaw_before": 48.19954171321085,
+          "turn_command": -0.008594408820571218,
+          "ideal_yaw_change": -0.12891613230856827,
+          "yaw_after": 48.07062558090228
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.92937441909772,
+          "yaw_before": 48.07062558090228,
+          "turn_command": -0.006022672794128506,
+          "ideal_yaw_change": -0.09034009191192759,
+          "yaw_after": 47.980285488990354
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.019714511009646,
+          "yaw_before": 47.980285488990354,
+          "turn_command": 0.005603397152508113,
+          "ideal_yaw_change": 0.0840509572876217,
+          "yaw_after": 48.06433644627798
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.93566355372202,
+          "yaw_before": 48.06433644627798,
+          "turn_command": 0.006870070362048975,
+          "ideal_yaw_change": 0.10305105543073462,
+          "yaw_after": 48.16738750170871
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.83261249829129,
+          "yaw_before": 48.16738750170871,
+          "turn_command": -0.0020833390370228865,
+          "ideal_yaw_change": -0.031250085555343296,
+          "yaw_after": 48.13613741615337
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.86386258384663,
+          "yaw_before": 48.13613741615337,
+          "turn_command": -0.013166118699502146,
+          "ideal_yaw_change": -0.1974917804925322,
+          "yaw_after": 47.93864563566083
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.06135436433917,
+          "yaw_before": 47.93864563566083,
+          "turn_command": -0.007258365438263023,
+          "ideal_yaw_change": -0.10887548157394535,
+          "yaw_after": 47.82977015408689
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.17022984591311,
+          "yaw_before": 47.82977015408689,
+          "turn_command": 0.017505969202467175,
+          "ideal_yaw_change": 0.26258953803700763,
+          "yaw_after": 48.09235969212389
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.90764030787611,
+          "yaw_before": 48.09235969212389,
+          "turn_command": 0.005174283640141927,
+          "ideal_yaw_change": 0.07761425460212891,
+          "yaw_after": 48.169973946726024
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.830026053273976,
+          "yaw_before": 48.169973946726024,
+          "turn_command": -0.020144242696538923,
+          "ideal_yaw_change": -0.30216364044808386,
+          "yaw_after": 47.86781030627794
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.13218969372206,
+          "yaw_before": 47.86781030627794,
+          "turn_command": 0.003700706899083655,
+          "ideal_yaw_change": 0.05551060348625483,
+          "yaw_after": 47.92332090976419
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.07667909023581,
+          "yaw_before": 47.92332090976419,
+          "turn_command": 0.010718705561452156,
+          "ideal_yaw_change": 0.16078058342178234,
+          "yaw_after": 48.084101493185976
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.915898506814024,
+          "yaw_before": 48.084101493185976,
+          "turn_command": 0.0012931155046371416,
+          "ideal_yaw_change": 0.019396732569557124,
+          "yaw_after": 48.10349822575553
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.89650177424447,
+          "yaw_before": 48.10349822575553,
+          "turn_command": -0.0036030208163498056,
+          "ideal_yaw_change": -0.054045312245247085,
+          "yaw_after": 48.04945291351028
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.95054708648972,
+          "yaw_before": 48.04945291351028,
+          "turn_command": -0.0057773610862226505,
+          "ideal_yaw_change": -0.08666041629333976,
+          "yaw_after": 47.96279249721694
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.03720750278306,
+          "yaw_before": 47.96279249721694,
+          "turn_command": 0.0029176417267819106,
+          "ideal_yaw_change": 0.04376462590172866,
+          "yaw_after": 48.00655712311867
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.99344287688133,
+          "yaw_before": 48.00655712311867,
+          "turn_command": 0.005573753557078547,
+          "ideal_yaw_change": 0.0836063033561782,
+          "yaw_after": 48.090163426474845
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.909836573525155,
+          "yaw_before": 48.090163426474845,
+          "turn_command": -0.0022101005029461704,
+          "ideal_yaw_change": -0.033151507544192556,
+          "yaw_after": 48.057011918930655
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.942988081069345,
+          "yaw_before": 48.057011918930655,
+          "turn_command": -0.005584792843900695,
+          "ideal_yaw_change": -0.08377189265851043,
+          "yaw_after": 47.973240026272144
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.026759973727856,
+          "yaw_before": 47.973240026272144,
+          "turn_command": 0.0036975873024711727,
+          "ideal_yaw_change": 0.05546380953706759,
+          "yaw_after": 48.02870383580921
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.97129616419079,
+          "yaw_before": 48.02870383580921,
+          "turn_command": 0.006565768567723272,
+          "ideal_yaw_change": 0.09848652851584908,
+          "yaw_after": 48.12719036432506
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.87280963567494,
+          "yaw_before": 48.12719036432506,
+          "turn_command": -0.0015485863274637662,
+          "ideal_yaw_change": -0.023228794911956493,
+          "yaw_after": 48.1039615694131
+        },
+        {
+          "world": 95.0,
+          "view_shift": 46.8960384305869,
+          "yaw_before": 48.1039615694131,
+          "turn_command": -0.01332444890477642,
+          "ideal_yaw_change": -0.1998667335716463,
+          "yaw_after": 47.904094835841455
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.095905164158545,
+          "yaw_before": 47.904094835841455,
+          "turn_command": -0.009373832606588988,
+          "ideal_yaw_change": -0.1406074890988348,
+          "yaw_after": 47.76348734674262
+        },
+        {
+          "world": 95.0,
+          "view_shift": 47.23651265325738,
+          "yaw_before": 47.76348734674262,
+          "turn_command": 0.015744932774985114,
+          "ideal_yaw_change": 0.2361739916247767,
+          "yaw_after": 47.999661338367396
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+﻿layer,input,expected,observed,ok,note
+normalised,"(0, 0, 0, 0, 0)","(0.0, 0.0, 0.0)","(0.0, 0.0, 0.0)",True,空闲：不发新运动指令
+normalised,"(1, 0, 0, 0, 0)","(-1.0, 0.0, 0.0)","(1.0, 0.0, 0.0)",False,只左转
+normalised,"(0, 1, 0, 0, 0)","(1.0, 0.0, 0.0)","(-1.0, 0.0, 0.0)",False,只右转
+normalised,"(0.5, 0.5, 0, 0, 0)","(0.0, 0.0, 0.0)","(0.0, 0.0, 0.0)",True,等量左右抵消
+normalised,"(0, 0, 1, 0, 0)","(0.0, 1.0, 0.0)","(0.0, 1.0, 0.0)",True,只前进
+normalised,"(0, 0, 0, 1, 0)","(0.0, -1.0, 0.0)","(0.0, -1.0, 0.0)",True,只后退
+normalised,"(0, 1, 1, 0, 1)","(1.0, 1.0, 1.0)","(-1.0, 1.0, 1.0)",False,并行动作：右转+前进+开火
+normalised,"(0, 0, 0.5, 0.5, 0)","(0.0, 0.0, 0.0)","(0.0, 0.0, 0.0)",True,前进后退抵消
+monotone,left,单调,False,False,每通道 0/.25/.5/.75/1
+monotone,right,单调,False,False,每通道 0/.25/.5/.75/1
+monotone,forward,单调,True,True,每通道 0/.25/.5/.75/1
+monotone,back,单调,True,True,每通道 0/.25/.5/.75/1
+monotone,attack,单调,True,True,每通道 0/.25/.5/.75/1
+edge,clip_right_3,True,False,False,
+edge,clip_forward_neg,True,True,True,
+edge,clip_attack_2,True,True,True,
+edge,nan_raises,True,True,True,
+edge,missing_scale_raises,True,True,True,
+edge,empty_group_raises,True,True,True,
+state_injection,"(0, 0, 0, 0, 0)","(0.0, 0.0, 0.0)","(0.0, 0.0, 0.0)",True,空闲：不发新运动指令（真实 index 写入）
+state_injection,"(1, 0, 0, 0, 0)","(-1.0, 0.0, 0.0)","(1.0, 0.0, 0.0)",False,只左转（真实 index 写入）
+state_injection,"(0, 1, 0, 0, 0)","(1.0, 0.0, 0.0)","(-1.0, 0.0, 0.0)",False,只右转（真实 index 写入）
+state_injection,"(0.5, 0.5, 0, 0, 0)","(0.0, 0.0, 0.0)","(0.0, 0.0, 0.0)",True,等量左右抵消（真实 index 写入）
+state_injection,"(0, 0, 1, 0, 0)","(0.0, 1.0, 0.0)","(0.0, 1.0, 0.0)",True,只前进（真实 index 写入）
+state_injection,"(0, 0, 0, 1, 0)","(0.0, -1.0, 0.0)","(0.0, -1.0, 0.0)",True,只后退（真实 index 写入）
+state_injection,"(0, 1, 1, 0, 1)","(1.0, 1.0, 1.0)","(-1.0, 1.0, 1.0)",False,并行动作：右转+前进+开火（真实 index 写入）
+state_injection,"(0, 0, 0.5, 0.5, 0)","(0.0, 0.0, 0.0)","(0.0, 0.0, 0.0)",True,前进后退抵消（真实 index 写入）

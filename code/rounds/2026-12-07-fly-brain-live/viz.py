@@ -30,7 +30,7 @@ matplotlib.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei", "DejaVu S
 matplotlib.rcParams["axes.unicode_minus"] = False
 from matplotlib.patches import Rectangle
 
-from colour_controller import ColourConnectome, DEFAULT_ROOT  # noqa: E402
+from colour_controller import ColourConnectome, DEFAULT_ROOT, VISUAL_BASELINE, NEURAL_SUBSTEPS  # noqa: E402
 import named  # noqa: E402
 
 BG = "#0b0d10"
@@ -73,8 +73,9 @@ SCENES = [
 class Brain:
     """Connectome + 3D point cloud + projection cache."""
 
-    def __init__(self, root=DEFAULT_ROOT, max_points=24000):
-        self.net = ColourConnectome(root, readout="vnc", baseline=96 / 255, colour=True)
+    def __init__(self, root=DEFAULT_ROOT, max_points=24000, mode='biological'):
+        self.net = ColourConnectome(root, readout="vnc", baseline=VISUAL_BASELINE, colour=True)
+        self.mode=mode;self.slot_specs=named.slot_specs(mode)
         data = np.load(HERE / "data" / "brain_positions.npz", allow_pickle=True)
         self.ids = data["ids"]
         xyz = data["xyz"]
@@ -122,7 +123,7 @@ class Brain:
         # ---- the declared readout cells, from manifest.json, placed in the same frame
         self.xyz = xyz
         self.declared = named.read_declared()
-        self.slot_idx = named.slot_indices(self.declared)
+        self.slot_idx = named.resolve_mode(self.net,mode)
         self.slot_pos = {}
         for key, gi in self.slot_idx.items():
             xyzc = xyz[gi] if len(gi) else np.zeros((0, 3), np.float32)
@@ -147,14 +148,16 @@ class Brain:
     def state(self, batch=1):
         return self.net.state(batch)
 
-    def step(self, rgb, state, blank=False):
+    def step(self, rgb, state, blank=False, visible=None):
         rgb = np.asarray(rgb, np.float32)
         if rgb.ndim == 2:
             rgb = rgb[None]
-        vis = None
+        if visible is None:raise ValueError('Camera visibility mask required')
+        vis=np.asarray(visible,bool)
+        if vis.ndim==1:vis=vis[None]
         if blank:
             vis = np.zeros(rgb.shape[:2], bool)
-        return self.net.step_rgb(rgb, state, 5, visible=vis)
+        return self.net.step_rgb(rgb, state, NEURAL_SUBSTEPS, visible=vis)
 
     def command(self, norm):
         """Engine command straight from the declared cells (turn: DNa02 pair)."""
@@ -204,12 +207,12 @@ def draw_brain(ax, brain, state, yaw, title="MaleCNS 全脑 · 166,700 神经元
     if norm is not None:
         c, s_ = np.cos(yaw), np.sin(yaw)
         order = sorted(brain.cell_pos, key=lambda k: -len(brain.cell_pos[k]))
-        slot_cells = {s["cell"] for s in named.SLOTS}
+        slot_cells = {s["cell"] for s in brain.slot_specs}
         for j, cell in enumerate(order):
             pos = brain.cell_pos[cell]
             px = pos[:, 0] * c - pos[:, 1] * s_
             pz = pos[:, 2]
-            keys = [s["key"] for s in named.SLOTS if s["cell"] == cell]
+            keys = [s["key"] for s in brain.slot_specs if s["cell"] == cell]
             val = max((norm.get(k, 0.0) for k in keys), default=0.0)
             col = SLOT_COLORS.get(keys[0], DIM) if keys else DIM
             ax.scatter(px, pz, s=110 + 320 * val, facecolors="none", edgecolors=col,
@@ -233,7 +236,7 @@ def draw_brain(ax, brain, state, yaw, title="MaleCNS 全脑 · 166,700 神经元
 
 
 def draw_actions(ax, norm, raw, distance=None, arrived=False, note="",
-                 title="具名下行/运动神经元 → 动作", scale=None):
+                 title="具名下行/运动神经元 → 动作", scale=None, slots=None):
     """Five slots, each bound to one declared cell group from manifest.json.
 
     Bar length uses ONE absolute scale shared by all five channels, so a silent
@@ -251,10 +254,11 @@ def draw_actions(ax, norm, raw, distance=None, arrived=False, note="",
     scale = scale or {}
     glob = max([abs(v) for v in scale.values()] + [1e-6])
     # signed: a neuron that is inhibited is not issuing its command
-    v_abs = {s["key"]: max(raw.get(s["key"], 0.0), 0.0) / glob for s in named.SLOTS}
+    slots=named.SLOTS if slots is None else slots
+    v_abs = {s["key"]: max(raw.get(s["key"], 0.0), 0.0) / glob for s in slots}
     best = max(v_abs, key=v_abs.get) if v_abs else None
     top = 0.815
-    for i, slot in enumerate(named.SLOTS):
+    for i, slot in enumerate(slots):
         key = slot["key"]
         y = top - i * 0.152
         col = SLOT_COLORS.get(key, ACCENT)
@@ -281,8 +285,8 @@ def draw_actions(ax, norm, raw, distance=None, arrived=False, note="",
                 fontsize=6, va="center", ha="right")
 
     y0 = 0.055
-    ax.text(0.03, y0, "条形＝正向放电 / 五通道共用标尺", color=DIM, fontsize=6.5)
-    ax.text(0.03, y0 - 0.036, "负值＝被抑制，不发出该命令", color=DIM, fontsize=6.5)
+    ax.text(0.03, y0, "条形仅显示活动；动作按原始差值解码", color=DIM, fontsize=6.5)
+    ax.text(0.03, y0 - 0.036, "连续状态代理，不是实测放电率", color=DIM, fontsize=6.5)
     if np.isfinite(distance):
         ax.text(0.03, y0 - 0.072,
                 f"距目标 {distance:6.1f} {'已到达' if arrived else ''}",

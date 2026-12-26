@@ -1,0 +1,65 @@
+{
+  "steps": 20,
+  "forced_steps": 10,
+  "command_stats": {
+    "mean_abs_turn": 0.05398181573183873,
+    "mean_abs_move": 0.05642495013320307,
+    "nonzero_steps": 20,
+    "max_abs": 0.05959717023130577
+  },
+  "pose": {
+    "move": 0.0,
+    "dyaw": 0.0
+  },
+  "frames": {
+    "unique": 1,
+    "changed": false
+  },
+  "frozen_vs_normal_max_turn_diff": 0.0,
+  "forced": {
+    "total_move": 108.71139825232396,
+    "total_dyaw": -74.9761962227002
+  },
+  "noact_pose_drift": 0.0,
+  "replay": "用记录的 20 步眼柱列向量离线重算，命令最大偏差 0.000e+00",
+  "replay_max_diff": 0.0,
+  "deadzone_probe": [
+    {
+      "mag": 0.03,
+      "dyaw": 0.0,
+      "dx": 0.4169921875
+    },
+    {
+      "mag": 0.06,
+      "dyaw": 0.0,
+      "dx": 0.9821014404296875
+    },
+    {
+      "mag": 0.08,
+      "dyaw": 0.0,
+      "dx": 1.379180908203125
+    },
+    {
+      "mag": 0.1,
+      "dyaw": -1.4996337055926006,
+      "dx": 1.756922042797683
+    },
+    {
+      "mag": 0.2,
+      "dyaw": -2.9992675788233214,
+      "dx": 3.6366560062548934
+    },
+    {
+      "mag": 0.5,
+      "dyaw": -7.498168947058275,
+      "dx": 9.040048034188997
+    },
+    {
+      "mag": 1.0,
+      "dyaw": -15.007324222244165,
+      "dx": 18.109042650553732
+    }
+  ],
+  "command_below_deadzone": true,
+  "natural_loop": false
+}

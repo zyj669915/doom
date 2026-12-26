@@ -1,0 +1,15 @@
+﻿index,declared_id,type_declared,side_declared,in_range,body_id_at_index,id_match,type_at_index,side_at_index,type_match,side_match
+48,10059,DNp20,R,True,10059,True,DNp20,right,True,True
+146,10162,DNp20,L,True,10162,True,DNp20,left,True,True
+306,10331,MN9,L,True,10331,True,MN9,left,True,True
+332,10360,DNa02,R,True,10360,True,DNa02,right,True,True
+489,10527,DNpe017,L,True,10527,True,DNpe017,left,True,True
+706,10763,MDN,R,True,10763,True,MDN,right,True,True
+725,10783,DNp09,L,True,10783,True,DNp09,left,True,True
+1087,11177,DNp09,R,True,11177,True,DNp09,right,True,True
+1196,11288,MDN,L,True,11288,True,MDN,left,True,True
+1240,11332,MDN,R,True,11332,True,MDN,right,True,True
+2194,12348,MDN,L,True,12348,True,MDN,left,True,True
+6367,16949,MN9,R,True,16949,True,MN9,right,True,True
+131957,523769,DNa02,L,True,523769,True,DNa02,left,True,True
+142493,555871,DNpe017,R,True,555871,True,DNpe017,right,True,True

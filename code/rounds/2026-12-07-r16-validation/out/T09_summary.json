@@ -1,0 +1,190 @@
+{
+  "model": {
+    "left_dose_turn": [
+      [
+        0.01,
+        -1.0
+      ],
+      [
+        0.05,
+        -1.0
+      ],
+      [
+        0.1,
+        -1.0
+      ],
+      [
+        0.2,
+        -1.0
+      ],
+      [
+        0.4,
+        -1.0
+      ],
+      [
+        0.8,
+        -1.0
+      ]
+    ],
+    "right_dose_turn": [
+      [
+        0.01,
+        1.0
+      ],
+      [
+        0.05,
+        1.0
+      ],
+      [
+        0.1,
+        1.0
+      ],
+      [
+        0.2,
+        1.0
+      ],
+      [
+        0.4,
+        1.0
+      ],
+      [
+        0.8,
+        1.0
+      ]
+    ],
+    "back_dose_move": [
+      [
+        0.01,
+        -1.0
+      ],
+      [
+        0.05,
+        -1.0
+      ],
+      [
+        0.1,
+        -1.0
+      ],
+      [
+        0.2,
+        -1.0
+      ],
+      [
+        0.4,
+        -1.0
+      ],
+      [
+        0.8,
+        -1.0
+      ]
+    ],
+    "forward_dose_move": [
+      [
+        0.01,
+        1.0
+      ],
+      [
+        0.05,
+        1.0
+      ],
+      [
+        0.1,
+        1.0
+      ],
+      [
+        0.2,
+        1.0
+      ],
+      [
+        0.4,
+        1.0
+      ],
+      [
+        0.8,
+        1.0
+      ]
+    ],
+    "attack_dose": [
+      [
+        0.01,
+        1.0
+      ],
+      [
+        0.05,
+        1.0
+      ],
+      [
+        0.1,
+        1.0
+      ],
+      [
+        0.2,
+        1.0
+      ],
+      [
+        0.4,
+        1.0
+      ],
+      [
+        0.8,
+        1.0
+      ]
+    ]
+  },
+  "checks": {
+    "left_turns_left": true,
+    "right_turns_right": true,
+    "back_moves_back": true,
+    "forward_moves_forward": true,
+    "attack_zero_off": true,
+    "attack_saturates_at_any_dose": true
+  },
+  "engine": {
+    "left": {
+      "dyaw": 15.001831058180386,
+      "forward": 10.226998160151224,
+      "requested_turn": -1.0,
+      "requested_move": 0.5834581292429564,
+      "channel": "left"
+    },
+    "right": {
+      "dyaw": -14.996337894116607,
+      "forward": 0.0,
+      "requested_turn": 1.0,
+      "requested_move": 0.0,
+      "channel": "right"
+    },
+    "forward": {
+      "dyaw": 0.0,
+      "forward": 18.289305295733964,
+      "requested_turn": 0.0,
+      "requested_move": 1.0,
+      "channel": "forward"
+    },
+    "back": {
+      "dyaw": -14.996337810297518,
+      "forward": 0.0,
+      "requested_turn": 1.0,
+      "requested_move": -1.0,
+      "channel": "back"
+    },
+    "back_raw_button": {
+      "forward": -19.417680004877134
+    }
+  },
+  "engine_checks": {
+    "left_dyaw_positive": true,
+    "right_dyaw_negative": true,
+    "forward_moves": true,
+    "back_wired_in_act": false,
+    "engine_supports_back": true
+  },
+  "doses": [
+    0.01,
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8
+  ]
+}

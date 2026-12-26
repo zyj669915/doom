@@ -1,0 +1,83 @@
+{
+  "test": "T00",
+  "run_id": "20261206T223601",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "executable": "D:\\fly\\doomfly\\.venv-neural\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "machine": "AMD64",
+  "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "numpy": "1.26.4",
+  "scipy": "1.10.1",
+  "vizdoom": "1.3.0",
+  "doom_game": "freedoom2.wad",
+  "screen": "320x240 RGB24",
+  "engine_ticks_per_action": 3,
+  "neural_substeps_per_frame": 5,
+  "neural_alpha": 0.75,
+  "neural_gain": 0.9,
+  "min_contacts": 5,
+  "random_seeds": {
+    "t00": 0,
+    "t03": 3107,
+    "t04": 4109,
+    "t05": 5101,
+    "t06": 6101,
+    "t07": 7103,
+    "t08": 8107,
+    "t09": 9109,
+    "t10": 10103,
+    "t11": 11107
+  },
+  "git_commit": "6320fcdf87fb3bf2a5a83854672aaeb5f84d3697",
+  "git_branch": "main",
+  "git_status_count": 1,
+  "git_diff_bytes": 0,
+  "inputs": {
+    "compiled/manifest.json": {
+      "path": "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\manifest.json",
+      "bytes": 207706,
+      "sha256": "6b77b2e91c4e01baafaea01793d1f22475773af4b479284ac3539bed41f6117e"
+    },
+    "compiled/csr_indptr.bin": {
+      "path": "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\csr_indptr.bin",
+      "bytes": 1333608,
+      "sha256": "a29aa0296125a5daa972c12d17711360d01a1209cd9cd9d7ccb1f6959224bcaf"
+    },
+    "compiled/csr_indices.bin": {
+      "path": "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\csr_indices.bin",
+      "bytes": 102331752,
+      "sha256": "a782a694f8aae9009f8d1334e93d4744a17efc85aff2c2221f1611c91d534102"
+    },
+    "compiled/csr_count.bin": {
+      "path": "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\csr_count.bin",
+      "bytes": 51165876,
+      "sha256": "f6e90645447923bb3e11b686ce00e5aa253258a449c6459b61f0fba421439bd3"
+    },
+    "compiled/neuron_sign.bin": {
+      "path": "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\neuron_sign.bin",
+      "bytes": 166700,
+      "sha256": "4373603da9582e76c51d03a28f1356c4ffcefe08abdf7bd23f348c7956cb56bf"
+    },
+    "eye_directions.npz": {
+      "path": "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\eye_directions.npz",
+      "bytes": 51935,
+      "sha256": "6c76a56546050dc7461ecac7d7ff2608ff1b3190b601b368ebecc89c7461dc64"
+    },
+    "upstream/manifest.json": {
+      "path": "D:\\fly\\doomfly\\outputs\\doom\\malecns_v1\\manifest.json",
+      "bytes": 3544,
+      "sha256": "3541b59424bb163d4c7cdf17505ec75ced4d25a6215dd4560551259201e1910a"
+    },
+    "named_scale.npz": {
+      "path": "D:\\doom\\code\\rounds\\2026-12-07-fly-brain-live\\data\\named_scale.npz",
+      "bytes": 1274,
+      "sha256": "76d5efc9abcd349a7c5a960571c8f4587bb23637c3c1e7646afe505273c5b696"
+    },
+    "readout.npz(trained,仅对照)": {
+      "path": "D:\\doom\\code\\rounds\\2026-12-06-doom-vision-r14\\actual_doom_train\\readout.npz",
+      "bytes": 7276,
+      "sha256": "68f634c4903bdbe5aafdb62dfedc4c3efcb6cdfbd7a62edbfa14e58172851d46"
+    }
+  },
+  "missing_inputs": []
+}

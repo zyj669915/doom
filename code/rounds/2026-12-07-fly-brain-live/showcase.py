@@ -1,7 +1,7 @@
 """Render the fly-brain experiment reel: several visual scenes, one GIF.
 
-Decoding is the declared readout from manifest.json (MN9 / DNa02 / DNpe017 /
-MDN) -- the 708-cell VNC pool is no longer used for display.
+Named mode selects one of the two upstream-declared mappings, not the legacy
+mixed grouping. The trained VNC mode is an explicit historical comparison.
 
     python showcase.py --steps 8 --drive trained --out fly_brain_scenes.gif
 """
@@ -13,6 +13,7 @@ from pathlib import Path
 import numpy as np
 
 import named
+from named_runtime import NamedRuntime
 import viz
 from viz import Brain, SCENES, draw_actions, draw_brain, draw_pano, draw_trace, draw_view, new_figure, panorama_image
 from arena import Arena, Layout, sweep
@@ -24,7 +25,8 @@ GOAL_X = 384.
 
 def run_scene(brain, weight, scale, scene, steps, out_dir, drive="trained", yaw_start=0.0):
     layout = Layout(**scene.layout_kwargs)
-    arena = Arena(layout, out_dir / "maps" / scene.key)
+    arena = Arena(layout, out_dir / "maps" / scene.key,enable_attack=True)
+    runtime=NamedRuntime(brain.net,brain.mode)
     frames, trace = [], []
     try:
         if scene.pre_forward > 0 and layout.target:
@@ -40,11 +42,11 @@ def run_scene(brain, weight, scale, scene, steps, out_dir, drive="trained", yaw_
         yaw = yaw_start
         for t in range(steps):
             rgb, stats = sweep(arena, brain.net.directions)
-            state = brain.step(rgb, state, blank=scene.blank)
-            raw = named.activity(state, brain.slot_idx)
+            cmd=runtime.step(rgb,stats['visible_mask'],blank=scene.blank);state=runtime.state
+            raw=cmd['raw']
             norm = named.normalise(raw, scale)
-            ref_turn, ref_forward = brain.command(norm)
-            trained_turn, trained_forward = _trained(brain, state, weight)
+            ref_turn, ref_forward = cmd['turn'],cmd['move']
+            trained_turn, trained_forward = _trained(brain, state, weight) if weight is not None else (0.,0.)
             if drive == "named":
                 turn, forward = ref_turn, ref_forward
             else:
@@ -56,8 +58,7 @@ def run_scene(brain, weight, scale, scene, steps, out_dir, drive="trained", yaw_
                                covered=stats["covered"], turn=turn, forward=forward))
             trace.append(dict(t=t + 1, norm=norm, distance=distance,
                               ref_forward=trained_forward, ref_turn=trained_turn))
-            if not scene.blank:
-                arena.act(np.array([turn, forward]))
+            arena.act(np.array([turn,forward,float(cmd['attack'] if drive=='named' else False)]))
             yaw += 0.10
     finally:
         arena.close()
@@ -70,9 +71,10 @@ def _trained(brain, state, weight):
 
 
 def main(args):
-    brain = Brain()
-    weight = np.load(WEIGHTS)["weight"]
-    scale = named.load_scale(SCALE)
+    brain = Brain(mode=args.mode)
+    weight = np.load(WEIGHTS)["weight"] if args.drive=='trained' else None
+    calibration=named.load_decoder(brain.mode).cal
+    scale={k:calibration['turn_scale' if k in ('left','right') else 'move_scale' if k in ('forward','back') else 'attack_threshold'] for k in brain.slot_idx}
     out_dir = Path(args.out).parent / "work"
     out_dir.mkdir(parents=True, exist_ok=True)
     scenes = SCENES if args.scenes == "all" else [s for s in SCENES if s.key in args.scenes.split(",")]
@@ -91,7 +93,7 @@ def main(args):
             draw_actions(axes["out"], f["norm"], f["raw"], f["distance"],
                          np.isfinite(f["distance"]) and f["distance"] < 75,
                          note=f"覆盖 {f['covered']}/1771 柱 · 驱动={args.drive}",
-                         scale=scale)
+                         scale=scale,slots=brain.slot_specs)
             axes["note"].clear()
             axes["note"].axis("off")
             axes["note"].set_facecolor(viz.BG)
@@ -118,6 +120,7 @@ if __name__ == "__main__":
     p.add_argument("--steps", type=int, default=8)
     p.add_argument("--duration", type=int, default=420)
     p.add_argument("--scenes", default="all")
-    p.add_argument("--drive", default="trained", choices=["trained", "named"])
+    p.add_argument("--drive", default="named", choices=["trained", "named"])
+    p.add_argument('--mode',choices=('biological','bci'),default='biological')
     p.add_argument("--out", default=str(Path(__file__).resolve().parent / "fly_brain_scenes.gif"))
     main(p.parse_args())

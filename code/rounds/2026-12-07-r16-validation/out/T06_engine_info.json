@@ -1,0 +1,57 @@
+{
+  "buttons": [
+    "TURN_LEFT_RIGHT_DELTA",
+    "LOOK_UP_DOWN_DELTA",
+    "MOVE_FORWARD_BACKWARD_DELTA"
+  ],
+  "max_values": {
+    "TURN_LEFT_RIGHT_DELTA": 180.0,
+    "LOOK_UP_DOWN_DELTA": 90.0,
+    "MOVE_FORWARD_BACKWARD_DELTA": 20.0
+  },
+  "tics_default": 3,
+  "yaw_units": "1 deg per button unit per tic（实测）",
+  "positive_button_is_left": false,
+  "engine_turn_sign": 1.0,
+  "signs": {
+    "delta_button_deg_per_unit": -0.9997558554168222,
+    "arena_act_deg_per_unit": 15.001830974361383,
+    "note": "delta 按钮正值使 yaw 减小(右转)；arena.act 的 action[0] 正值使 yaw 增大(左转)，两者符号相反，适配器必须分开处理"
+  },
+  "act_scale": {
+    "turn_deg_at_action1": 15.001830974361383,
+    "forward_units_at_action1": 18.288048165732683
+  },
+  "attack": {
+    "button_available": false,
+    "weapon": 2.0,
+    "ammo": 50.0,
+    "ammo_after": [
+      0.0,
+      0.0,
+      49.0,
+      0.0
+    ],
+    "note": "ATTACK 按钮可发送且弹药减少",
+    "attack_button_enabled": true,
+    "ammo_before": [
+      0.0,
+      0.0,
+      50.0,
+      0.0
+    ],
+    "ammo_decreased": true
+  },
+  "checks": {
+    "zero_static": true,
+    "turn_moves": true,
+    "turn_reverses": true,
+    "forward_moves": true,
+    "back_moves": true,
+    "parallel_both": true,
+    "act_turn_scale": true,
+    "act_forward_scale": true,
+    "right_command_decreases_yaw": true,
+    "attack_button": "OK"
+  }
+}

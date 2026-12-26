@@ -1,0 +1,61 @@
+{
+  "test_id": "T09",
+  "status": "FAIL",
+  "expected": "单侧 DNa02 剂量单调同侧转向；MDN 钳制产生后退且引擎执行倒退；DNpe017 为 BCI 前进通道；MN9 为阈值化开火（非天然攻击）；真实位姿方向与命令一致",
+  "observed": {
+    "checks": {
+      "left_turns_left": true,
+      "right_turns_right": true,
+      "back_moves_back": true,
+      "forward_moves_forward": true,
+      "attack_zero_off": true,
+      "attack_saturates_at_any_dose": true
+    },
+    "engine_checks": {
+      "left_dyaw_positive": true,
+      "right_dyaw_negative": true,
+      "forward_moves": true,
+      "back_wired_in_act": false,
+      "engine_supports_back": true
+    },
+    "engine": {
+      "left": {
+        "dyaw": 15.001831058180386,
+        "forward": 10.226998160151224,
+        "requested_turn": -1.0,
+        "requested_move": 0.5834581292429564,
+        "channel": "left"
+      },
+      "right": {
+        "dyaw": -14.996337894116607,
+        "forward": 0.0,
+        "requested_turn": 1.0,
+        "requested_move": 0.0,
+        "channel": "right"
+      },
+      "forward": {
+        "dyaw": 0.0,
+        "forward": 18.289305295733964,
+        "requested_turn": 0.0,
+        "requested_move": 1.0,
+        "channel": "forward"
+      },
+      "back": {
+        "dyaw": -14.996337810297518,
+        "forward": 0.0,
+        "requested_turn": 1.0,
+        "requested_move": -1.0,
+        "channel": "back"
+      },
+      "back_raw_button": {
+        "forward": -19.417680004877134
+      }
+    },
+    "back_note": "arena.act 把 action[1] clip 到 [0,1]，后退无法通过生产接口执行"
+  },
+  "n": 30,
+  "tolerance": "方向单调、|Δyaw|>1°、位移>3",
+  "run_id": "20261206T230817",
+  "reason": "未通过: back_wired_in_act,attack_saturates_at_any_dose",
+  "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T09_interventions.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T09_summary.json;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\figures\\T09_dose.png"
+}

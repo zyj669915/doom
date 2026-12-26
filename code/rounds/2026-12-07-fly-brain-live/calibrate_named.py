@@ -17,7 +17,7 @@ from viz import Brain, SCENES
 from arena import Arena, Layout, sweep
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE / "data" / "named_scale.npz"
+OUT = HERE / "data" / "named_scale_legacy_diagnostic.npz"
 
 
 def main():
@@ -34,8 +34,8 @@ def main():
                 arena.forward_to(scene.pre_forward)
             state = brain.state(1)
             for _ in range(6):
-                rgb, _ = sweep(arena, brain.net.directions)
-                state = brain.step(rgb, state, blank=scene.blank)
+                rgb, stats = sweep(arena, brain.net.directions)
+                state = brain.step(rgb, state, blank=scene.blank,visible=stats['visible_mask'])
                 act = named.activity(state, idx)
                 for k, v in act.items():
                     samples[k].append(abs(v))

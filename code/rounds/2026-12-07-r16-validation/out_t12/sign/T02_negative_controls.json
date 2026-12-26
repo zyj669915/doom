@@ -1,0 +1,9 @@
+{
+  "transpose_max_abs": 1.799999976158142,
+  "transpose_ratio": 10.208490424752885,
+  "swap_ids_max_abs": 0.231771782040596,
+  "swap_ratio": 1.314466693904814,
+  "flip_edges_max_abs": 1.800000035762787,
+  "flip_ratio": 10.208490762793694,
+  "note": "负对照必须让误差显著高于基线（ratio>>1）"
+}

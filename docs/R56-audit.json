@@ -1,0 +1,282 @@
+{
+  "r48_train": {
+    "rows": 704,
+    "hashes": 704,
+    "sources": 171,
+    "maps": {
+      "1": 86,
+      "2": 123,
+      "3": 5,
+      "5": 1,
+      "6": 2,
+      "7": 4,
+      "8": 2,
+      "9": 27,
+      "10": 90,
+      "12": 9,
+      "13": 1,
+      "14": 102,
+      "15": 105,
+      "16": 1,
+      "21": 1,
+      "22": 1,
+      "23": 2,
+      "24": 51,
+      "25": 1,
+      "26": 24,
+      "27": 63,
+      "28": 3
+    },
+    "classes": {
+      "side": 640,
+      "center": 32,
+      "empty": 32
+    },
+    "side_species": {
+      "Zombieman": 374,
+      "Cacodemon": 94,
+      "DoomImp": 68,
+      "ShotgunGuy": 80,
+      "Demon": 18,
+      "ChaingunGuy": 6
+    }
+  },
+  "r48_dev": {
+    "rows": 160,
+    "hashes": 160,
+    "sources": 82,
+    "maps": {
+      "4": 56,
+      "11": 45,
+      "17": 13,
+      "18": 23,
+      "19": 17,
+      "20": 6
+    },
+    "classes": {
+      "side": 96,
+      "center": 32,
+      "empty": 32
+    },
+    "side_species": {
+      "LostSoul": 16,
+      "Zombieman": 20,
+      "DoomImp": 26,
+      "ShotgunGuy": 24,
+      "ChaingunGuy": 4,
+      "HellKnight": 6
+    }
+  },
+  "r55-real-enemy-trust-v2": {
+    "train": {
+      "frozen": [
+        4,
+        32,
+        5,
+        2,
+        1
+      ],
+      "sup": [
+        28,
+        32,
+        0,
+        0,
+        0
+      ],
+      "shuffle": [
+        10,
+        32,
+        10,
+        0,
+        0
+      ]
+    },
+    "dev": {
+      "frozen": [
+        0,
+        16,
+        0,
+        2,
+        1
+      ],
+      "sup": [
+        4,
+        16,
+        3,
+        6,
+        2
+      ],
+      "shuffle": [
+        4,
+        16,
+        6,
+        6,
+        1
+      ]
+    }
+  },
+  "r55-pathway-pilot-v3": {
+    "train": {
+      "frozen": [
+        4,
+        32,
+        5,
+        2,
+        1
+      ],
+      "sup": [
+        1,
+        32,
+        0,
+        1,
+        0
+      ],
+      "shuffle": [
+        1,
+        32,
+        2,
+        0,
+        0
+      ]
+    },
+    "dev": {
+      "frozen": [
+        0,
+        16,
+        0,
+        2,
+        1
+      ],
+      "sup": [
+        0,
+        16,
+        1,
+        0,
+        0
+      ],
+      "shuffle": [
+        1,
+        16,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "r55_train": {
+    "rows": 64,
+    "hashes": 64,
+    "sources": 55,
+    "maps": {
+      "1": 8,
+      "2": 6,
+      "3": 3,
+      "6": 2,
+      "7": 2,
+      "8": 1,
+      "9": 6,
+      "10": 7,
+      "12": 3,
+      "14": 5,
+      "15": 4,
+      "16": 1,
+      "23": 1,
+      "24": 2,
+      "25": 1,
+      "26": 5,
+      "27": 4,
+      "28": 3
+    },
+    "classes": {
+      "side": 32,
+      "center": 16,
+      "empty": 16
+    },
+    "side_species": {
+      "Zombieman": 12,
+      "ShotgunGuy": 6,
+      "DoomImp": 10,
+      "Cacodemon": 2,
+      "Demon": 2
+    }
+  },
+  "same_hash_set_train": true,
+  "r55_train_in_r48": {
+    "train": 64,
+    "dev": 0
+  },
+  "r55_dev": {
+    "rows": 32,
+    "hashes": 32,
+    "sources": 25,
+    "maps": {
+      "4": 10,
+      "11": 8,
+      "17": 6,
+      "18": 3,
+      "19": 4,
+      "20": 1
+    },
+    "classes": {
+      "side": 16,
+      "center": 8,
+      "empty": 8
+    },
+    "side_species": {
+      "LostSoul": 4,
+      "Zombieman": 4,
+      "HellKnight": 4,
+      "ShotgunGuy": 4
+    }
+  },
+  "same_hash_set_dev": true,
+  "r55_dev_in_r48": {
+    "train": 0,
+    "dev": 32
+  },
+  "time_n_negative_changed": [
+    [
+      2,
+      32,
+      0,
+      0
+    ],
+    [
+      6,
+      32,
+      2,
+      4
+    ],
+    [
+      9,
+      32,
+      5,
+      8
+    ],
+    [
+      14,
+      32,
+      1,
+      2
+    ],
+    [
+      16,
+      32,
+      0,
+      0
+    ],
+    [
+      21,
+      32,
+      0,
+      0
+    ]
+  ],
+  "max_paired_unpaired": 3.427267074584961e-07,
+  "changed_actions_vs_sup": [
+    34,
+    0,
+    0,
+    0
+  ]
+}

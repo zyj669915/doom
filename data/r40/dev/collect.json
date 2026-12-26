@@ -1,0 +1,114 @@
+{
+ "version": "1.3.0",
+ "wad": "a8772e088847032510d97ba2312406a6998f21cbab44d4ff10696faa9c0ecd4b",
+ "episodes": [
+  {
+   "tag": "m04-r0-s403",
+   "frames": 130,
+   "big": 13,
+   "center": 0
+  },
+  {
+   "tag": "m11-r0-s403",
+   "frames": 140,
+   "big": 50,
+   "center": 1
+  },
+  {
+   "tag": "m17-r0-s403",
+   "frames": 81,
+   "big": 18,
+   "center": 0
+  },
+  {
+   "tag": "m18-r0-s403",
+   "frames": 87,
+   "big": 14,
+   "center": 0
+  },
+  {
+   "tag": "m19-r0-s403",
+   "frames": 15,
+   "big": 0,
+   "center": 0
+  },
+  {
+   "tag": "m20-r0-s403",
+   "frames": 250,
+   "big": 0,
+   "center": 0
+  },
+  {
+   "tag": "m04-r1-s403",
+   "frames": 39,
+   "big": 7,
+   "center": 0
+  },
+  {
+   "tag": "m11-r1-s403",
+   "frames": 61,
+   "big": 26,
+   "center": 1
+  },
+  {
+   "tag": "m17-r1-s403",
+   "frames": 250,
+   "big": 0,
+   "center": 0
+  },
+  {
+   "tag": "m18-r1-s403",
+   "frames": 90,
+   "big": 16,
+   "center": 3
+  },
+  {
+   "tag": "m19-r1-s403",
+   "frames": 250,
+   "big": 0,
+   "center": 0
+  },
+  {
+   "tag": "m20-r1-s403",
+   "frames": 250,
+   "big": 0,
+   "center": 0
+  },
+  {
+   "tag": "m04-r2-s403",
+   "frames": 196,
+   "big": 21,
+   "center": 0
+  },
+  {
+   "tag": "m11-r2-s403",
+   "frames": 35,
+   "big": 1,
+   "center": 0
+  },
+  {
+   "tag": "m17-r2-s403",
+   "frames": 163,
+   "big": 16,
+   "center": 0
+  },
+  {
+   "tag": "m18-r2-s403",
+   "frames": 74,
+   "big": 13,
+   "center": 2
+  },
+  {
+   "tag": "m19-r2-s403",
+   "frames": 15,
+   "big": 0,
+   "center": 0
+  },
+  {
+   "tag": "m20-r2-s403",
+   "frames": 250,
+   "big": 0,
+   "center": 0
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "replaced_real_cells": 13580,
+  "flash_rms_graded": 0.1381325125694275,
+  "flash_rms_RNN": 0.03308011218905449,
+  "transfer_scale": 0.23948099961207847,
+  "training_steps": 0,
+  "phases": 4,
+  "steps": 40,
+  "speed_deg_s": 120.0,
+  "phase_seed": 92818,
+  "arms": {
+    "normal_RNN": {
+      "dn_paired_rms": 2.7872194625798083e-06,
+      "modes": {
+        "biological": {
+          "left_raw_R_minus_L": 8.251322469732258e-06,
+          "right_raw_R_minus_L": 8.046981500342554e-06,
+          "paired_effect": 2.0434096938970478e-07,
+          "expected_sign_fraction": 0.5
+        },
+        "bci": {
+          "left_raw_R_minus_L": -3.052586606031582e-05,
+          "right_raw_R_minus_L": -3.1338177910811284e-05,
+          "paired_effect": 8.123118504954612e-07,
+          "expected_sign_fraction": 0.5
+        }
+      }
+    },
+    "graded_T4_T5_replacement": {
+      "dn_paired_rms": 7.654955716610115e-05,
+      "modes": {
+        "biological": {
+          "left_raw_R_minus_L": -0.00010001715758676256,
+          "right_raw_R_minus_L": 0.00019006327813428925,
+          "paired_effect": -0.00029008043572105176,
+          "expected_sign_fraction": 1.0
+        },
+        "bci": {
+          "left_raw_R_minus_L": -0.00011587499554366332,
+          "right_raw_R_minus_L": 0.00010490456448692953,
+          "paired_effect": -0.00022077956003059286,
+          "expected_sign_fraction": 1.0
+        }
+      }
+    }
+  },
+  "scope": "diagnostic clamp T4/T5 only; no new edges, no production change, no claim of realistic graded to RNN transfer"
+}

@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "training_steps": 0,
+  "trained_readout_accesses": 0,
+  "mode_results": {
+    "biological": {
+      "indices": {
+        "left": [
+          523769
+        ],
+        "right": [
+          10360
+        ],
+        "forward": [
+          10783,
+          11177
+        ],
+        "back": [
+          10763,
+          11288,
+          11332,
+          12348
+        ],
+        "attack": [
+          10331,
+          16949
+        ]
+      },
+      "mask_invariance": true,
+      "blank_action": [
+        7.387845471685056e-09,
+        0.0,
+        0.0
+      ],
+      "state_sha256": "3d9b767573e09066d824befdce03fd48528055efd6045b3def35b5b2972627c2"
+    },
+    "bci": {
+      "indices": {
+        "left": [
+          10162
+        ],
+        "right": [
+          10059
+        ],
+        "forward": [
+          10527,
+          555871
+        ],
+        "attack": [
+          10527,
+          555871
+        ]
+      },
+      "mask_invariance": true,
+      "blank_action": [
+        2.0384157834405922e-10,
+        9.715478353853817e-08,
+        0.0
+      ],
+      "state_sha256": "3d9b767573e09066d824befdce03fd48528055efd6045b3def35b5b2972627c2"
+    }
+  },
+  "loads": [
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\eye_directions.npz"
+  ]
+}

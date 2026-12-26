@@ -1,0 +1,47 @@
+{
+  "test_id": "T03",
+  "status": "FAIL",
+  "expected": "A: 6 种均匀色 + 单柱/单眼/带/掩码/亮点/条纹的注入与生产公式逐值一致(<=1e-6)且 S 外为 0；颜色通道顺序正确；B: 真机 sweep 注入一致",
+  "observed": {
+    "max_inj_diff": 3.5321173667907715,
+    "leak_max": 3.5321173667907715,
+    "colour": {
+      "blue_on_R8p": 3.5321173667907715,
+      "green_on_R8p": -0.4678826630115509,
+      "green_on_R8y": 3.5321168899536133,
+      "blue_on_R8y": -0.4678826630115509,
+      "black_l1": -0.4678826630115509,
+      "white_l1": 3.5321176052093506,
+      "red_l1": -0.4678826630115509,
+      "green_l1": 2.132117509841919,
+      "blue_l1": 0.9321174025535583,
+      "neutral_l1": -0.0012238139752298594,
+      "blue_channel_ok": true,
+      "green_channel_ok": true,
+      "white_positive_black_negative": true
+    },
+    "propagation": {
+      "du_max": 3.5321173667907715,
+      "du_nonzero": 3046,
+      "h1_l2": 41.322199282566295,
+      "h12_l2": 63.87595633561942,
+      "h1_max": 0.7487183519637686,
+      "h12_max": 0.9995286609865459,
+      "note": "左眼单独驱动；Δu 只出现在左眼柱对应细胞，h12 的对侧活动属于循环传播而非注入串线"
+    },
+    "engine": {
+      "covered": 1762,
+      "columns": 1771,
+      "max_abs_diff_vs_prod": 2.452554941177368,
+      "goal_drive_mean": 0.06903169304132462,
+      "yaw_error": 0.0,
+      "drift": 0.0
+    },
+    "n_conditions": 13
+  },
+  "n": 13,
+  "tolerance": "|Δu|<=1e-6；S 外<=1e-6（float32 舍入）",
+  "run_id": "20261206T232316",
+  "reason": "注入不一致或串线：max_inj_diff=3.53e+00 leak=3.53e+00",
+  "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out_t12\\lr\\T03_summary.json;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out_t12\\lr\\T03_injection.npz;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\figures_t12\\lr\\T03_input_heatmaps.png"
+}

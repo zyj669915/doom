@@ -1,0 +1,42 @@
+{
+ "MAP21": {
+  "scenes": 33,
+  "monster": 8,
+  "empty": 25
+ },
+ "MAP22": {
+  "scenes": 25,
+  "monster": 0,
+  "empty": 25
+ },
+ "MAP23": {
+  "scenes": 25,
+  "monster": 0,
+  "empty": 25
+ },
+ "MAP24": {
+  "scenes": 25,
+  "monster": 0,
+  "empty": 25
+ },
+ "MAP25": {
+  "scenes": 135,
+  "monster": 110,
+  "empty": 25
+ },
+ "MAP26": {
+  "scenes": 135,
+  "monster": 110,
+  "empty": 25
+ },
+ "MAP27": {
+  "scenes": 135,
+  "monster": 110,
+  "empty": 25
+ },
+ "MAP28": {
+  "scenes": 25,
+  "monster": 0,
+  "empty": 25
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "attract-MAP01": {
+  "scenes": 12,
+  "monster": 0,
+  "empty": 12
+ },
+ "attract-MAP02": {
+  "scenes": 102,
+  "monster": 90,
+  "empty": 12
+ },
+ "attract-MAP03": {
+  "scenes": 12,
+  "monster": 0,
+  "empty": 12
+ },
+ "attract-MAP04": {
+  "scenes": 102,
+  "monster": 90,
+  "empty": 12
+ },
+ "attract-MAP05": {
+  "scenes": 12,
+  "monster": 0,
+  "empty": 12
+ },
+ "attract-MAP06": {
+  "scenes": 12,
+  "monster": 0,
+  "empty": 12
+ },
+ "attract-MAP07": {
+  "scenes": 12,
+  "monster": 0,
+  "empty": 12
+ },
+ "attract-MAP08": {
+  "scenes": 16,
+  "monster": 4,
+  "empty": 12
+ },
+ "attract-MAP09": {
+  "scenes": 12,
+  "monster": 0,
+  "empty": 12
+ },
+ "attract-MAP10": {
+  "scenes": 102,
+  "monster": 90,
+  "empty": 12
+ },
+ "attract-MAP11": {
+  "scenes": 102,
+  "monster": 90,
+  "empty": 12
+ },
+ "attract-MAP12": {
+  "scenes": 12,
+  "monster": 0,
+  "empty": 12
+ },
+ "attract-MAP13": {
+  "scenes": 12,
+  "monster": 0,
+  "empty": 12
+ },
+ "attract-MAP14": {
+  "scenes": 102,
+  "monster": 90,
+  "empty": 12
+ },
+ "attract-MAP15": {
+  "scenes": 102,
+  "monster": 90,
+  "empty": 12
+ },
+ "attract-MAP16": {
+  "scenes": 12,
+  "monster": 0,
+  "empty": 12
+ }
+}

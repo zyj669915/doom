@@ -1,0 +1,22 @@
+{
+  "test_id": "T00",
+  "status": "PASS",
+  "expected": "环境参数完整落盘；named-only 不加载 trained 读出即跑通，毒化后状态哈希不变",
+  "observed": {
+    "plain_sha": "29ffb79517921982",
+    "poison_sha": "29ffb79517921982",
+    "max_abs": 0.7159949541091919,
+    "codes": [
+      0,
+      0
+    ],
+    "source_readout_refs": [
+      "tests/t00_named_only.py:5"
+    ]
+  },
+  "n": 2,
+  "tolerance": "状态哈希完全一致",
+  "run_id": "20261206T223608",
+  "reason": "",
+  "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\baseline\\environment.json;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\logs\\T00_named_only_poison.log"
+}

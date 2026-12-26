@@ -1,0 +1,29 @@
+{
+  "training_steps": 0,
+  "masked_input_invariant": true,
+  "neutral_action": [
+    4.430626021720134e-08,
+    0.0,
+    0.0
+  ],
+  "no_edges": [
+    -0.0,
+    0.0,
+    0.0
+  ],
+  "raw_R_minus_L": {
+    "1": {
+      "biological": -4.943327404305364e-05,
+      "bci": -0.00010668260383681628
+    },
+    "-1": {
+      "biological": 0.0002342895389347177,
+      "bci": 9.644418437915192e-05
+    }
+  },
+  "expected_signs": {
+    "biological": true,
+    "bci": true
+  },
+  "scope": "one held-out phase, real runtime, no Doom engine"
+}

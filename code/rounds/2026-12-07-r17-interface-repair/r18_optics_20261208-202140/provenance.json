@@ -1,0 +1,135 @@
+{
+  "training_steps": 0,
+  "entry": "D:\\doom\\code\\rounds\\2026-12-07-r17-interface-repair\\r18_acceptance.py",
+  "python": "D:\\fly\\doomfly\\.venv-neural\\Scripts\\python.exe",
+  "graph": {
+    "neurons": 166700,
+    "source_edges": 25582938,
+    "threshold_edges": 6242118,
+    "nonzero_edges": 6197663,
+    "min_contacts": 5,
+    "input_cells": 5266,
+    "output_dn_cells": 1314,
+    "vnc_motor_cells": 708,
+    "input_columns": 1769,
+    "readout": "vnc",
+    "readout_cells": 708,
+    "input_counts": {
+      "L1": 1771,
+      "L2": 1773,
+      "L3": 1722
+    },
+    "unmapped_l_cells": {
+      "L1": 5,
+      "L2": 6,
+      "L3": 50
+    },
+    "original_unmapped_l_cells": {
+      "L1": 9,
+      "L2": 12,
+      "L3": 880
+    },
+    "inferred_l3": 830,
+    "inferred_lamina": 840,
+    "graph_manifest_sha256": "6b77b2e91c4e01baafaea01793d1f22475773af4b479284ac3539bed41f6117e",
+    "R8p_blue": 330,
+    "R8y_green": 481,
+    "colour": true,
+    "R7_uv": "undriven: RGB does not measure UV",
+    "reference_srgb": 0.3764705882352941
+  },
+  "alpha": 0.75,
+  "visual_baseline": 0.3764705882352941,
+  "substeps": 5,
+  "files": {
+    "D:\\doom\\code\\rounds\\2026-12-07-r17-interface-repair\\r18_acceptance.py": "3e626d0eaefce6f9dcf075feb116f360adf9be687668ccbce8231c9297cb7078",
+    "D:\\doom\\code\\rounds\\2026-12-07-r17-interface-repair\\hybrid_runtime.py": "2df0d3a4fd1e919478ee19afddca449d1a8b10fc1782e9cbb3f86585f3a8dd4c",
+    "D:\\doom\\code\\rounds\\2026-12-07-r17-interface-repair\\r18_hybrid_direction.json": "bde8a0b0be9e7dd0d6e0998dc391965054fd98d0ddec213286f3ebbe1e1cd000",
+    "D:\\doom\\code\\rounds\\2026-12-06-doom-vision-r14\\arena.py": "1073eb22420e411650e1f0ec693ba5abb427ad29e4211c5a9641993c7ee256a8",
+    "D:\\doom\\code\\rounds\\2026-12-06-doom-vision-r14\\colour_controller.py": "848c2700da3f53e050cb0304b192869240f19c6536fa29f1ed64414daa968944",
+    "D:\\doom\\code\\rounds\\2026-12-06-connectome-rnn-r13\\controller.py": "259f46a0557e77556e5c379aa3aa2445762f062c6ef415072b4ed662a5c9d8b0",
+    "D:\\doom\\code\\rounds\\2026-12-07-fly-brain-live\\named.py": "ff48b9862d9909b65e5a0f3dda3e54166a89229ecd5dd4206813557846506d1d",
+    "D:\\doom\\code\\rounds\\2026-12-07-fly-brain-live\\named_runtime.py": "b972e6a2ca78d869ca94029897663ae5fec7df0e0c494b46a93eea75bebb8e29",
+    "D:\\doom\\code\\rounds\\2026-12-07-fly-brain-live\\data\\named_calibration_v2.json": "a7106f3aee38557178ffb3af7d836905ca8d80052404fc6806a34161f7235aa6",
+    "D:\\fly\\doomfly\\outputs\\doom\\malecns_v1\\manifest.json": "3541b59424bb163d4c7cdf17505ec75ced4d25a6215dd4560551259201e1910a",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\eye_directions.npz": "6c76a56546050dc7461ecac7d7ff2608ff1b3190b601b368ebecc89c7461dc64",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\optic_lobe_r5_net.npz": "974dbb7de79e869eee0640d3736403356109488470afb2e9d4b3e0efda8161ef",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\manifest.json": "6b77b2e91c4e01baafaea01793d1f22475773af4b479284ac3539bed41f6117e",
+    "D:\\fly\\doomfly\\.venv-neural\\Lib\\site-packages\\vizdoom\\freedoom2.wad": "a8772e088847032510d97ba2312406a6998f21cbab44d4ff10696faa9c0ecd4b",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\column_hex.bin": "4a7ac13bdd806bf40e3eb12080e19df5e5702f680e7584761bf04d8da9c979d3",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\column_kind.bin": "e707e062f35558fdf01d08b2d631f08e3306aef6b6fa6340144f77771793b7d1",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\column_side.bin": "a7f0a58704fb4a44323483a0577282671637e472cf2d87db908c1ea166350df3",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\csr_count.bin": "f6e90645447923bb3e11b686ce00e5aa253258a449c6459b61f0fba421439bd3",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\csr_indices.bin": "a782a694f8aae9009f8d1334e93d4744a17efc85aff2c2221f1611c91d534102",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\csr_indptr.bin": "a29aa0296125a5daa972c12d17711360d01a1209cd9cd9d7ccb1f6959224bcaf",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\neuron_body_id.bin": "6b6b40c3bddf84b1281ef0b18db06927c2bf61c5f4cb32a4219ec9b7839dc2e5",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\neuron_class.bin": "866fe72c18c2760103ed7f235b98eb8df0e12f517d1aff7ad0d00ccd26ff8597",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\neuron_column.bin": "38a05c4c16569db054b98c29756e3849b473fa7f2ff9e2a54546648cee98598c",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\neuron_nt.bin": "5e956bb12bec8a5ff48440fe5f0bc92d36e65c9a856d46f885f45b2bd7fa7139",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\neuron_nt_source.bin": "13da129bd965c7d321281101d3d78d3b6b6d5f015422c37e7b6c3afceeb6c3f1",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\neuron_partition.bin": "e645a5c680b993a4e4fdaed37da3d90a2760f41d163b3f93d261a97a828009f4",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\neuron_position_source.bin": "d3c92e93ed6918817c809ddd862a4ec5506ab2ed6fc1b9469f53fe72426016f7",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\neuron_position_um.bin": "5311de4aad2dc55add67943003da886a18f5cf78d3541973f6e4f6d017bfef1a",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\neuron_side.bin": "53b325913b1545242b07f817e73957f701f304405832ea1ab8e4ea720fc8d767",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\neuron_sign.bin": "4373603da9582e76c51d03a28f1356c4ffcefe08abdf7bd23f348c7956cb56bf",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\neuron_superclass.bin": "488443e7cf15c1919415c0c7247ec89ef78fc0ee9431f84b266bc32a86c892c9",
+    "D:\\fly\\connectome_raw\\remote_r5\\diagnostics\\2026-12-01-full-vision-r5\\compiled\\neuron_type.bin": "4af34959d1fdefc38191b8c22a06594dac3a6133a859ce5aa01d7dfb0e6d0a33"
+  },
+  "decoder_calibration": {
+    "schema": "named-activation-v2",
+    "baseline": 0.3764705882352941,
+    "substeps": 5,
+    "graph_manifest_sha256": "6b77b2e91c4e01baafaea01793d1f22475773af4b479284ac3539bed41f6117e",
+    "training_steps": 0,
+    "method": "fixed visual stimulus bank, no actions/rewards/targets",
+    "modes": {
+      "biological": {
+        "turn_scale": 0.0001059998852724675,
+        "move_scale": 0.0028242833017429777,
+        "attack_threshold": 3.828406875072687e-06
+      },
+      "bci": {
+        "turn_scale": 0.0011003886029357084,
+        "move_scale": 0.00025083611872105387,
+        "attack_threshold": 0.00022689413344778586
+      }
+    },
+    "audit": {
+      "biological": {
+        "calibration_samples": 24,
+        "heldout": 24,
+        "turn_saturation": 0.08333333333333333,
+        "move_saturation": 0.08333333333333333,
+        "attack_positive_dev": 9,
+        "attack_above_threshold_heldout": 7,
+        "neutral_raw": {
+          "left": -1.0836492293775368e-11,
+          "right": -1.1594130169823025e-11,
+          "forward": -1.2334884502696042e-10,
+          "back": -1.2759092827413498e-11,
+          "attack": 7.975776665497666e-14
+        }
+      },
+      "bci": {
+        "calibration_samples": 24,
+        "heldout": 24,
+        "turn_saturation": 0.08333333333333333,
+        "move_saturation": 0.16666666666666666,
+        "attack_positive_dev": 8,
+        "attack_above_threshold_heldout": 5,
+        "neutral_raw": {
+          "left": -3.4315529584549864e-11,
+          "right": -3.2853726683601536e-11,
+          "forward": 1.8563750363298492e-11,
+          "attack": 1.8563750363298492e-11
+        }
+      }
+    }
+  },
+  "graded_transfer_scale": 0.23948099961207847,
+  "model_classes": {
+    "original": "NamedRuntime",
+    "graded-t4t5": "GradedT4T5Runtime"
+  },
+  "action_scope": "noncombat movement only; game event recorded but never submitted"
+}

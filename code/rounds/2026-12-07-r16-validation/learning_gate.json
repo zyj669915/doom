@@ -1,0 +1,67 @@
+{
+  "gate": "NOT_READY",
+  "levels": {
+    "L0_基础": {
+      "tests": {
+        "T00": "PASS",
+        "T12": "PASS"
+      },
+      "status": "PASS"
+    },
+    "L1_结构": {
+      "tests": {
+        "T01": "PASS",
+        "T02": "PASS"
+      },
+      "status": "PASS"
+    },
+    "L2_传递": {
+      "tests": {
+        "T03": "PASS",
+        "T04": "PASS"
+      },
+      "status": "PASS"
+    },
+    "L3_可控": {
+      "tests": {
+        "T05": "PASS",
+        "T06": "PASS",
+        "T07": "PASS"
+      },
+      "status": "PASS"
+    },
+    "L4_功能": {
+      "tests": {
+        "T08": "FAIL",
+        "T09": "FAIL"
+      },
+      "status": "FAIL"
+    },
+    "L5_闭环": {
+      "tests": {
+        "T10": "FAIL",
+        "T11": "PASS"
+      },
+      "status": "FAIL"
+    }
+  },
+  "blockers": [
+    {
+      "test": "T08",
+      "status": "FAIL",
+      "reason": "turn 方向正确率 0.38（目标≥0.90）；raw DNa02 符号正确率 0.50；静止组 turn=0.000；饱和比例均值 0.00"
+    },
+    {
+      "test": "T09",
+      "status": "FAIL",
+      "reason": "未通过: back_wired_in_act,attack_saturates_at_any_dose"
+    },
+    {
+      "test": "T10",
+      "status": "FAIL",
+      "reason": "真实命令非零步数 20/20，位姿位移 0.00、Δyaw 0.00；强制动作位移 108.71（接口通路正常）"
+    }
+  ],
+  "criteria": "五级门槛全部 PASS 才 READY；L4 未过只能称“接口可控”，不得称“自主行动”",
+  "timestamp": "20261206T232841"
+}

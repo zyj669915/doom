@@ -1,0 +1,10 @@
+{
+  "data_collection_status": "PREPARED_NOT_RUN",
+  "training_steps": 0,
+  "number_trials": 0,
+  "optics": [],
+  "optical_pairs": [],
+  "feedback": [],
+  "comparisons": [],
+  "behavior": []
+}

@@ -1,0 +1,12 @@
+{
+ "episode": "m26-r35-s4110",
+ "raw_episode_counts": {
+  "dev_right": 3,
+  "dev_left": 5,
+  "dev_empty": 71,
+  "train_empty": 79,
+  "train_center": 3,
+  "train_right": 2,
+  "train_left": 3
+ }
+}

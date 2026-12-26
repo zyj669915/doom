@@ -1,0 +1,32 @@
+{
+  "neurons": 166700,
+  "edges_source": 25582938,
+  "edges_kept": 6242118,
+  "nnz_ref": 6197663,
+  "nnz_prod": 6197663,
+  "structural_missing": 0,
+  "structural_extra": 0,
+  "max_abs": 8.65275907591112e-08,
+  "max_rel": 9.614176751012354e-08,
+  "rms": 2.752330229668948e-09,
+  "max_weight": 0.9000000000000001,
+  "row_sum_ref_median": 0.9,
+  "row_sum_prod_median": 0.8999999761581421,
+  "row_sum_gain": 0.9,
+  "orientation": "W[post, pre]，即 W @ h 沿 pre→post 传播",
+  "dtype_prod": "float32",
+  "controls": {
+    "transpose_max_abs": 1.799999976158142,
+    "transpose_ratio": 20802612.904931773,
+    "swap_ids_max_abs": 0.231771782040596,
+    "swap_ratio": 2678588.1821884755,
+    "flip_edges_max_abs": 1.800000035762787,
+    "flip_ratio": 20802613.59378309,
+    "note": "负对照必须让误差显著高于基线（ratio>>1）"
+  },
+  "negative_controls_detected": true,
+  "rtol": 1e-05,
+  "atol": 1e-08,
+  "official_raw_edges": "BLOCKED：官方 syn-points(13.1 GB)/edges 原始表不在本地，仅能与编译图核对",
+  "compiled_manifest_sha256": "6b77b2e91c4e01baafaea01793d1f22475773af4b479284ac3539bed41f6117e"
+}

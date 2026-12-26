@@ -1,0 +1,124 @@
+{
+  "test_id": "T06",
+  "status": "PASS",
+  "expected": "零指令静止；±转向反向且|Δyaw|>1°；前进/后退位移方向正确；同一 tic 可并行；act() 标度约 15°/19 单位；右转命令使 yaw 减小；攻击按钮如实报告",
+  "observed": {
+    "checks": {
+      "zero_static": true,
+      "turn_moves": true,
+      "turn_reverses": true,
+      "forward_moves": true,
+      "back_moves": true,
+      "parallel_both": true,
+      "act_turn_scale": true,
+      "act_forward_scale": true,
+      "right_command_decreases_yaw": true,
+      "attack_button": "OK"
+    },
+    "failed": [],
+    "buttons": [
+      "TURN_LEFT_RIGHT_DELTA",
+      "LOOK_UP_DOWN_DELTA",
+      "MOVE_FORWARD_BACKWARD_DELTA"
+    ],
+    "turn_pos": {
+      "label": "turn_+20",
+      "turn": 20.0,
+      "pitch": 0.0,
+      "forward": 0.0,
+      "tics": 1,
+      "yaw0": 0.01647949219133693,
+      "yaw1": 340.0213623838549,
+      "delta_yaw": -19.995117108336444,
+      "displacement": 0.0,
+      "forward_component": 0.0,
+      "lateral_component": 0.0,
+      "pose_changed": true
+    },
+    "turn_neg": {
+      "label": "turn_-20",
+      "turn": -20.0,
+      "pitch": 0.0,
+      "forward": 0.0,
+      "tics": 3,
+      "yaw0": 340.0213623838549,
+      "yaw1": 40.023193368693626,
+      "delta_yaw": 60.001830984838705,
+      "displacement": 0.0,
+      "forward_component": 0.0,
+      "lateral_component": 0.0,
+      "pose_changed": true
+    },
+    "forward": {
+      "label": "forward_+20",
+      "turn": 0.0,
+      "pitch": 0.0,
+      "forward": 20.0,
+      "tics": 1,
+      "yaw0": 40.023193368693626,
+      "yaw1": 40.023193368693626,
+      "delta_yaw": 0.0,
+      "displacement": 5.898560018245934,
+      "forward_component": 5.898559808293097,
+      "lateral_component": -0.0015737975651006764,
+      "pose_changed": true
+    },
+    "back": {
+      "label": "forward_-20",
+      "turn": 0.0,
+      "pitch": 0.0,
+      "forward": -20.0,
+      "tics": 3,
+      "yaw0": 40.023193368693626,
+      "yaw1": 40.023193368693626,
+      "delta_yaw": 0.0,
+      "displacement": 19.216846768929884,
+      "forward_component": -19.216846245400966,
+      "lateral_component": 0.004485660455703311,
+      "pose_changed": true
+    },
+    "both": {
+      "label": "turn+forward",
+      "turn": 20.0,
+      "pitch": 0.0,
+      "forward": 20.0,
+      "tics": 1,
+      "yaw0": 40.023193368693626,
+      "yaw1": 20.02807617653815,
+      "delta_yaw": -19.995117192155476,
+      "displacement": 6.035819990886526,
+      "forward_component": 5.670675286738712,
+      "lateral_component": -2.0675020567719473,
+      "pose_changed": true
+    },
+    "act": {
+      "turn_deg_at_action1": 15.001830974361383,
+      "forward_units_at_action1": 18.288048165732683
+    },
+    "attack": {
+      "button_available": false,
+      "weapon": 2.0,
+      "ammo": 50.0,
+      "ammo_after": [
+        0.0,
+        0.0,
+        49.0,
+        0.0
+      ],
+      "note": "ATTACK 按钮可发送且弹药减少",
+      "attack_button_enabled": true,
+      "ammo_before": [
+        0.0,
+        0.0,
+        50.0,
+        0.0
+      ],
+      "ammo_decreased": true
+    }
+  },
+  "n": 7,
+  "tolerance": "位移>3 单位、|Δyaw|>1°",
+  "run_id": "20261206T224438",
+  "reason": "",
+  "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T06_engine_actions.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T06_engine_info.json;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\figures\\T06_trajectories.png"
+}

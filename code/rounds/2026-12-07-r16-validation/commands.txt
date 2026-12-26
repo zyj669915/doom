@@ -1,0 +1,17 @@
+﻿command,note
+"# R16 实际运行命令（Windows, pwsh）",
+python t00_env.py,环境冻结 + named-only 隔离
+python t00_named_only.py --steps 10 --tag plain,无训练读出的具名模式
+python t00_named_only.py --steps 10 --poison,毒化 readout.npz 后仍须成功
+python t01_identity.py,身份/索引全量校验
+python t02_matrix.py,独立重构稀疏矩阵
+python t03_vision.py,视觉注入映射
+python t04_dynamics.py,单步 oracle + 传播因果
+python t05_decoder.py,解码适配器
+python t06_engine.py,真实引擎动作方向
+python t07_calibration.py,标定与左右偏置
+python t08_okr.py,视动反应
+python t09_behaviour.py,单侧激活/自由运动
+python t10_closedloop.py,闭环因果
+python t11_baseline.py,未训练基线
+python t12_negative.py,验收器自身负对照

@@ -26,7 +26,7 @@ MIN_DELTA = 6.0
 STRICT_COVERAGE = os.environ.get('R14_STRICT_COVERAGE','0')=='1'
 FOV = float(os.environ.get('R14_FOV','120'))
 NEUTRAL_RGB = 96/255
-INTERFACE_VERSION = 'r15-proportional-mask-fov'
+INTERFACE_VERSION = 'r17-signed-actions-mask'
 
 
 def angular_pulse(error,rate,limit):
@@ -54,6 +54,7 @@ class Layout:
     start_yaw: int=0
     obstacle_y: int|None=None
     target: bool=True
+    dormant_enemy: tuple[int,int]|None=None
 
 
 def pack(entries,path):
@@ -95,6 +96,9 @@ def make_map(layout,where):
         polygon([(140,y-38),(140,y+38),(164,y+38),(164,y-38)],['R14BLOCK']*4,True)
     lines.extend(['sector {heightfloor=0; heightceiling=128; texturefloor="R14BASE"; textureceiling="R14BASE"; lightlevel=255;}',
         f'thing {{x=48.0; y={layout.start_y}.0; angle={layout.start_yaw%360}; type=1; skill1=true; skill2=true; skill3=true; skill4=true; skill5=true; single=true;}}'])
+    if layout.dormant_enemy is not None:
+        x,y=layout.dormant_enemy
+        lines.append(f'thing {{x={x}.0; y={y}.0; angle=180; type=3001; dormant=true; skill1=true; skill2=true; skill3=true; skill4=true; skill5=true; single=true;}}')
     pack([('MAP01',b''),('TEXTMAP','\n'.join(lines).encode()),('ENDMAP',b''),('TX_START',b''),
           ('R14WALL',texture((96,96,96))),('R14BASE',texture((96,96,96))),
           ('R14GOAL',texture((45,240,95))),('R14BLOCK',texture((210,48,55))),('TX_END',b'')],path)
@@ -102,8 +106,9 @@ def make_map(layout,where):
 
 
 class Arena:
-    def __init__(self,layout,where):
+    def __init__(self,layout,where,enable_attack=False):
         self.layout=layout;self.where=where
+        self.enable_attack=bool(enable_attack);self.pending_yaw=0.;self.pending_move=0.;self._closed=False
         wad=make_map(layout,where)
         game=self.game=vzd.DoomGame()
         game.set_seed(layout.seed);game.set_doom_game_path(str(Path(vzd.__file__).parent/'freedoom2.wad'))
@@ -112,28 +117,34 @@ class Arena:
         game.set_window_visible(False);game.set_sound_enabled(False);game.set_render_hud(False);game.set_render_weapon(False)
         game.set_screen_format(vzd.ScreenFormat.RGB24);game.set_screen_resolution(vzd.ScreenResolution.RES_320X240)
         game.set_mode(vzd.Mode.PLAYER);game.set_episode_timeout(0)
-        game.set_available_buttons([vzd.Button.TURN_LEFT_RIGHT_DELTA,vzd.Button.LOOK_UP_DOWN_DELTA,vzd.Button.MOVE_FORWARD_BACKWARD_DELTA])
+        buttons=[vzd.Button.TURN_LEFT_RIGHT_DELTA,vzd.Button.LOOK_UP_DOWN_DELTA,vzd.Button.MOVE_FORWARD_BACKWARD_DELTA]
+        if self.enable_attack:buttons.append(vzd.Button.ATTACK)
+        game.set_available_buttons(buttons)
         game.set_button_max_value(vzd.Button.TURN_LEFT_RIGHT_DELTA,180)
         game.set_button_max_value(vzd.Button.LOOK_UP_DOWN_DELTA,90)
         game.set_button_max_value(vzd.Button.MOVE_FORWARD_BACKWARD_DELTA,20)
         game.add_game_args('+freelook 1')
         try:
             game.init()
-        except UnicodeDecodeError as error:
-            raise RuntimeError(error.object.decode('gb18030',errors='replace')) from error
-        game.new_episode();self.warmup();self.settle()
-        # ZDoom interpolates the fov cvar over several tics, so a single tic
-        # right after the command still reports an intermediate value.
-        game.send_game_command(f'fov {FOV:g}')
-        for _ in range(40):
-            self._pulse(tics=1)
-            self.actual_fov=float(self.camera()[5])
-            if abs(self.actual_fov-FOV)<1.:
-                break
-        if abs(self.actual_fov-FOV)>1.:
-            game.close()
-            raise RuntimeError(f'FOV request {FOV:g} not applied; measured {self.actual_fov:g}')
-        self.calibrate()
+            game.new_episode();self.warmup();self.settle()
+            # ZDoom interpolates the FOV after the console command.
+            game.send_game_command(f'fov {FOV:g}')
+            for _ in range(40):
+                self._pulse(tics=1)
+                self.actual_fov=float(self.camera()[5])
+                if abs(self.actual_fov-FOV)<1.:
+                    break
+            if abs(self.actual_fov-FOV)>1.:
+                raise RuntimeError(f'FOV request {FOV:g} not applied; measured {self.actual_fov:g}')
+            self.calibrate()
+        except BaseException as error:
+            # If initialization or calibration fails, the constructor never
+            # returns to the caller's finally block. Close this instance here.
+            try:self.close()
+            except Exception:pass
+            if isinstance(error,UnicodeDecodeError):
+                raise RuntimeError(error.object.decode('gb18030',errors='replace')) from error
+            raise
 
     def value(self,k): return float(self.game.get_game_variable(getattr(vzd.GameVariable,k)))
     def pose(self): return np.array([self.value(k) for k in ('POSITION_X','POSITION_Y','ANGLE','PITCH')])
@@ -143,13 +154,16 @@ class Arena:
         # Static world; camera sweeps never include a translation command. Let
         # inertial motion decay before the first observation of an action step.
         for _ in range(45):
-            self.game.make_action([0,0,0],1)
+            self._pulse(tics=1)
             if np.hypot(self.value('VELOCITY_X'),self.value('VELOCITY_Y'))<.002:
                 return
         raise RuntimeError('Player did not settle')
 
-    def _pulse(self,turn=0.,pitch=0.,forward=0.,tics=TICS):
-        self.game.make_action([float(turn),float(pitch),float(forward)],tics)
+    def _pulse(self,turn=0.,pitch=0.,forward=0.,tics=TICS,attack=False):
+        action=[float(turn),float(pitch),float(forward)]
+        if getattr(self,'enable_attack',False):action.append(float(bool(attack)))
+        elif attack:raise RuntimeError('Game attack button was not enabled')
+        self.game.make_action(action,tics)
 
     def turn_to(self,target,tol=1.2,tries=14):
         """Closed-loop yaw with signed rate and fine 1-tic corrections."""
@@ -184,11 +198,12 @@ class Arena:
         pulse. The 6.2 gain is an initial estimate; remeasure each settled
         increment and do not continue moving after the requested distance.
         """
-        distance=float(np.clip(distance,0.,40.))
+        signed=float(np.clip(distance,-40.,40.));direction=1. if signed>=0 else -1.
+        distance=abs(signed)
         self.last_forward_pulses=[]
         self.settle()
         if distance<=.2:return 0.
-        start=self.pose();heading=np.deg2rad(start[2]);axis=np.array([np.cos(heading),np.sin(heading)])
+        start=self.pose();heading=np.deg2rad(start[2]);axis=direction*np.array([np.cos(heading),np.sin(heading)])
         tolerance=max(.2,.05*distance)
         moved=0.;gain=6.2;stalled=0
         # v=20 for 1 tic moved 6.1 units in the engine audit. Cap the first
@@ -202,11 +217,11 @@ class Arena:
             # no artificial minimum-distance jump or unbounded retries.
             value=float(np.clip(min(gain*remaining,remaining/response_bound),1.,20.))
             before=self.pose()
-            self._pulse(forward=value,tics=1)
+            self._pulse(forward=direction*value,tics=1)
             self.settle()
             after=self.pose();delta=float((after[:2]-before[:2])@axis)
             moved=float((after[:2]-start[:2])@axis)
-            self.last_forward_pulses.append(dict(value=value,tics=1,requested_remaining=remaining,settled_delta=delta))
+            self.last_forward_pulses.append(dict(value=direction*value,tics=1,requested_remaining=direction*remaining,settled_delta=direction*delta))
             if delta<.015:
                 stalled+=1
                 if stalled>=2:break
@@ -216,12 +231,12 @@ class Arena:
                 # Never increase the maximum allowed jump from one noisy pulse.
                 response_bound=max(response_bound,1.1*delta/value)
                 if delta>remaining:gain=min(gain,.8*value/delta)
-        return float(max(0.,moved))
+        return float(direction*max(0.,moved))
 
     def warmup(self,tics=30):
         """The engine swallows actions while the level is still starting up."""
         for _ in range(tics):
-            self.game.make_action([0,0,0],1)
+            self._pulse(tics=1)
 
     def calibrate(self):
         before=self.pose()
@@ -250,15 +265,29 @@ class Arena:
             raise RuntimeError('Camera calibration changed the start pose')
 
     def act(self,action):
-        # The controller was trained on a 15 deg / 19 unit step scale.
-        target=self.value('ANGLE')+float(np.clip(action[0],-1,1))*15.
-        yaw_error=self.turn_to(target,tol=1.2)
-        requested=float(np.clip(action[1],0,1))*19.
+        """World-positive yaw is left; signed movement is forward/back; optional game event."""
+        action=np.asarray(action,dtype=float)
+        if action.shape not in ((2,),(3,)) or not np.isfinite(action).all():raise ValueError('Expected finite turn, move[, game attack]')
+        turn,move=map(float,np.clip(action[:2],-1,1));attack=bool(action[2]) if len(action)==3 else False
+        if attack and not getattr(self,'enable_attack',False):raise RuntimeError('Game attack button was not enabled')
+        # Accumulate sub-resolution commands rather than silently discard them
+        # or round every small sign to a large turn. Exact zero clears residue.
+        self.pending_yaw=float(np.clip(getattr(self,'pending_yaw',0.)+15.*turn,-15.,15.)) if turn!=0 else 0.
+        requested_yaw=self.pending_yaw;before=self.value('ANGLE');yaw_error=requested_yaw
+        if abs(requested_yaw)>=.8:
+            yaw_error=self.turn_to(before+requested_yaw,tol=.6)
+            self.pending_yaw=float(np.clip(yaw_error,-.8,.8))
+        self.pending_move=float(np.clip(getattr(self,'pending_move',0.)+19.*move,-19.,19.)) if move!=0 else 0.
+        requested=self.pending_move
         moved=self.forward_to(requested)
+        self.pending_move=float(np.clip(requested-moved,-.2,.2)) if move!=0 else 0.
+        if attack:self._pulse(attack=True,tics=1)
         self.settle()
-        self.last_act=dict(requested_distance=requested,settled_forward=moved,yaw_error=float(yaw_error),pulses=self.last_forward_pulses)
+        self.last_act=dict(requested_distance=requested,settled_forward=moved,yaw_error=float(yaw_error),requested_yaw=requested_yaw,pending_yaw=self.pending_yaw,pending_move=self.pending_move,attack_requested=attack,pulses=self.last_forward_pulses)
 
-    def close(self): self.game.close()
+    def close(self):
+        if not getattr(self,'_closed',False):
+            self.game.close();self._closed=True
 
 
 def project_views(directions,views,base_yaw):

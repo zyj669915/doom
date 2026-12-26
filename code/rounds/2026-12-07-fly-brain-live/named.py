@@ -18,6 +18,73 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(r"D:\fly\doomfly\outputs\doom\malecns_v1")
+HERE=Path(__file__).resolve().parent
+
+# These are the two distinct upstream mappings. The continuous RNN is not a
+# spike simulator: h is an activation proxy, never a firing-rate claim.
+MODE_SLOTS={
+    'biological':{'left':('DNa02','L'),'right':('DNa02','R'),'forward':('DNp09',None),'back':('MDN',None),'attack':('MN9',None)},
+    'bci':{'left':('DNp20','L'),'right':('DNp20','R'),'forward':('DNpe017',None),'attack':('DNpe017',None)},
+}
+
+def slot_specs(mode):
+    labels={'left':'左转','right':'右转','forward':'前进','back':'后退','attack':'开火'}
+    return [dict(key=k,label=labels[k],cell=typ,mode='bio' if mode=='biological' else 'BCI',**({'side':side} if side else {})) for k,(typ,side) in MODE_SLOTS[mode].items()]
+
+
+def resolve_mode(net,mode,root=ROOT):
+    """Resolve manifest body IDs against the graph actually being simulated."""
+    if mode not in MODE_SLOTS:raise ValueError('Unknown named mode')
+    data=json.loads((Path(root)/'manifest.json').read_text(encoding='utf-8'))
+    ids=np.asarray(net.body_ids);lookup={int(b):i for i,b in enumerate(ids)}
+    result={}
+    for key,(typ,side) in MODE_SLOTS[mode].items():
+        rows=[r for r in data['readouts'] if r['type']==typ and (side is None or r['side']==side)]
+        if not rows:raise ValueError(f'No manifest cells for {key}/{typ}')
+        result[key]=np.array([lookup[int(r['id'])] for r in rows],np.int64)
+    return result
+
+
+def group_scores(state,indices):
+    """Sum the signed continuous states; raw group differences are preserved."""
+    h=np.asarray(state)
+    if h.ndim==2:
+        if h.shape[1]!=1:raise ValueError('Decode one agent at a time')
+        h=h[:,0]
+    return {k:float(np.sum(h[v],dtype=np.float64)) for k,v in indices.items()}
+
+
+class NamedDecoder:
+    """Fixed, non-trained continuous-state interface. World turn >0 means left.
+
+    Direction is differenced BEFORE final clipping. Speed and event scales are
+    separate, calibrated without game action labels. The event is an explicit
+    threshold-crossing proxy, not a biological spike or a learned game policy.
+    """
+    def __init__(self,mode,calibration):
+        if mode not in MODE_SLOTS:raise ValueError('Unknown named mode')
+        self.mode=mode;self.cal=dict(calibration)
+        for k in ('turn_scale','move_scale','attack_threshold'):
+            if not np.isfinite(self.cal[k]) or self.cal[k]<=0:raise ValueError(f'Invalid {k}')
+        self.above=False
+
+    def reset(self):self.above=False
+
+    def decode(self,raw):
+        if not all(np.isfinite(raw[k]) for k in MODE_SLOTS[self.mode]):raise ValueError('Non-finite named state')
+        turn_raw=raw['right']-raw['left']
+        move_raw=max(0.,raw['forward'])-(max(0.,raw['back']) if self.mode=='biological' else 0.)
+        # Upstream R-L is right-positive; Arena uses left-positive yaw.
+        turn=float(np.clip(-turn_raw/self.cal['turn_scale'],-1,1))
+        move=float(np.clip(move_raw/self.cal['move_scale'],-1 if self.mode=='biological' else 0,1))
+        above=raw['attack']>=self.cal['attack_threshold']
+        attack=bool(above and not self.above);self.above=bool(above)
+        return dict(turn=turn,move=move,attack=attack,raw_turn_right_positive=turn_raw,raw_move=move_raw,raw=dict(raw))
+
+
+def load_decoder(mode,path=HERE/'data'/'named_calibration_v2.json'):
+    document=json.loads(Path(path).read_text(encoding='utf-8'))
+    return NamedDecoder(mode,document['modes'][mode])
 
 # slot -> which declared cells feed it, and which mode the upstream file calls it
 SLOTS = [
@@ -77,7 +144,5 @@ def normalise(values, scale):
 
 
 def command(norm):
-    """Turn from the DNa02 pair, forward from DNpe017 (upstream BCI mapping)."""
-    turn = float(np.clip(norm.get("right", 0.0) - norm.get("left", 0.0), -1, 1))
-    forward = float(np.clip(norm.get("forward", 0.0), 0, 1))
-    return turn, forward
+    """Fail closed: display-normalized values must never drive the game."""
+    raise RuntimeError('Legacy mixed decoder is retired; use NamedRuntime with raw state')

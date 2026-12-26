@@ -1,0 +1,39 @@
+{
+  "plain": {
+    "tag": "plain",
+    "poison": false,
+    "steps": 10,
+    "finite": true,
+    "state_sha16": "29ffb79517921982",
+    "max_abs": 0.7159949541091919,
+    "raw": {
+      "attack": 2.7293617677059956e-06,
+      "left": -0.0001307035272475332,
+      "right": -0.0001583332777954638,
+      "forward": 0.0001809445966500789,
+      "back": -3.0276153211161727e-05
+    },
+    "readout_loaded": false
+  },
+  "poison": {
+    "tag": "run",
+    "poison": true,
+    "steps": 10,
+    "finite": true,
+    "state_sha16": "29ffb79517921982",
+    "max_abs": 0.7159949541091919,
+    "raw": {
+      "attack": 2.7293617677059956e-06,
+      "left": -0.0001307035272475332,
+      "right": -0.0001583332777954638,
+      "forward": 0.0001809445966500789,
+      "back": -3.0276153211161727e-05
+    },
+    "readout_loaded": false
+  },
+  "codes": [
+    0,
+    0
+  ],
+  "sha_match": true
+}

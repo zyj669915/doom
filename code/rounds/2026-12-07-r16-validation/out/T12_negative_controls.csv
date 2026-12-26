@@ -1,0 +1,8 @@
+﻿test,corrupt,description,exit_code,reported_status,detected,reason
+t00_named_only.py,trained,具名模式回退训练读出,1,,True,poison-guard 拦截
+t01_identity.py,index,互换两个具名细胞的 index,1,FAIL,True,未通过项: all_id_match; 动作细胞数=10
+t02_matrix.py,sign,翻转 0.1% 边的符号,1,FAIL,True,缺边=0 多边=0 max_rel=1.959e-01 负对照检出=False
+t02_matrix.py,transpose,W 转置（post/pre 颠倒）,1,FAIL,True,缺边=5241418 多边=5241418 max_rel=2.000e+00 负对照检出=False
+t03_vision.py,lr,左右眼列镜像,1,FAIL,True,注入不一致或串线：max_inj_diff=3.53e+00 leak=3.53e+00
+t03_vision.py,truncate,只保留前 10% 视野列,1,FAIL,True,注入不一致或串线：max_inj_diff=3.53e+00 leak=2.72e-08
+t05_decoder.py,action,解码时交换 L/R,1,FAIL,True,9 条不符合

@@ -1,0 +1,20 @@
+{
+  "test_id": "T02",
+  "status": "FAIL",
+  "expected": "结构完全一致；max_rel<=1e-5；转置/换ID/翻符号三种负对照都必须被检出",
+  "observed": {
+    "max_abs": 1.799999976158142,
+    "max_rel": 1.9999999735090463,
+    "rms": 0.06276592889589536,
+    "missing": 5241418,
+    "extra": 5241418,
+    "transpose_ratio": 4.807088439178356e-08,
+    "nnz_ref": 6197663,
+    "nnz_prod": 6197663
+  },
+  "n": 6197663,
+  "tolerance": "max_rel<=1e-5",
+  "run_id": "20261206T232306",
+  "reason": "缺边=5241418 多边=5241418 max_rel=2.000e+00 负对照检出=False",
+  "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out_t12\\transpose\\T02_edge_diff.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out_t12\\transpose\\T02_matrix_summary.json;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out_t12\\transpose\\T02_negative_controls.json"
+}

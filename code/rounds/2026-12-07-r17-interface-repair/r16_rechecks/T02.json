@@ -1,0 +1,20 @@
+{
+  "test_id": "T02",
+  "status": "PASS",
+  "expected": "结构完全一致；max_rel<=1e-5；转置/换ID/翻符号三种负对照都必须被检出",
+  "observed": {
+    "max_abs": 8.65275907591112e-08,
+    "max_rel": 9.614176751012354e-08,
+    "rms": 2.752330229668948e-09,
+    "missing": 0,
+    "extra": 0,
+    "transpose_ratio": 20802612.904931773,
+    "nnz_ref": 6197663,
+    "nnz_prod": 6197663
+  },
+  "n": 6197663,
+  "tolerance": "max_rel<=1e-5",
+  "run_id": "20261207T000117",
+  "reason": "",
+  "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r17-interface-repair\\r16_rechecks\\T02_edge_diff.csv;D:\\doom\\code\\rounds\\2026-12-07-r17-interface-repair\\r16_rechecks\\T02_matrix_summary.json;D:\\doom\\code\\rounds\\2026-12-07-r17-interface-repair\\r16_rechecks\\T02_negative_controls.json"
+}

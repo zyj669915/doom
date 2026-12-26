@@ -1,0 +1,14 @@
+{
+  "eye_columns": 1771,
+  "left": 879,
+  "right": 892,
+  "grid": "1771 眼柱 × RGB",
+  "engine": {
+    "covered": 1762,
+    "columns": 1771,
+    "max_abs_diff_vs_prod": 2.452554941177368,
+    "goal_drive_mean": 0.06903169304132462,
+    "yaw_error": 0.0,
+    "drift": 0.0
+  }
+}

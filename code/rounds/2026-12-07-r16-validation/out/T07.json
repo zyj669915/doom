@@ -1,0 +1,59 @@
+{
+  "test_id": "T07",
+  "status": "PASS",
+  "expected": "A 方案在等量 L=R 时产生非零偏置、镜像不对称；B 方案零偏置、镜像对称、留出集饱和<20%；反例复现",
+  "observed": {
+    "equal_activity": {
+      "A": 0.1769714189055691,
+      "B": 0.0,
+      "C": 0.0
+    },
+    "mirror": {
+      "A": {
+        "original": 0.05784903599096003,
+        "mirrored": 0.1756179064920902,
+        "symmetric": false,
+        "sign_flips": false
+      },
+      "B": {
+        "original": -0.11776887050113016,
+        "mirrored": 0.11776887050113016,
+        "symmetric": true,
+        "sign_flips": true
+      },
+      "C": {
+        "original": -5.000000000000006e-06,
+        "mirrored": 5.000000000000006e-06,
+        "symmetric": true,
+        "sign_flips": true
+      }
+    },
+    "counterexample": {
+      "sL": 8e-05,
+      "sR": 4e-05,
+      "rL": 4e-05,
+      "rR": 3.5e-05,
+      "raw_turn": -5.000000000000006e-06,
+      "modeA_turn": 0.3749999999999999,
+      "modeB_turn": -0.06250000000000007,
+      "direction_inverted_in_A": true
+    },
+    "sign_flips_A_vs_B": 0,
+    "saturation": {
+      "A": 0.4375,
+      "B": 0.3125,
+      "C": 0.0
+    },
+    "heldout_saturation": {
+      "A": 0.0,
+      "B": 0.0,
+      "C": 0.0
+    },
+    "per_channel_ratio": 1.3539428378111382
+  },
+  "n": 8,
+  "tolerance": "|bias|<=1e-12；饱和<20%",
+  "run_id": "20261206T224600",
+  "reason": "标尺算术正确；但全集饱和率 B=0.31，功能量程不足（L/R 同时饱和导致 turn 恒为 0）",
+  "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T07_calibration.json;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T07_heldout.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\figures\\T07_scale_comparison.png"
+}

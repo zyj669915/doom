@@ -1,0 +1,174 @@
+{
+  "set_check": {
+    "inputs_ref": 5266,
+    "inputs_prod": 5266,
+    "inputs_same": true,
+    "blue_same": true,
+    "green_same": true,
+    "columns": 1769,
+    "inferred_l3": 830
+  },
+  "conditions": {
+    "black": {
+      "shape": [
+        1,
+        1771,
+        3
+      ],
+      "max_abs_inj_diff": 0.4678826928138733
+    },
+    "white": {
+      "shape": [
+        1,
+        1771,
+        3
+      ],
+      "max_abs_inj_diff": 3.5321173667907715
+    },
+    "red": {
+      "shape": [
+        1,
+        1771,
+        3
+      ],
+      "max_abs_inj_diff": 0.4678826928138733
+    },
+    "green": {
+      "shape": [
+        1,
+        1771,
+        3
+      ],
+      "max_abs_inj_diff": 2.13211727142334
+    },
+    "blue": {
+      "shape": [
+        1,
+        1771,
+        3
+      ],
+      "max_abs_inj_diff": 0.9321172833442688
+    },
+    "neutral": {
+      "shape": [
+        1,
+        1771,
+        3
+      ],
+      "max_abs_inj_diff": 0.0012238025665283203
+    },
+    "single_column": {
+      "shape": [
+        1,
+        1771,
+        3
+      ],
+      "max_abs_inj_diff": 3.5321173667907715
+    },
+    "left_eye_only": {
+      "shape": [
+        1,
+        1771,
+        3
+      ],
+      "max_abs_inj_diff": 3.5321173667907715,
+      "injected_outside_allowed": 2.718478597785179e-08,
+      "allowed_cells": 2991
+    },
+    "band_0_20deg": {
+      "shape": [
+        1,
+        1771,
+        3
+      ],
+      "max_abs_inj_diff": 3.5321173667907715,
+      "injected_outside_allowed": 2.718478597785179e-08,
+      "allowed_cells": 595
+    },
+    "mask_left": {
+      "shape": [
+        1,
+        1771,
+        3
+      ],
+      "max_abs_inj_diff": 3.5321173667907715,
+      "injected_outside_allowed": 0.0,
+      "allowed_cells": 3086
+    },
+    "spot_left": {
+      "shape": [
+        1,
+        1771,
+        3
+      ],
+      "max_abs_inj_diff": 3.5321173667907715,
+      "injected_outside_allowed": 2.718478597785179e-08,
+      "allowed_cells": 165
+    },
+    "spot_right": {
+      "shape": [
+        1,
+        1771,
+        3
+      ],
+      "max_abs_inj_diff": 3.5321173667907715,
+      "injected_outside_allowed": 2.718478597785179e-08,
+      "allowed_cells": 146
+    },
+    "grating": {
+      "shape": [
+        10,
+        1771,
+        3
+      ],
+      "max_abs_inj_diff": 2.6817665100097656
+    }
+  },
+  "leak_max": 2.718478597785179e-08,
+  "colour": {
+    "blue_on_R8p": 3.5321173667907715,
+    "green_on_R8p": -0.4678826630115509,
+    "green_on_R8y": 3.5321168899536133,
+    "blue_on_R8y": -0.4678826630115509,
+    "black_l1": -0.03145280480384827,
+    "white_l1": 0.2374420166015625,
+    "red_l1": -0.03145280480384827,
+    "green_l1": 0.14332883059978485,
+    "blue_l1": 0.06266037374734879,
+    "neutral_l1": -8.22693036752753e-05,
+    "blue_channel_ok": true,
+    "green_channel_ok": true,
+    "white_positive_black_negative": true
+  },
+  "propagation": {
+    "du_max": 3.5321173667907715,
+    "du_nonzero": 711,
+    "h1_l2": 19.964262828198287,
+    "h12_l2": 30.28691894496607,
+    "h1_max": 0.7487183519637686,
+    "h12_max": 0.9995286609865459,
+    "note": "左眼单独驱动；Δu 只出现在左眼柱对应细胞，h12 的对侧活动属于循环传播而非注入串线"
+  },
+  "coverage": {
+    "eye_columns": 1771,
+    "left": 879,
+    "right": 892,
+    "grid": "1771 眼柱 × RGB",
+    "engine": {
+      "covered": 1762,
+      "columns": 1771,
+      "max_abs_diff_vs_prod": 1.6108942031860352,
+      "goal_drive_mean": 0.003937502857297659,
+      "yaw_error": 0.0,
+      "drift": 0.0
+    }
+  },
+  "baseline_interface": {
+    "ui_baseline": 0.3764705882352941,
+    "constructor_default": 0.5,
+    "constant_offset_vs_default": 0.3882819414138794,
+    "note": "ColourConnectome 默认 baseline=0.5，R15 可视化入口用 96/255；两者差一个常量注入（4*(linear(0.3765)-linear(0.5))≈-0.388），R16 统一按 UI 用法验收，并记录该接口不一致"
+  },
+  "n_conditions": 13,
+  "tolerance": 1e-06
+}

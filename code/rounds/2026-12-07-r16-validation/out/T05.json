@@ -1,0 +1,23 @@
+{
+  "test_id": "T05",
+  "status": "PASS",
+  "expected": "8 组向量、5 通道单调性、越界/NaN/缺标尺/空组异常、真实 index 注入全链路均符合预注册规则",
+  "observed": {
+    "cases": 27,
+    "failed": 0,
+    "first_fail": null,
+    "edge": {
+      "clip_right_3": true,
+      "clip_forward_neg": true,
+      "clip_attack_2": true,
+      "nan_raises": true,
+      "missing_scale_raises": true,
+      "empty_group_raises": true
+    }
+  },
+  "n": 27,
+  "tolerance": "逐值相等",
+  "run_id": "20261206T224312",
+  "reason": "",
+  "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T05_decoder_cases.csv"
+}

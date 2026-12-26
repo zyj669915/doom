@@ -1,0 +1,1579 @@
+{
+  "steps": 40,
+  "cumulative_yaw": 0.0,
+  "saturated_steps": 0,
+  "total_movement": 18.228515625,
+  "actual_runtime": "AdaptiveTurnRuntime",
+  "condition": "frozen",
+  "training_steps": 0,
+  "input_source": "live Doom panorama",
+  "initial_pose": [
+    48.0,
+    0.0,
+    0.01647949219133693,
+    0.0031757354736328125
+  ],
+  "map_sha256": "b8b54155b9d3f99eeb5dc137ab98483408a9a2f1785c6d57c9bcf07dcf970010",
+  "rows": [
+    {
+      "step": 0,
+      "observed_raw": {
+        "left": 4.3605290557025e-05,
+        "right": 4.0087939851218835e-05,
+        "forward": 4.903916033072164e-05,
+        "back": 1.2237231885592337e-05,
+        "attack": 3.8707236083013186e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": -3.517350705806166e-06,
+        "reference_right_minus_left": -3.517350705806166e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.013030537135710632
+      ],
+      "dx": 0.0595703125,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        48.0,
+        0.0,
+        0.01647949219133693,
+        0.019655227661132812
+      ],
+      "pose_after": [
+        48.0595703125,
+        0.0,
+        0.01647949219133693,
+        0.019655227661132812
+      ]
+    },
+    {
+      "step": 1,
+      "observed_raw": {
+        "left": 6.827769539086148e-05,
+        "right": 6.515171844512224e-05,
+        "forward": 8.328018884640187e-05,
+        "back": 2.7718388537323335e-05,
+        "attack": 2.3370149904167192e-07
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": -3.1259769457392395e-06,
+        "reference_right_minus_left": -3.1259769457392395e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.019672884896068724
+      ],
+      "dx": 0.4169921875,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        48.0595703125,
+        0.0,
+        0.01647949219133693,
+        0.03613471984863281
+      ],
+      "pose_after": [
+        48.4765625,
+        0.0,
+        0.01647949219133693,
+        0.03613471984863281
+      ]
+    },
+    {
+      "step": 2,
+      "observed_raw": {
+        "left": 5.195146150072105e-05,
+        "right": 5.3862197091802955e-05,
+        "forward": 8.260160575446207e-05,
+        "back": 2.3134740558816702e-05,
+        "attack": 1.1606578809164603e-07
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 1.9107355910819024e-06,
+        "reference_right_minus_left": 1.9107355910819024e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.021055559532199196
+      ],
+      "dx": 0.357421875,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        48.4765625,
+        0.0,
+        0.01647949219133693,
+        0.05261421203613281
+      ],
+      "pose_after": [
+        48.833984375,
+        0.0,
+        0.01647949219133693,
+        0.05261421203613281
+      ]
+    },
+    {
+      "step": 3,
+      "observed_raw": {
+        "left": 4.51488776889164e-05,
+        "right": 4.985575651517138e-05,
+        "forward": 8.364534005522728e-05,
+        "back": 2.0367505385365803e-05,
+        "attack": 9.722309712856259e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.706878826254979e-06,
+        "reference_right_minus_left": 4.706878826254979e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.02240491760540106
+      ],
+      "dx": 0.4169921875,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        48.833984375,
+        0.0,
+        0.01647949219133693,
+        0.06909370422363281
+      ],
+      "pose_after": [
+        49.2509765625,
+        0.0,
+        0.01647949219133693,
+        0.06909370422363281
+      ]
+    },
+    {
+      "step": 4,
+      "observed_raw": {
+        "left": 4.273867671145126e-05,
+        "right": 4.8270932893501595e-05,
+        "forward": 8.439801968052052e-05,
+        "back": 1.9425339814915787e-05,
+        "attack": 8.627548098161242e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 5.5322561820503324e-06,
+        "reference_right_minus_left": 5.5322561820503324e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.023005015051254775
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        49.2509765625,
+        0.0,
+        0.01647949219133693,
+        0.08557319641113281
+      ],
+      "pose_after": [
+        49.7275390625,
+        0.0,
+        0.01647949219133693,
+        0.08557319641113281
+      ]
+    },
+    {
+      "step": 5,
+      "observed_raw": {
+        "left": 4.0980004996526986e-05,
+        "right": 4.651280687539838e-05,
+        "forward": 8.489493484375998e-05,
+        "back": 1.8782119241222972e-05,
+        "attack": 8.122961858703093e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 5.532801878871396e-06,
+        "reference_right_minus_left": 5.532801878871396e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.023408705338354745
+      ],
+      "dx": 0.4169921875,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        49.7275390625,
+        0.0,
+        0.01647949219133693,
+        0.10205268859863281
+      ],
+      "pose_after": [
+        50.14453125,
+        0.0,
+        0.01647949219133693,
+        0.10205268859863281
+      ]
+    },
+    {
+      "step": 6,
+      "observed_raw": {
+        "left": 3.962941627833061e-05,
+        "right": 4.4936445192433894e-05,
+        "forward": 8.527427053195424e-05,
+        "back": 1.8225948679173598e-05,
+        "attack": 7.842031024551943e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 5.3070289141032845e-06,
+        "reference_right_minus_left": 5.3070289141032845e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.0237399420275588
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        50.14453125,
+        0.0,
+        0.01647949219133693,
+        0.11853218078613281
+      ],
+      "pose_after": [
+        50.62109375,
+        0.0,
+        0.01647949219133693,
+        0.11853218078613281
+      ]
+    },
+    {
+      "step": 7,
+      "observed_raw": {
+        "left": 3.861016011796892e-05,
+        "right": 4.366163193481043e-05,
+        "forward": 8.558324043406174e-05,
+        "back": 1.776142744347453e-05,
+        "attack": 7.686649894367292e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 5.051471816841513e-06,
+        "reference_right_minus_left": 5.051471816841513e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.02401381368106084
+      ],
+      "dx": 0.4169921875,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        50.62109375,
+        0.0,
+        0.01647949219133693,
+        0.1350116729736328
+      ],
+      "pose_after": [
+        51.0380859375,
+        0.0,
+        0.01647949219133693,
+        0.1350116729736328
+      ]
+    },
+    {
+      "step": 8,
+      "observed_raw": {
+        "left": 3.782141357078217e-05,
+        "right": 4.266432370059192e-05,
+        "forward": 8.583465023548342e-05,
+        "back": 1.738280479912646e-05,
+        "attack": 7.612242214349862e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.842910129809752e-06,
+        "reference_right_minus_left": 4.842910129809752e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.024236890610128452
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        51.0380859375,
+        0.0,
+        0.01647949219133693,
+        0.1514911651611328
+      ],
+      "pose_after": [
+        51.5146484375,
+        0.0,
+        0.01647949219133693,
+        0.1514911651611328
+      ]
+    },
+    {
+      "step": 9,
+      "observed_raw": {
+        "left": 3.720726817846298e-05,
+        "right": 4.1901468648575246e-05,
+        "forward": 8.603575770393945e-05,
+        "back": 1.7081137684726855e-05,
+        "attack": 7.588381123468935e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.694200470112264e-06,
+        "reference_right_minus_left": 4.694200470112264e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.024414909076811788
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        51.5146484375,
+        0.0,
+        0.01647949219133693,
+        0.1679706573486328
+      ],
+      "pose_after": [
+        51.9912109375,
+        0.0,
+        0.01647949219133693,
+        0.1679706573486328
+      ]
+    },
+    {
+      "step": 10,
+      "observed_raw": {
+        "left": 3.672862294479273e-05,
+        "right": 4.131849709665403e-05,
+        "forward": 8.619469554105308e-05,
+        "back": 1.6843131788846222e-05,
+        "attack": 7.59320322174517e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.589874151861295e-06,
+        "reference_right_minus_left": 4.589874151861295e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.024555455789228808
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        51.9912109375,
+        0.0,
+        0.01647949219133693,
+        0.1844501495361328
+      ],
+      "pose_after": [
+        52.4677734375,
+        0.0,
+        0.01647949219133693,
+        0.1844501495361328
+      ]
+    },
+    {
+      "step": 11,
+      "observed_raw": {
+        "left": 3.635429311543703e-05,
+        "right": 4.0868177165975794e-05,
+        "forward": 8.632012759335339e-05,
+        "back": 1.665538502493291e-05,
+        "attack": 7.610861985085648e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.513884050538763e-06,
+        "reference_right_minus_left": 4.513884050538763e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.02466634367927169
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        52.4677734375,
+        0.0,
+        0.01647949219133693,
+        0.2009296417236328
+      ],
+      "pose_after": [
+        52.9443359375,
+        0.0,
+        0.01647949219133693,
+        0.2009296417236328
+      ]
+    },
+    {
+      "step": 12,
+      "observed_raw": {
+        "left": 3.606036625569686e-05,
+        "right": 4.051678843097761e-05,
+        "forward": 8.641912063467316e-05,
+        "back": 1.650698595767608e-05,
+        "attack": 7.632575815819109e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.45642217528075e-06,
+        "reference_right_minus_left": 4.45642217528075e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.024753938329717673
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        52.9443359375,
+        0.0,
+        0.01647949219133693,
+        0.2174091339111328
+      ],
+      "pose_after": [
+        53.4208984375,
+        0.0,
+        0.01647949219133693,
+        0.2174091339111328
+      ]
+    },
+    {
+      "step": 13,
+      "observed_raw": {
+        "left": 3.582862700568512e-05,
+        "right": 4.024030204163864e-05,
+        "forward": 8.649737537780311e-05,
+        "back": 1.6389359188906383e-05,
+        "attack": 7.654180222971263e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.411675035953522e-06,
+        "reference_right_minus_left": 4.411675035953522e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.024823294513560405
+      ],
+      "dx": 0.4169921875,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        53.4208984375,
+        0.0,
+        0.01647949219133693,
+        0.2338886260986328
+      ],
+      "pose_after": [
+        53.837890625,
+        0.0,
+        0.01647949219133693,
+        0.2338886260986328
+      ]
+    },
+    {
+      "step": 14,
+      "observed_raw": {
+        "left": 3.564548751455732e-05,
+        "right": 4.002122295787558e-05,
+        "forward": 8.655928104417399e-05,
+        "back": 1.6295925888698548e-05,
+        "attack": 7.673853019696253e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.375735443318263e-06,
+        "reference_right_minus_left": 4.375735443318263e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.024878295712088487
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        53.837890625,
+        0.0,
+        0.01647949219133693,
+        0.2503681182861328
+      ],
+      "pose_after": [
+        54.314453125,
+        0.0,
+        0.01647949219133693,
+        0.2503681182861328
+      ]
+    },
+    {
+      "step": 15,
+      "observed_raw": {
+        "left": 3.550083783920854e-05,
+        "right": 3.9846880099503323e-05,
+        "forward": 8.660837193019688e-05,
+        "back": 1.622161971681635e-05,
+        "attack": 7.691109260576923e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.34604226029478e-06,
+        "reference_right_minus_left": 4.34604226029478e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.024921987171025676
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        54.314453125,
+        0.0,
+        0.01647949219133693,
+        0.2668476104736328
+      ],
+      "pose_after": [
+        54.791015625,
+        0.0,
+        0.01647949219133693,
+        0.2668476104736328
+      ]
+    },
+    {
+      "step": 16,
+      "observed_raw": {
+        "left": 3.5386205126997083e-05,
+        "right": 3.970752004534006e-05,
+        "forward": 8.664727647555992e-05,
+        "back": 1.616242070667795e-05,
+        "attack": 7.705778060085322e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.321314918342978e-06,
+        "reference_right_minus_left": 4.321314918342978e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.024956722905730797
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        54.791015625,
+        0.0,
+        0.01647949219133693,
+        0.2833271026611328
+      ],
+      "pose_after": [
+        55.267578125,
+        0.0,
+        0.01647949219133693,
+        0.2833271026611328
+      ]
+    },
+    {
+      "step": 17,
+      "observed_raw": {
+        "left": 3.529499372234568e-05,
+        "right": 3.9595648559043184e-05,
+        "forward": 8.667810470797122e-05,
+        "back": 1.6115202924993355e-05,
+        "attack": 7.717683914165718e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.300654836697504e-06,
+        "reference_right_minus_left": 4.300654836697504e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.02498435682405893
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        55.267578125,
+        0.0,
+        0.01647949219133693,
+        0.2998065948486328
+      ],
+      "pose_after": [
+        55.744140625,
+        0.0,
+        0.01647949219133693,
+        0.2998065948486328
+      ]
+    },
+    {
+      "step": 18,
+      "observed_raw": {
+        "left": 3.52223651134409e-05,
+        "right": 3.9505546737927943e-05,
+        "forward": 8.670255920151249e-05,
+        "back": 1.6077482086984674e-05,
+        "attack": 7.727272333113433e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.2831816244870424e-06,
+        "reference_right_minus_left": 4.2831816244870424e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.025006371376038044
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        55.744140625,
+        0.0,
+        0.01647949219133693,
+        0.3162860870361328
+      ],
+      "pose_after": [
+        56.220703125,
+        0.0,
+        0.01647949219133693,
+        0.3162860870361328
+      ]
+    },
+    {
+      "step": 19,
+      "observed_raw": {
+        "left": 3.5164543078280985e-05,
+        "right": 3.943302726838738e-05,
+        "forward": 8.672193871461786e-05,
+        "back": 1.6047377130234963e-05,
+        "attack": 7.73509576390552e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.268484190106392e-06,
+        "reference_right_minus_left": 4.268484190106392e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.02502389244760496
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        56.220703125,
+        0.0,
+        0.01647949219133693,
+        0.3327655792236328
+      ],
+      "pose_after": [
+        56.697265625,
+        0.0,
+        0.01647949219133693,
+        0.3327655792236328
+      ]
+    },
+    {
+      "step": 20,
+      "observed_raw": {
+        "left": 3.5118348023388535e-05,
+        "right": 3.937454675906338e-05,
+        "forward": 8.67373491928447e-05,
+        "back": 1.602325710337027e-05,
+        "attack": 7.741409291384116e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.256198735674843e-06,
+        "reference_right_minus_left": 4.256198735674843e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.025037889097681506
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        56.697265625,
+        0.0,
+        0.01647949219133693,
+        0.3492450714111328
+      ],
+      "pose_after": [
+        57.173828125,
+        0.0,
+        0.01647949219133693,
+        0.3492450714111328
+      ]
+    },
+    {
+      "step": 21,
+      "observed_raw": {
+        "left": 3.508120425976813e-05,
+        "right": 3.9327180274995044e-05,
+        "forward": 8.674963464727625e-05,
+        "back": 1.6003884411475156e-05,
+        "attack": 7.746496777372158e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.2459760152269155e-06,
+        "reference_right_minus_left": 4.2459760152269155e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.025049098364934238
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        57.173828125,
+        0.0,
+        0.01647949219133693,
+        0.3657245635986328
+      ],
+      "pose_after": [
+        57.650390625,
+        0.0,
+        0.01647949219133693,
+        0.3657245635986328
+      ]
+    },
+    {
+      "step": 22,
+      "observed_raw": {
+        "left": 3.50515401805751e-05,
+        "right": 3.928883234038949e-05,
+        "forward": 8.675947174197063e-05,
+        "back": 1.598834342075861e-05,
+        "attack": 7.75055042367967e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.2372921598143876e-06,
+        "reference_right_minus_left": 4.2372921598143876e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.025058084037651723
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        57.650390625,
+        0.0,
+        0.01647949219133693,
+        0.3822040557861328
+      ],
+      "pose_after": [
+        58.126953125,
+        0.0,
+        0.01647949219133693,
+        0.3822040557861328
+      ]
+    },
+    {
+      "step": 23,
+      "observed_raw": {
+        "left": 3.502782783471048e-05,
+        "right": 3.92575966543518e-05,
+        "forward": 8.676724792167079e-05,
+        "back": 1.5975873566276277e-05,
+        "attack": 7.753795117082518e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.229768819641322e-06,
+        "reference_right_minus_left": 4.229768819641322e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.025065252594067434
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        58.126953125,
+        0.0,
+        0.01647949219133693,
+        0.3986835479736328
+      ],
+      "pose_after": [
+        58.603515625,
+        0.0,
+        0.01647949219133693,
+        0.3986835479736328
+      ]
+    },
+    {
+      "step": 24,
+      "observed_raw": {
+        "left": 3.500879029161297e-05,
+        "right": 3.923240365111269e-05,
+        "forward": 8.677348887431435e-05,
+        "back": 1.5965829334163573e-05,
+        "attack": 7.756388242796675e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.223613359499723e-06,
+        "reference_right_minus_left": 4.223613359499723e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.02507101872409632
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        58.603515625,
+        0.0,
+        0.01647949219133693,
+        0.4151630401611328
+      ],
+      "pose_after": [
+        59.080078125,
+        0.0,
+        0.01647949219133693,
+        0.4151630401611328
+      ]
+    },
+    {
+      "step": 25,
+      "observed_raw": {
+        "left": 3.499344165902585e-05,
+        "right": 3.921191819244996e-05,
+        "forward": 8.677846199134365e-05,
+        "back": 1.5957725736370776e-05,
+        "attack": 7.7585038837924e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.218476533424109e-06,
+        "reference_right_minus_left": 4.218476533424109e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.02507564882434654
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        59.080078125,
+        0.0,
+        0.01647949219133693,
+        0.4316425323486328
+      ],
+      "pose_after": [
+        59.556640625,
+        0.0,
+        0.01647949219133693,
+        0.4316425323486328
+      ]
+    },
+    {
+      "step": 26,
+      "observed_raw": {
+        "left": 3.498120349831879e-05,
+        "right": 3.919521259376779e-05,
+        "forward": 8.67824928718619e-05,
+        "back": 1.595119829289615e-05,
+        "attack": 7.760192133332566e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.214009095449001e-06,
+        "reference_right_minus_left": 4.214009095449001e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.02507938723259559
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        59.556640625,
+        0.0,
+        0.01647949219133693,
+        0.4481220245361328
+      ],
+      "pose_after": [
+        60.033203125,
+        0.0,
+        0.01647949219133693,
+        0.4481220245361328
+      ]
+    },
+    {
+      "step": 27,
+      "observed_raw": {
+        "left": 3.4971330023836344e-05,
+        "right": 3.9181661122711375e-05,
+        "forward": 8.678572885401081e-05,
+        "back": 1.59459257247363e-05,
+        "attack": 7.761526177318956e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.210331098875031e-06,
+        "reference_right_minus_left": 4.210331098875031e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.025082399873113455
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        60.033203125,
+        0.0,
+        0.01647949219133693,
+        0.4646015167236328
+      ],
+      "pose_after": [
+        60.509765625,
+        0.0,
+        0.01647949219133693,
+        0.4646015167236328
+      ]
+    },
+    {
+      "step": 28,
+      "observed_raw": {
+        "left": 3.496331555652432e-05,
+        "right": 3.9170517993625253e-05,
+        "forward": 8.678825906827115e-05,
+        "back": 1.5941656783979852e-05,
+        "attack": 7.762605136463208e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.207202437100932e-06,
+        "reference_right_minus_left": 4.207202437100932e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.02508480726440192
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        60.509765625,
+        0.0,
+        0.01647949219133693,
+        0.4810810089111328
+      ],
+      "pose_after": [
+        60.986328125,
+        0.0,
+        0.01647949219133693,
+        0.4810810089111328
+      ]
+    },
+    {
+      "step": 29,
+      "observed_raw": {
+        "left": 3.495696000754833e-05,
+        "right": 3.916155401384458e-05,
+        "forward": 8.679030906932894e-05,
+        "back": 1.5938199567244737e-05,
+        "attack": 7.763530263105167e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.204594006296247e-06,
+        "reference_right_minus_left": 4.204594006296247e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.025086757216727706
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        60.986328125,
+        0.0,
+        0.01647949219133693,
+        0.4975605010986328
+      ],
+      "pose_after": [
+        61.462890625,
+        0.0,
+        0.01647949219133693,
+        0.4975605010986328
+      ]
+    },
+    {
+      "step": 30,
+      "observed_raw": {
+        "left": 3.495174314593896e-05,
+        "right": 3.915421257261187e-05,
+        "forward": 8.679198799654841e-05,
+        "back": 1.5935408555378672e-05,
+        "attack": 7.764265319565311e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.202469426672906e-06,
+        "reference_right_minus_left": 4.202469426672906e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.025088339897573777
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        61.462890625,
+        0.0,
+        0.01647949219133693,
+        0.5140399932861328
+      ],
+      "pose_after": [
+        61.939453125,
+        0.0,
+        0.01647949219133693,
+        0.5140399932861328
+      ]
+    },
+    {
+      "step": 31,
+      "observed_raw": {
+        "left": 3.494751945254393e-05,
+        "right": 3.914819171768613e-05,
+        "forward": 8.679335587657988e-05,
+        "back": 1.593311890246696e-05,
+        "attack": 7.764872833604386e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.200672265142202e-06,
+        "reference_right_minus_left": 4.200672265142202e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.02508963492804785
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        61.939453125,
+        0.0,
+        0.01647949219133693,
+        0.5305194854736328
+      ],
+      "pose_after": [
+        62.416015625,
+        0.0,
+        0.01647949219133693,
+        0.5305194854736328
+      ]
+    },
+    {
+      "step": 32,
+      "observed_raw": {
+        "left": 3.494417615002021e-05,
+        "right": 3.9143247704487294e-05,
+        "forward": 8.679442544234917e-05,
+        "back": 1.593126262378064e-05,
+        "attack": 7.765362397549325e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.199071554467082e-06,
+        "reference_right_minus_left": 4.199071554467082e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.025090670888021766
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        62.416015625,
+        0.0,
+        0.01647949219133693,
+        0.5469989776611328
+      ],
+      "pose_after": [
+        62.892578125,
+        0.0,
+        0.01647949219133693,
+        0.5469989776611328
+      ]
+    },
+    {
+      "step": 33,
+      "observed_raw": {
+        "left": 3.494147676974535e-05,
+        "right": 3.913936598110013e-05,
+        "forward": 8.679529855726287e-05,
+        "back": 1.592975922903861e-05,
+        "attack": 7.765756393496304e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.197889211354777e-06,
+        "reference_right_minus_left": 4.197889211354777e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.02509151234385386
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        62.892578125,
+        0.0,
+        0.01647949219133693,
+        0.5634784698486328
+      ],
+      "pose_after": [
+        63.369140625,
+        0.0,
+        0.01647949219133693,
+        0.5634784698486328
+      ]
+    },
+    {
+      "step": 34,
+      "observed_raw": {
+        "left": 3.493931217235513e-05,
+        "right": 3.913610999006778e-05,
+        "forward": 8.679601523908786e-05,
+        "back": 1.5928542779874988e-05,
+        "attack": 7.766078269355603e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.19679781771265e-06,
+        "reference_right_minus_left": 4.19679781771265e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.025092196811657575
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        63.369140625,
+        0.0,
+        0.01647949219133693,
+        0.5799579620361328
+      ],
+      "pose_after": [
+        63.845703125,
+        0.0,
+        0.01647949219133693,
+        0.5799579620361328
+      ]
+    },
+    {
+      "step": 35,
+      "observed_raw": {
+        "left": 3.4937544114654884e-05,
+        "right": 3.913357068086043e-05,
+        "forward": 8.679659003973939e-05,
+        "back": 1.592755120327638e-05,
+        "attack": 7.766257326125015e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.196026566205546e-06,
+        "reference_right_minus_left": 4.196026566205546e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.02509275142218449
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        63.845703125,
+        0.0,
+        0.01647949219133693,
+        0.5964374542236328
+      ],
+      "pose_after": [
+        64.322265625,
+        0.0,
+        0.01647949219133693,
+        0.5964374542236328
+      ]
+    },
+    {
+      "step": 36,
+      "observed_raw": {
+        "left": 3.4936143492814153e-05,
+        "right": 3.913132968591526e-05,
+        "forward": 8.679706661496311e-05,
+        "back": 1.592672197148204e-05,
+        "attack": 7.766474752202157e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.195186193101108e-06,
+        "reference_right_minus_left": 4.195186193101108e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.025093213772054725
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        64.322265625,
+        0.0,
+        0.01647949219133693,
+        0.6129169464111328
+      ],
+      "pose_after": [
+        64.798828125,
+        0.0,
+        0.01647949219133693,
+        0.6129169464111328
+      ]
+    },
+    {
+      "step": 37,
+      "observed_raw": {
+        "left": 3.493501935736276e-05,
+        "right": 3.912957618013024e-05,
+        "forward": 8.679746497364249e-05,
+        "back": 1.5926056448734016e-05,
+        "attack": 7.766617926563413e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.194556822767481e-06,
+        "reference_right_minus_left": 4.194556822767481e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.025093590462816142
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        64.798828125,
+        0.0,
+        0.01647949219133693,
+        0.6293964385986328
+      ],
+      "pose_after": [
+        65.275390625,
+        0.0,
+        0.01647949219133693,
+        0.6293964385986328
+      ]
+    },
+    {
+      "step": 38,
+      "observed_raw": {
+        "left": 3.49340625689365e-05,
+        "right": 3.9128110074670985e-05,
+        "forward": 8.67977778398199e-05,
+        "back": 1.592551234352868e-05,
+        "attack": 7.766746534798585e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.194047505734488e-06,
+        "reference_right_minus_left": 4.194047505734488e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.025093893892497655
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        65.275390625,
+        0.0,
+        0.01647949219133693,
+        0.6458759307861328
+      ],
+      "pose_after": [
+        65.751953125,
+        0.0,
+        0.01647949219133693,
+        0.6458759307861328
+      ]
+    },
+    {
+      "step": 39,
+      "observed_raw": {
+        "left": 3.4933313145302236e-05,
+        "right": 3.912697866326198e-05,
+        "forward": 8.679802704136819e-05,
+        "back": 1.5925069874356268e-05,
+        "attack": 7.766832155198244e-08
+      },
+      "turn": -0.0,
+      "before_clip": -0.0,
+      "turn_diagnostics": {
+        "observed_right_minus_left": 4.193665517959744e-06,
+        "reference_right_minus_left": 4.193665517959744e-06,
+        "adaptive_right_minus_left": 0.0,
+        "scale": 0.0004897912418755368,
+        "before_clip": -0.0,
+        "at_limit": false
+      },
+      "submitted": [
+        -0.0,
+        0.02509413879382192
+      ],
+      "dx": 0.4765625,
+      "dyaw": 0.0,
+      "scan_dyaw": 0.0,
+      "pose_before": [
+        65.751953125,
+        0.0,
+        0.01647949219133693,
+        0.6623554229736328
+      ],
+      "pose_after": [
+        66.228515625,
+        0.0,
+        0.01647949219133693,
+        0.6623554229736328
+      ]
+    }
+  ]
+}

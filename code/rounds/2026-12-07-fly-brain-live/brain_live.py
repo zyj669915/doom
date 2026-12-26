@@ -2,12 +2,12 @@
 
     D:\\fly\\doomfly\\.venv-neural\\Scripts\\python.exe -B brain_live.py
 
-Decoding is the declared readout from manifest.json -- MN9 (attack), DNa02 L/R
-(turn), DNpe017 (forward), MDN (backward). The 708-cell VNC pool is gone.
+Named mode uses one of the two declared upstream mappings (biological or BCI),
+resolved by body ID. The visualized continuous state is not a spike count.
 
 Two drive modes, toggle with the button at the bottom:
-  trained  the R15 linear readout keeps the fly moving, so scenes can be compared
-  named    the fly is driven by the declared cells alone (usually barely moves)
+  trained  explicit historical learned-readout comparison only
+  named    default; no trained readout loaded
 """
 from __future__ import annotations
 
@@ -18,6 +18,7 @@ import numpy as np
 
 import named
 import viz
+from named_runtime import NamedRuntime
 from viz import Brain, SCENES, draw_actions, draw_brain, draw_pano, draw_trace, draw_view, new_figure
 from arena import Arena, Layout, sweep
 
@@ -28,10 +29,11 @@ GOAL_X = 384.
 
 
 class Viewer:
-    def __init__(self, scene_index=0, drive="trained"):
-        self.brain = Brain()
-        self.weight = np.load(WEIGHTS)["weight"]
-        self.scale = named.load_scale(SCALE)
+    def __init__(self, scene_index=0, drive="named", mode='biological'):
+        self.brain = Brain(mode=mode)
+        self.runtime=NamedRuntime(self.brain.net,mode)
+        self.weight = np.load(WEIGHTS)["weight"] if drive=='trained' else None
+        self.scale={k: self.runtime.decoder.cal['turn_scale' if k in ('left','right') else 'attack_threshold' if k=='attack' else 'move_scale'] for k in self.runtime.indices}
         self.drive = drive
         self.fig, self.axes = new_figure(bottom=0.13)
         self.arena = None
@@ -77,10 +79,12 @@ class Viewer:
         self.fig.canvas.mpl_connect("key_press_event", self._key)
 
     def _drive_label(self):
-        return "训练读出" if self.drive == "trained" else "具名细胞"
+        return "历史训练读出" if self.drive == "trained" else self.runtime.mode
 
     def _toggle_drive(self, _event=None):
         self.drive = "named" if self.drive == "trained" else "trained"
+        self.weight=np.load(WEIGHTS)['weight'] if self.drive=='trained' else None
+        self.runtime.reset()
         self.drive_btn.label.set_text(f"驱动：{self._drive_label()}")
         self.fig.canvas.draw_idle()
 
@@ -109,7 +113,7 @@ class Viewer:
         self.axes["note"].axis("off")
         self.axes["note"].text(0.0, 0.55, "装载中…", color=viz.ACCENT, fontsize=12)
         self.fig.canvas.draw_idle()
-        self.arena = Arena(Layout(**scene.layout_kwargs), work / "maps")
+        self.arena = Arena(Layout(**scene.layout_kwargs), work / "maps",enable_attack=True)
         if scene.pre_forward > 0 and scene.layout_kwargs.get("target", True):
             remaining = scene.pre_forward
             for _ in range(12):
@@ -120,7 +124,7 @@ class Viewer:
                 if moved < 1:
                     break
         self.scene = scene
-        self.state = self.brain.state(1)
+        self.runtime.reset();self.state=self.runtime.state
         self.t = 0
         self.trace = []
         self.paused = False
@@ -132,22 +136,21 @@ class Viewer:
             return
         brain = self.brain
         rgb, stats = sweep(self.arena, brain.net.directions)
-        self.state = brain.step(rgb, self.state, blank=self.scene.blank)
-        raw = named.activity(self.state, brain.slot_idx)
+        cmd=self.runtime.step(rgb,stats['visible_mask'],blank=self.scene.blank)
+        self.state=self.runtime.state;raw=cmd['raw']
         norm = named.normalise(raw, self.scale)
-        named_turn, named_forward = brain.command(norm)
-        trained = self.state[brain.net.outputs].T @ self.weight
-        trained_turn = float(np.clip(trained[0, 0], -1, 1))
-        trained_forward = float(np.clip(trained[0, 1], 0, 1))
-        turn, forward = ((named_turn, named_forward) if self.drive == "named"
-                         else (trained_turn, trained_forward))
+        if self.drive=='trained':
+            trained=self.state[brain.net.outputs].T@self.weight
+            turn=float(np.clip(trained[0,0],-1,1));forward=float(np.clip(trained[0,1],0,1));attack=False
+        else:
+            turn,forward,attack=cmd['turn'],cmd['move'],cmd['attack']
         pose = self.arena.pose()
         target = self.scene.layout_kwargs.get("target", True)
         distance = float(np.hypot(GOAL_X - pose[0], self.scene.layout_kwargs.get("goal_y", 0) - pose[1])) if target else float("nan")
         self.t += 1
         self.spin += 0.12
         self.trace.append(dict(t=self.t, norm=norm, distance=distance,
-                               ref_forward=trained_forward, ref_turn=trained_turn))
+                               ref_forward=forward, ref_turn=turn))
         if len(self.trace) > 120:
             self.trace.pop(0)
 
@@ -158,7 +161,7 @@ class Viewer:
         draw_actions(self.axes["out"], norm, raw, distance,
                      np.isfinite(distance) and distance < 75,
                      note=f"步 {self.t} · 覆盖 {stats['covered']}/1771 柱 · 驱动={self._drive_label()}",
-                     scale=self.scale)
+                     scale=self.scale,slots=brain.slot_specs)
         note = self.axes["note"]
         note.clear()
         note.axis("off")
@@ -168,17 +171,16 @@ class Viewer:
         note.text(0.0, 0.42, "1771 眼柱 → 连接组 → 具名神经元", color=viz.DIM, fontsize=8)
         note.text(0.0, 0.27, f"x={pose[0]:.0f} y={pose[1]:.0f} yaw={pose[2]:.0f}",
                   color=viz.DIM, fontsize=8)
-        note.text(0.0, 0.14, f"训练读出 前进={trained_forward:.2f} 转向={trained_turn:+.2f}",
+        note.text(0.0, 0.14, f"实际请求 移动={forward:+.2f} 左转={turn:+.2f} 开火={int(attack)}",
                   color="#7a828d", fontsize=7)
         if self.scene.blank:
             note.text(0.0, 0.03, "外部驱动已置零（对照）", color="#d64545", fontsize=8)
         self.fig.canvas.draw_idle()
-        if not self.scene.blank:
-            self.arena.act(np.array([turn, forward]))
+        self.arena.act(np.array([turn,forward,float(attack)]))
 
 
 def main(args):
-    viewer = Viewer(0, drive=args.drive)
+    viewer = Viewer(0, drive=args.drive,mode=args.mode)
     if args.save:
         import matplotlib
         matplotlib.use("Agg")  # headless check path
@@ -194,5 +196,6 @@ def main(args):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--save", type=int, default=0, help="render N steps headless instead of opening a window")
-    p.add_argument("--drive", default="trained", choices=["trained", "named"])
+    p.add_argument("--drive", default="named", choices=["trained", "named"])
+    p.add_argument('--mode',choices=('biological','bci'),default='biological')
     main(p.parse_args())

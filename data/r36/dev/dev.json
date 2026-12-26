@@ -1,0 +1,22 @@
+{
+ "MAP17": {
+  "scenes": 135,
+  "monster": 110,
+  "empty": 25
+ },
+ "MAP18": {
+  "scenes": 135,
+  "monster": 110,
+  "empty": 25
+ },
+ "MAP19": {
+  "scenes": 135,
+  "monster": 110,
+  "empty": 25
+ },
+ "MAP20": {
+  "scenes": 25,
+  "monster": 0,
+  "empty": 25
+ }
+}

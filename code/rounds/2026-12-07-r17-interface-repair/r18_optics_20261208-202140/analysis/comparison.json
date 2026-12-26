@@ -1,0 +1,3271 @@
+{
+  "data_collection_status": "COMPLETE_DATA_COLLECTION",
+  "training_steps": 0,
+  "number_trials": 60,
+  "optics": [
+    {
+      "path": "optic_p0_d0_s0_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": 0,
+      "raw_right_minus_left": 1.270263887818146e-05,
+      "mean_turn": -0.11983634553499704,
+      "actual_yaw": -71.90002434698403,
+      "raw_sign_correct": null,
+      "command_sign_correct": null,
+      "actual_sign_correct": null,
+      "static_raw": 1.270263887818146e-05,
+      "static_yaw": -71.90002434698403,
+      "static_corrected_raw": 0.0,
+      "static_corrected_yaw": 0.0
+    },
+    {
+      "path": "optic_p0_d0_s0_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": 0,
+      "raw_right_minus_left": -3.645657400284108e-05,
+      "mean_turn": 0.03313063576411024,
+      "actual_yaw": 19.37438965294845,
+      "raw_sign_correct": null,
+      "command_sign_correct": null,
+      "actual_sign_correct": null,
+      "static_raw": -3.645657400284108e-05,
+      "static_yaw": 19.37438965294845,
+      "static_corrected_raw": 0.0,
+      "static_corrected_yaw": 0.0
+    },
+    {
+      "path": "optic_p0_d0_s0_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": 0,
+      "raw_right_minus_left": 0.00017804591179810815,
+      "mean_turn": -0.9935702819792874,
+      "actual_yaw": -596.1071777055288,
+      "raw_sign_correct": null,
+      "command_sign_correct": null,
+      "actual_sign_correct": null,
+      "static_raw": 0.00017804591179810815,
+      "static_yaw": -596.1071777055288,
+      "static_corrected_raw": 0.0,
+      "static_corrected_yaw": 0.0
+    },
+    {
+      "path": "optic_p0_d0_s0_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": 0,
+      "raw_right_minus_left": -4.36441594729331e-05,
+      "mean_turn": 0.039662496827480374,
+      "actual_yaw": 23.24707031791263,
+      "raw_sign_correct": null,
+      "command_sign_correct": null,
+      "actual_sign_correct": null,
+      "static_raw": -4.36441594729331e-05,
+      "static_yaw": 23.24707031791263,
+      "static_corrected_raw": 0.0,
+      "static_corrected_yaw": 0.0
+    },
+    {
+      "path": "optic_p0_d-1_s30_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": -1,
+      "raw_right_minus_left": 9.346725528303068e-06,
+      "mean_turn": -0.08817675136419034,
+      "actual_yaw": -52.4597167252702,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 1.270263887818146e-05,
+      "static_yaw": -71.90002434698403,
+      "static_corrected_raw": -3.355913349878392e-06,
+      "static_corrected_yaw": 19.440307621713828
+    },
+    {
+      "path": "optic_p0_d-1_s30_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": -1,
+      "raw_right_minus_left": -4.5547343620455647e-05,
+      "mean_turn": 0.04139205322459779,
+      "actual_yaw": 24.845581060472284,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": -3.645657400284108e-05,
+      "static_yaw": 19.37438965294845,
+      "static_corrected_raw": -9.090769617614568e-06,
+      "static_corrected_yaw": 5.471191407523833
+    },
+    {
+      "path": "optic_p0_d-1_s30_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": -1,
+      "raw_right_minus_left": 0.00014004238452969275,
+      "mean_turn": -0.7354312024508791,
+      "actual_yaw": -441.23291009134454,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 0.00017804591179810815,
+      "static_yaw": -596.1071777055288,
+      "static_corrected_raw": -3.800352726841539e-05,
+      "static_corrected_yaw": 154.87426761418425
+    },
+    {
+      "path": "optic_p0_d-1_s30_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": -1,
+      "raw_right_minus_left": -1.4193832424780339e-05,
+      "mean_turn": 0.012898927148929795,
+      "actual_yaw": 7.036743165700983,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": -4.36441594729331e-05,
+      "static_yaw": 23.24707031791263,
+      "static_corrected_raw": 2.945032704815276e-05,
+      "static_corrected_yaw": -16.210327152211647
+    },
+    {
+      "path": "optic_p0_d1_s30_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": 1,
+      "raw_right_minus_left": 8.939653916684165e-06,
+      "mean_turn": -0.08433644898487601,
+      "actual_yaw": -50.597534107649096,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": 1.270263887818146e-05,
+      "static_yaw": -71.90002434698403,
+      "static_corrected_raw": -3.7629849614972958e-06,
+      "static_corrected_yaw": 21.30249023933493
+    },
+    {
+      "path": "optic_p0_d1_s30_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": 1,
+      "raw_right_minus_left": -4.784367809804735e-05,
+      "mean_turn": 0.04347889279333319,
+      "actual_yaw": 26.081542974822582,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": -3.645657400284108e-05,
+      "static_yaw": 19.37438965294845,
+      "static_corrected_raw": -1.1387104095206269e-05,
+      "static_corrected_yaw": 6.707153321874131
+    },
+    {
+      "path": "optic_p0_d1_s30_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": 1,
+      "raw_right_minus_left": -2.347048683191133e-05,
+      "mean_turn": 0.2630007972506193,
+      "actual_yaw": 157.79663089611486,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 0.00017804591179810815,
+      "static_yaw": -596.1071777055288,
+      "static_corrected_raw": -0.00020151639863001948,
+      "static_corrected_yaw": 753.9038086016436
+    },
+    {
+      "path": "optic_p0_d1_s30_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": 1,
+      "raw_right_minus_left": -7.415176231688747e-05,
+      "mean_turn": 0.06738688688619568,
+      "actual_yaw": 41.19323731427855,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": -4.36441594729331e-05,
+      "static_yaw": 23.24707031791263,
+      "static_corrected_raw": -3.0507602843954373e-05,
+      "static_corrected_yaw": 17.946166996365918
+    },
+    {
+      "path": "optic_p0_d-1_s120_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": -1,
+      "raw_right_minus_left": 1.1141337870412826e-05,
+      "mean_turn": -0.10510707480271857,
+      "actual_yaw": -63.06701653242743,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 1.270263887818146e-05,
+      "static_yaw": -71.90002434698403,
+      "static_corrected_raw": -1.5613010077686347e-06,
+      "static_corrected_yaw": 8.833007814556595
+    },
+    {
+      "path": "optic_p0_d-1_s120_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": -1,
+      "raw_right_minus_left": -4.0051276550912006e-05,
+      "mean_turn": 0.03639739310645337,
+      "actual_yaw": 21.835327153521405,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": -3.645657400284108e-05,
+      "static_yaw": 19.37438965294845,
+      "static_corrected_raw": -3.594702548070927e-06,
+      "static_corrected_yaw": 2.4609375005729532
+    },
+    {
+      "path": "optic_p0_d-1_s120_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": -1,
+      "raw_right_minus_left": 0.0001378773907276809,
+      "mean_turn": -0.749853174169632,
+      "actual_yaw": -449.9395751324343,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 0.00017804591179810815,
+      "static_yaw": -596.1071777055288,
+      "static_corrected_raw": -4.016852107042724e-05,
+      "static_corrected_yaw": 146.16760257309448
+    },
+    {
+      "path": "optic_p0_d-1_s120_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": -1,
+      "raw_right_minus_left": -7.864885378694453e-06,
+      "mean_turn": 0.007147370808559682,
+      "actual_yaw": 4.2956542978751315,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": -4.36441594729331e-05,
+      "static_yaw": 23.24707031791263,
+      "static_corrected_raw": 3.577927409423865e-05,
+      "static_corrected_yaw": -18.9514160200375
+    },
+    {
+      "path": "optic_p0_d1_s120_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": 1,
+      "raw_right_minus_left": 1.0444378108331876e-05,
+      "mean_turn": -0.09853197559115384,
+      "actual_yaw": -59.117431570570375,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": 1.270263887818146e-05,
+      "static_yaw": -71.90002434698403,
+      "static_corrected_raw": -2.2582607698495846e-06,
+      "static_corrected_yaw": 12.78259277641365
+    },
+    {
+      "path": "optic_p0_d1_s120_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": 1,
+      "raw_right_minus_left": -4.33236608387233e-05,
+      "mean_turn": 0.03937123732755939,
+      "actual_yaw": 23.63159180237716,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": -3.645657400284108e-05,
+      "static_yaw": 19.37438965294845,
+      "static_corrected_raw": -6.867086835882222e-06,
+      "static_corrected_yaw": 4.257202149428707
+    },
+    {
+      "path": "optic_p0_d1_s120_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": 1,
+      "raw_right_minus_left": -6.247058397548244e-05,
+      "mean_turn": 0.5603275398003378,
+      "actual_yaw": 336.1816407032734,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 0.00017804591179810815,
+      "static_yaw": -596.1071777055288,
+      "static_corrected_raw": -0.00024051649577359058,
+      "static_corrected_yaw": 932.2888184088022
+    },
+    {
+      "path": "optic_p0_d1_s120_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": 1,
+      "raw_right_minus_left": -8.164787813029762e-05,
+      "mean_turn": 0.07419913102741213,
+      "actual_yaw": 44.71435547916087,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": -4.36441594729331e-05,
+      "static_yaw": 23.24707031791263,
+      "static_corrected_raw": -3.8003718657364516e-05,
+      "static_corrected_yaw": 21.467285161248242
+    },
+    {
+      "path": "optic_p10_d0_s0_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": 0,
+      "raw_right_minus_left": 1.614178456179616e-05,
+      "mean_turn": -0.15228115125129138,
+      "actual_yaw": -91.36779778901666,
+      "raw_sign_correct": null,
+      "command_sign_correct": null,
+      "actual_sign_correct": null,
+      "static_raw": 1.614178456179616e-05,
+      "static_yaw": -91.36779778901666,
+      "static_corrected_raw": 0.0,
+      "static_corrected_yaw": 0.0
+    },
+    {
+      "path": "optic_p10_d0_s0_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": 0,
+      "raw_right_minus_left": -0.00012495110822783318,
+      "mean_turn": 0.11355180151310021,
+      "actual_yaw": 68.13171388305065,
+      "raw_sign_correct": null,
+      "command_sign_correct": null,
+      "actual_sign_correct": null,
+      "static_raw": -0.00012495110822783318,
+      "static_yaw": 68.13171388305065,
+      "static_corrected_raw": 0.0,
+      "static_corrected_yaw": 0.0
+    },
+    {
+      "path": "optic_p10_d0_s0_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": 0,
+      "raw_right_minus_left": 0.00010760339568207655,
+      "mean_turn": -0.9560090058711156,
+      "actual_yaw": -573.5687255518435,
+      "raw_sign_correct": null,
+      "command_sign_correct": null,
+      "actual_sign_correct": null,
+      "static_raw": 0.00010760339568207655,
+      "static_yaw": -573.5687255518435,
+      "static_corrected_raw": 0.0,
+      "static_corrected_yaw": 0.0
+    },
+    {
+      "path": "optic_p10_d0_s0_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": 0,
+      "raw_right_minus_left": -0.00019464675592644197,
+      "mean_turn": 0.17688910572787392,
+      "actual_yaw": 106.13342287627361,
+      "raw_sign_correct": null,
+      "command_sign_correct": null,
+      "actual_sign_correct": null,
+      "static_raw": -0.00019464675592644197,
+      "static_yaw": 106.13342287627361,
+      "static_corrected_raw": 0.0,
+      "static_corrected_yaw": 0.0
+    },
+    {
+      "path": "optic_p10_d-1_s30_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": -1,
+      "raw_right_minus_left": 8.841815446203328e-06,
+      "mean_turn": -0.08341344354737626,
+      "actual_yaw": -50.0482177012712,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 1.614178456179616e-05,
+      "static_yaw": -91.36779778901666,
+      "static_corrected_raw": -7.299969115592831e-06,
+      "static_corrected_yaw": 41.319580087745464
+    },
+    {
+      "path": "optic_p10_d-1_s30_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": -1,
+      "raw_right_minus_left": -4.722612536625093e-05,
+      "mean_turn": 0.04291767948182772,
+      "actual_yaw": 25.751953130995844,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": -0.00012495110822783318,
+      "static_yaw": 68.13171388305065,
+      "static_corrected_raw": 7.772498286158226e-05,
+      "static_corrected_yaw": -42.37976075205481
+    },
+    {
+      "path": "optic_p10_d-1_s30_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": -1,
+      "raw_right_minus_left": 0.00014138712718931857,
+      "mean_turn": -0.7008920770633816,
+      "actual_yaw": -420.5181884068338,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 0.00010760339568207655,
+      "static_yaw": -573.5687255518435,
+      "static_corrected_raw": 3.3783731507242026e-05,
+      "static_corrected_yaw": 153.05053714500968
+    },
+    {
+      "path": "optic_p10_d-1_s30_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": -1,
+      "raw_right_minus_left": -1.688258795411457e-05,
+      "mean_turn": 0.015342387143118164,
+      "actual_yaw": 9.206542970893622,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": -0.00019464675592644197,
+      "static_yaw": 106.13342287627361,
+      "static_corrected_raw": 0.00017776416797232741,
+      "static_corrected_yaw": -96.92687990537999
+    },
+    {
+      "path": "optic_p10_d1_s30_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": 1,
+      "raw_right_minus_left": 9.141034803406001e-06,
+      "mean_turn": -0.08623627072717503,
+      "actual_yaw": -51.745605396978874,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": 1.614178456179616e-05,
+      "static_yaw": -91.36779778901666,
+      "static_corrected_raw": -7.000749758390158e-06,
+      "static_corrected_yaw": 39.62219239203779
+    },
+    {
+      "path": "optic_p10_d1_s30_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": 1,
+      "raw_right_minus_left": -4.771660907181286e-05,
+      "mean_turn": 0.04336341629176321,
+      "actual_yaw": 26.015625006057235,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": -0.00012495110822783318,
+      "static_yaw": 68.13171388305065,
+      "static_corrected_raw": 7.723449915602032e-05,
+      "static_corrected_yaw": -42.116088876993416
+    },
+    {
+      "path": "optic_p10_d1_s30_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": 1,
+      "raw_right_minus_left": -2.8009269192352805e-05,
+      "mean_turn": 0.254117084233039,
+      "actual_yaw": 152.46826175424934,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 0.00010760339568207655,
+      "static_yaw": -573.5687255518435,
+      "static_corrected_raw": -0.00013561266487442935,
+      "static_corrected_yaw": 726.0369873060929
+    },
+    {
+      "path": "optic_p10_d1_s30_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": 1,
+      "raw_right_minus_left": -7.213981291442906e-05,
+      "mean_turn": 0.06555848790324478,
+      "actual_yaw": 39.331054696657475,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": -0.00019464675592644197,
+      "static_yaw": 106.13342287627361,
+      "static_corrected_raw": 0.00012250694301201291,
+      "static_corrected_yaw": -66.80236817961614
+    },
+    {
+      "path": "optic_p10_d-1_s120_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": -1,
+      "raw_right_minus_left": 8.867850127103338e-06,
+      "mean_turn": -0.08365905401037901,
+      "actual_yaw": -50.185546802865645,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 1.614178456179616e-05,
+      "static_yaw": -91.36779778901666,
+      "static_corrected_raw": -7.2739344346928206e-06,
+      "static_corrected_yaw": 41.18225098615102
+    },
+    {
+      "path": "optic_p10_d-1_s120_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": -1,
+      "raw_right_minus_left": -3.9258678123132994e-05,
+      "mean_turn": 0.03567710354178098,
+      "actual_yaw": 21.511230473758474,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": -0.00012495110822783318,
+      "static_yaw": 68.13171388305065,
+      "static_corrected_raw": 8.569243010470018e-05,
+      "static_corrected_yaw": -46.62048340929218
+    },
+    {
+      "path": "optic_p10_d-1_s120_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": -1,
+      "raw_right_minus_left": 0.00015000626373478098,
+      "mean_turn": -0.7961122565319088,
+      "actual_yaw": -477.6361083420079,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 0.00010760339568207655,
+      "static_yaw": -573.5687255518435,
+      "static_corrected_raw": 4.240286805270443e-05,
+      "static_corrected_yaw": 95.9326172098356
+    },
+    {
+      "path": "optic_p10_d-1_s120_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": -1,
+      "raw_right_minus_left": 1.522386537544662e-06,
+      "mean_turn": -0.0013834990052451561,
+      "actual_yaw": -0.8294676898114801,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": -0.00019464675592644197,
+      "static_yaw": 106.13342287627361,
+      "static_corrected_raw": 0.00019616914246398662,
+      "static_corrected_yaw": -106.9628905660851
+    },
+    {
+      "path": "optic_p10_d1_s120_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": 1,
+      "raw_right_minus_left": 9.20843087115486e-06,
+      "mean_turn": -0.08687208337523235,
+      "actual_yaw": -52.12463371737965,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": 1.614178456179616e-05,
+      "static_yaw": -91.36779778901666,
+      "static_corrected_raw": -6.933353690641299e-06,
+      "static_corrected_yaw": 39.24316407163701
+    },
+    {
+      "path": "optic_p10_d1_s120_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": 1,
+      "raw_right_minus_left": -3.941526306334708e-05,
+      "mean_turn": 0.03581940321645623,
+      "actual_yaw": 20.692749028255406,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": -0.00012495110822783318,
+      "static_yaw": 68.13171388305065,
+      "static_corrected_raw": 8.55358451644861e-05,
+      "static_corrected_yaw": -47.438964854795245
+    },
+    {
+      "path": "optic_p10_d1_s120_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": 1,
+      "raw_right_minus_left": -6.013542839582442e-05,
+      "mean_turn": 0.5673159762508162,
+      "actual_yaw": 340.75744636840125,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 0.00010760339568207655,
+      "static_yaw": -573.5687255518435,
+      "static_corrected_raw": -0.00016773882407790098,
+      "static_corrected_yaw": 914.3261719202447
+    },
+    {
+      "path": "optic_p10_d1_s120_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": 1,
+      "raw_right_minus_left": -7.192300869007795e-05,
+      "mean_turn": 0.06536146275797092,
+      "actual_yaw": 39.215698251318116,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": -0.00019464675592644197,
+      "static_yaw": 106.13342287627361,
+      "static_corrected_raw": 0.00012272374723636402,
+      "static_corrected_yaw": -66.9177246249555
+    },
+    {
+      "path": "optic_p20_d0_s0_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": 0,
+      "raw_right_minus_left": 8.519927069983168e-06,
+      "mean_turn": -0.08037675746613418,
+      "actual_yaw": -48.229980396160386,
+      "raw_sign_correct": null,
+      "command_sign_correct": null,
+      "actual_sign_correct": null,
+      "static_raw": 8.519927069983168e-06,
+      "static_yaw": -48.229980396160386,
+      "static_corrected_raw": 0.0,
+      "static_corrected_yaw": 0.0
+    },
+    {
+      "path": "optic_p20_d0_s0_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": 0,
+      "raw_right_minus_left": 7.36960582798929e-05,
+      "mean_turn": -0.06697275679090134,
+      "actual_yaw": -40.18249504272421,
+      "raw_sign_correct": null,
+      "command_sign_correct": null,
+      "actual_sign_correct": null,
+      "static_raw": 7.36960582798929e-05,
+      "static_yaw": -40.18249504272421,
+      "static_corrected_raw": 0.0,
+      "static_corrected_yaw": 0.0
+    },
+    {
+      "path": "optic_p20_d0_s0_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": 0,
+      "raw_right_minus_left": -5.454785639358306e-05,
+      "mean_turn": 0.5146029757803083,
+      "actual_yaw": 308.75976569688873,
+      "raw_sign_correct": null,
+      "command_sign_correct": null,
+      "actual_sign_correct": null,
+      "static_raw": -5.454785639358306e-05,
+      "static_yaw": 308.75976569688873,
+      "static_corrected_raw": 0.0,
+      "static_corrected_yaw": 0.0
+    },
+    {
+      "path": "optic_p20_d0_s0_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": 0,
+      "raw_right_minus_left": 0.00016096881787603935,
+      "mean_turn": -0.146283610577748,
+      "actual_yaw": -87.76977532724152,
+      "raw_sign_correct": null,
+      "command_sign_correct": null,
+      "actual_sign_correct": null,
+      "static_raw": 0.00016096881787603935,
+      "static_yaw": -87.76977532724152,
+      "static_corrected_raw": 0.0,
+      "static_corrected_yaw": 0.0
+    },
+    {
+      "path": "optic_p20_d-1_s30_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": -1,
+      "raw_right_minus_left": 8.67813060096978e-06,
+      "mean_turn": -0.08186924522288937,
+      "actual_yaw": -48.99902336508944,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 8.519927069983168e-06,
+      "static_yaw": -48.229980396160386,
+      "static_corrected_raw": 1.5820353098661246e-07,
+      "static_corrected_yaw": -0.7690429689290568
+    },
+    {
+      "path": "optic_p20_d-1_s30_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": -1,
+      "raw_right_minus_left": -4.44928857547211e-05,
+      "mean_turn": 0.04043379369435422,
+      "actual_yaw": 24.406127935369994,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": 7.36960582798929e-05,
+      "static_yaw": -40.18249504272421,
+      "static_corrected_raw": -0.00011818894403461399,
+      "static_corrected_yaw": 64.58862297809421
+    },
+    {
+      "path": "optic_p20_d-1_s30_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": -1,
+      "raw_right_minus_left": 0.00015118886693699096,
+      "mean_turn": -0.6997653931745905,
+      "actual_yaw": -419.83703606292534,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": -5.454785639358306e-05,
+      "static_yaw": 308.75976569688873,
+      "static_corrected_raw": 0.00020573672333057402,
+      "static_corrected_yaw": -728.5968017598141
+    },
+    {
+      "path": "optic_p20_d-1_s30_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": -1,
+      "raw_right_minus_left": -1.8158939482759706e-05,
+      "mean_turn": 0.016502296947018328,
+      "actual_yaw": 9.898681642929688,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": 0.00016096881787603935,
+      "static_yaw": -87.76977532724152,
+      "static_corrected_raw": -0.00017912775735879906,
+      "static_corrected_yaw": 97.6684569701712
+    },
+    {
+      "path": "optic_p20_d1_s30_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": 1,
+      "raw_right_minus_left": 8.793694112796402e-06,
+      "mean_turn": -0.0829594682125612,
+      "actual_yaw": -49.77355949808228,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": 8.519927069983168e-06,
+      "static_yaw": -48.229980396160386,
+      "static_corrected_raw": 2.737670428132333e-07,
+      "static_corrected_yaw": -1.5435791019218925
+    },
+    {
+      "path": "optic_p20_d1_s30_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": 1,
+      "raw_right_minus_left": -4.5958216800556785e-05,
+      "mean_turn": 0.04176544238821233,
+      "actual_yaw": 24.785156255770715,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 7.36960582798929e-05,
+      "static_yaw": -40.18249504272421,
+      "static_corrected_raw": -0.00011965427508044967,
+      "static_corrected_yaw": 64.96765129849493
+    },
+    {
+      "path": "optic_p20_d1_s30_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": 1,
+      "raw_right_minus_left": -2.737652100499588e-05,
+      "mean_turn": 0.24552939560283474,
+      "actual_yaw": 147.30468753429705,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": -5.454785639358306e-05,
+      "static_yaw": 308.75976569688873,
+      "static_corrected_raw": 2.717133538858718e-05,
+      "static_corrected_yaw": -161.4550781625917
+    },
+    {
+      "path": "optic_p20_d1_s30_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": 1,
+      "raw_right_minus_left": -6.806176750160376e-05,
+      "mean_turn": 0.06185248313188896,
+      "actual_yaw": 37.29309082899542,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 0.00016096881787603935,
+      "static_yaw": -87.76977532724152,
+      "static_corrected_raw": -0.0002290305853776431,
+      "static_corrected_yaw": 125.06286615623694
+    },
+    {
+      "path": "optic_p20_d-1_s120_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": -1,
+      "raw_right_minus_left": 8.72155563342858e-06,
+      "mean_turn": -0.08227891578382608,
+      "actual_yaw": -49.36157219329891,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 8.519927069983168e-06,
+      "static_yaw": -48.229980396160386,
+      "static_corrected_raw": 2.016285634454117e-07,
+      "static_corrected_yaw": -1.131591797138526
+    },
+    {
+      "path": "optic_p20_d-1_s120_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": -1,
+      "raw_right_minus_left": -4.253943834555685e-05,
+      "mean_turn": 0.038658559559837845,
+      "actual_yaw": 23.19763184133859,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": 7.36960582798929e-05,
+      "static_yaw": -40.18249504272421,
+      "static_corrected_raw": -0.00011623549662544974,
+      "static_corrected_yaw": 63.380126884062804
+    },
+    {
+      "path": "optic_p20_d-1_s120_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": -1,
+      "raw_right_minus_left": 0.00014276497937544265,
+      "mean_turn": -0.7243690023821786,
+      "actual_yaw": -434.60815423042703,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": -5.454785639358306e-05,
+      "static_yaw": 308.75976569688873,
+      "static_corrected_raw": 0.0001973128357690257,
+      "static_corrected_yaw": -743.3679199273158
+    },
+    {
+      "path": "optic_p20_d-1_s120_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": -1,
+      "raw_right_minus_left": -2.499621782590111e-05,
+      "mean_turn": 0.02271580945060147,
+      "actual_yaw": 13.32092285466399,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": 0.00016096881787603935,
+      "static_yaw": -87.76977532724152,
+      "static_corrected_raw": -0.00018596503570194047,
+      "static_corrected_yaw": 101.09069818190551
+    },
+    {
+      "path": "optic_p20_d1_s120_original_biological",
+      "model": "original",
+      "mode": "biological",
+      "direction": 1,
+      "raw_right_minus_left": 8.459433320240351e-06,
+      "mean_turn": -0.07980606109615866,
+      "actual_yaw": -47.88391106014228,
+      "raw_sign_correct": false,
+      "command_sign_correct": false,
+      "actual_sign_correct": false,
+      "static_raw": 8.519927069983168e-06,
+      "static_yaw": -48.229980396160386,
+      "static_corrected_raw": -6.049374974281716e-08,
+      "static_corrected_yaw": 0.34606933601810397
+    },
+    {
+      "path": "optic_p20_d1_s120_original_bci",
+      "model": "original",
+      "mode": "bci",
+      "direction": 1,
+      "raw_right_minus_left": -4.43788159941505e-05,
+      "mean_turn": 0.04033013053366147,
+      "actual_yaw": 24.197387700946365,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 7.36960582798929e-05,
+      "static_yaw": -40.18249504272421,
+      "static_corrected_raw": -0.0001180748742740434,
+      "static_corrected_yaw": 64.37988274367058
+    },
+    {
+      "path": "optic_p20_d1_s120_graded-t4t5_biological",
+      "model": "graded-t4t5",
+      "mode": "biological",
+      "direction": 1,
+      "raw_right_minus_left": -6.323895777313738e-05,
+      "mean_turn": 0.5684317841049025,
+      "actual_yaw": 341.04309089971775,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": -5.454785639358306e-05,
+      "static_yaw": 308.75976569688873,
+      "static_corrected_raw": -8.691101379554317e-06,
+      "static_corrected_yaw": 32.28332520282902
+    },
+    {
+      "path": "optic_p20_d1_s120_graded-t4t5_bci",
+      "model": "graded-t4t5",
+      "mode": "bci",
+      "direction": 1,
+      "raw_right_minus_left": -8.983636182620103e-05,
+      "mean_turn": 0.08164057823438746,
+      "actual_yaw": 48.98803712078086,
+      "raw_sign_correct": true,
+      "command_sign_correct": true,
+      "actual_sign_correct": true,
+      "static_raw": 0.00016096881787603935,
+      "static_yaw": -87.76977532724152,
+      "static_corrected_raw": -0.0002508051797022404,
+      "static_corrected_yaw": 136.75781244802238
+    }
+  ],
+  "optical_pairs": [
+    {
+      "left": "optic_p0_d1_s30_original_biological",
+      "right": "optic_p0_d-1_s30_original_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.00011023221599686185,
+          "relative_rms": 0.017960402719513473
+        },
+        "VP": {
+          "paired_cell_mean_rms": 3.575952071852512e-05,
+          "relative_rms": 0.014846508197612272
+        },
+        "DN": {
+          "paired_cell_mean_rms": 2.3594437626444476e-06,
+          "relative_rms": 0.0054766670097637134
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.003046134952455759,
+          "null": 0.0030041637364774942,
+          "preference_index": 0.0069370485870554315
+        },
+        "T4a_right": {
+          "preferred": 0.0031986094545572996,
+          "null": 0.0031372953671962023,
+          "preference_index": 0.009677242489645074
+        },
+        "T4b_left": {
+          "preferred": 0.0031194856856018305,
+          "null": 0.003062425646930933,
+          "preference_index": 0.009230161287073897
+        },
+        "T4b_right": {
+          "preferred": 0.003037012182176113,
+          "null": 0.0029812089633196592,
+          "preference_index": 0.00927237758435421
+        },
+        "T5a_left": {
+          "preferred": 0.012033319100737572,
+          "null": 0.012016954831779003,
+          "preference_index": 0.0006804192336355575
+        },
+        "T5a_right": {
+          "preferred": 0.012571284547448158,
+          "null": 0.012521808035671711,
+          "preference_index": 0.001971718376704131
+        },
+        "T5b_left": {
+          "preferred": 0.01238603238016367,
+          "null": 0.012380131520330906,
+          "preference_index": 0.0002382629726684305
+        },
+        "T5b_right": {
+          "preferred": 0.012433156371116638,
+          "null": 0.012407639995217323,
+          "preference_index": 0.0010271963717262027
+        }
+      },
+      "raw_input_sequence_rms": 0.2190078523210241,
+      "actual_yaw": [
+        -50.597534107649096,
+        -52.4597167252702
+      ]
+    },
+    {
+      "left": "optic_p0_d1_s30_original_bci",
+      "right": "optic_p0_d-1_s30_original_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.00011023221599686185,
+          "relative_rms": 0.017960402719513473
+        },
+        "VP": {
+          "paired_cell_mean_rms": 3.575952071852512e-05,
+          "relative_rms": 0.014846508197612272
+        },
+        "DN": {
+          "paired_cell_mean_rms": 2.3594437626444476e-06,
+          "relative_rms": 0.0054766670097637134
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.003046134952455759,
+          "null": 0.0030041637364774942,
+          "preference_index": 0.0069370485870554315
+        },
+        "T4a_right": {
+          "preferred": 0.0031986094545572996,
+          "null": 0.0031372953671962023,
+          "preference_index": 0.009677242489645074
+        },
+        "T4b_left": {
+          "preferred": 0.0031194856856018305,
+          "null": 0.003062425646930933,
+          "preference_index": 0.009230161287073897
+        },
+        "T4b_right": {
+          "preferred": 0.003037012182176113,
+          "null": 0.0029812089633196592,
+          "preference_index": 0.00927237758435421
+        },
+        "T5a_left": {
+          "preferred": 0.012033319100737572,
+          "null": 0.012016954831779003,
+          "preference_index": 0.0006804192336355575
+        },
+        "T5a_right": {
+          "preferred": 0.012571284547448158,
+          "null": 0.012521808035671711,
+          "preference_index": 0.001971718376704131
+        },
+        "T5b_left": {
+          "preferred": 0.01238603238016367,
+          "null": 0.012380131520330906,
+          "preference_index": 0.0002382629726684305
+        },
+        "T5b_right": {
+          "preferred": 0.012433156371116638,
+          "null": 0.012407639995217323,
+          "preference_index": 0.0010271963717262027
+        }
+      },
+      "raw_input_sequence_rms": 0.2190078523210241,
+      "actual_yaw": [
+        26.081542974822582,
+        24.845581060472284
+      ]
+    },
+    {
+      "left": "optic_p0_d1_s30_graded-t4t5_biological",
+      "right": "optic_p0_d-1_s30_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.006334710460390875,
+          "relative_rms": 0.7480007635779355
+        },
+        "VP": {
+          "paired_cell_mean_rms": 0.0007366629993454105,
+          "relative_rms": 0.2937988546522516
+        },
+        "DN": {
+          "paired_cell_mean_rms": 3.8369358411811235e-05,
+          "relative_rms": 0.08884385497985127
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.03876378387212753,
+          "null": 0.027173543348908424,
+          "preference_index": 0.1757766201864746
+        },
+        "T4a_right": {
+          "preferred": 0.05175924673676491,
+          "null": 0.03271431475877762,
+          "preference_index": 0.22545435093045996
+        },
+        "T4b_left": {
+          "preferred": 0.03911363705992699,
+          "null": 0.025881150737404823,
+          "preference_index": 0.20359303831532463
+        },
+        "T4b_right": {
+          "preferred": 0.05258031189441681,
+          "null": 0.030550971627235413,
+          "preference_index": 0.2649945884833918
+        },
+        "T5a_left": {
+          "preferred": 0.0031422751490026712,
+          "null": 0.002835978055372834,
+          "preference_index": 0.05123521589122753
+        },
+        "T5a_right": {
+          "preferred": 0.006230905186384916,
+          "null": 0.0043613724410533905,
+          "preference_index": 0.17649959818955047
+        },
+        "T5b_left": {
+          "preferred": 0.002008648356422782,
+          "null": 0.0017679099692031741,
+          "preference_index": 0.0637454439727104
+        },
+        "T5b_right": {
+          "preferred": 0.003843375016003847,
+          "null": 0.002928704023361206,
+          "preference_index": 0.13506502023835432
+        }
+      },
+      "raw_input_sequence_rms": 0.2190078523210241,
+      "actual_yaw": [
+        157.79663089611486,
+        -441.23291009134454
+      ]
+    },
+    {
+      "left": "optic_p0_d1_s30_graded-t4t5_bci",
+      "right": "optic_p0_d-1_s30_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.006334710460390875,
+          "relative_rms": 0.7480007635779355
+        },
+        "VP": {
+          "paired_cell_mean_rms": 0.0007366629993454105,
+          "relative_rms": 0.2937988546522516
+        },
+        "DN": {
+          "paired_cell_mean_rms": 3.8369358411811235e-05,
+          "relative_rms": 0.08884385497985127
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.03876378387212753,
+          "null": 0.027173543348908424,
+          "preference_index": 0.1757766201864746
+        },
+        "T4a_right": {
+          "preferred": 0.05175924673676491,
+          "null": 0.03271431475877762,
+          "preference_index": 0.22545435093045996
+        },
+        "T4b_left": {
+          "preferred": 0.03911363705992699,
+          "null": 0.025881150737404823,
+          "preference_index": 0.20359303831532463
+        },
+        "T4b_right": {
+          "preferred": 0.05258031189441681,
+          "null": 0.030550971627235413,
+          "preference_index": 0.2649945884833918
+        },
+        "T5a_left": {
+          "preferred": 0.0031422751490026712,
+          "null": 0.002835978055372834,
+          "preference_index": 0.05123521589122753
+        },
+        "T5a_right": {
+          "preferred": 0.006230905186384916,
+          "null": 0.0043613724410533905,
+          "preference_index": 0.17649959818955047
+        },
+        "T5b_left": {
+          "preferred": 0.002008648356422782,
+          "null": 0.0017679099692031741,
+          "preference_index": 0.0637454439727104
+        },
+        "T5b_right": {
+          "preferred": 0.003843375016003847,
+          "null": 0.002928704023361206,
+          "preference_index": 0.13506502023835432
+        }
+      },
+      "raw_input_sequence_rms": 0.2190078523210241,
+      "actual_yaw": [
+        41.19323731427855,
+        7.036743165700983
+      ]
+    },
+    {
+      "left": "optic_p0_d1_s120_original_biological",
+      "right": "optic_p0_d-1_s120_original_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.00016302239036134196,
+          "relative_rms": 0.025977500656284076
+        },
+        "VP": {
+          "paired_cell_mean_rms": 4.8695541552775525e-05,
+          "relative_rms": 0.01994957080271024
+        },
+        "DN": {
+          "paired_cell_mean_rms": 5.027080024787083e-06,
+          "relative_rms": 0.01265437519058544
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.0028060278855264187,
+          "null": 0.002695782808586955,
+          "preference_index": 0.020037962599727694
+        },
+        "T4a_right": {
+          "preferred": 0.0029692568350583315,
+          "null": 0.0027670154813677073,
+          "preference_index": 0.035256581713570614
+        },
+        "T4b_left": {
+          "preferred": 0.0028914122376590967,
+          "null": 0.002701208693906665,
+          "preference_index": 0.034009732832933307
+        },
+        "T4b_right": {
+          "preferred": 0.0028445401694625616,
+          "null": 0.0026521123945713043,
+          "preference_index": 0.03500817499642561
+        },
+        "T5a_left": {
+          "preferred": 0.011473267339169979,
+          "null": 0.011401917785406113,
+          "preference_index": 0.0031190809329928668
+        },
+        "T5a_right": {
+          "preferred": 0.012016098946332932,
+          "null": 0.011882638558745384,
+          "preference_index": 0.005584411626497153
+        },
+        "T5b_left": {
+          "preferred": 0.011750741861760616,
+          "null": 0.011757386848330498,
+          "preference_index": -0.0002826676104911039
+        },
+        "T5b_right": {
+          "preferred": 0.011870606802403927,
+          "null": 0.011778171174228191,
+          "preference_index": 0.003908685187165463
+        }
+      },
+      "raw_input_sequence_rms": 0.218820085087116,
+      "actual_yaw": [
+        -59.117431570570375,
+        -63.06701653242743
+      ]
+    },
+    {
+      "left": "optic_p0_d1_s120_original_bci",
+      "right": "optic_p0_d-1_s120_original_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.00016302239036134196,
+          "relative_rms": 0.025977500656284076
+        },
+        "VP": {
+          "paired_cell_mean_rms": 4.8695541552775525e-05,
+          "relative_rms": 0.01994957080271024
+        },
+        "DN": {
+          "paired_cell_mean_rms": 5.027080024787083e-06,
+          "relative_rms": 0.01265437519058544
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.0028060278855264187,
+          "null": 0.002695782808586955,
+          "preference_index": 0.020037962599727694
+        },
+        "T4a_right": {
+          "preferred": 0.0029692568350583315,
+          "null": 0.0027670154813677073,
+          "preference_index": 0.035256581713570614
+        },
+        "T4b_left": {
+          "preferred": 0.0028914122376590967,
+          "null": 0.002701208693906665,
+          "preference_index": 0.034009732832933307
+        },
+        "T4b_right": {
+          "preferred": 0.0028445401694625616,
+          "null": 0.0026521123945713043,
+          "preference_index": 0.03500817499642561
+        },
+        "T5a_left": {
+          "preferred": 0.011473267339169979,
+          "null": 0.011401917785406113,
+          "preference_index": 0.0031190809329928668
+        },
+        "T5a_right": {
+          "preferred": 0.012016098946332932,
+          "null": 0.011882638558745384,
+          "preference_index": 0.005584411626497153
+        },
+        "T5b_left": {
+          "preferred": 0.011750741861760616,
+          "null": 0.011757386848330498,
+          "preference_index": -0.0002826676104911039
+        },
+        "T5b_right": {
+          "preferred": 0.011870606802403927,
+          "null": 0.011778171174228191,
+          "preference_index": 0.003908685187165463
+        }
+      },
+      "raw_input_sequence_rms": 0.218820085087116,
+      "actual_yaw": [
+        23.63159180237716,
+        21.835327153521405
+      ]
+    },
+    {
+      "left": "optic_p0_d1_s120_graded-t4t5_biological",
+      "right": "optic_p0_d-1_s120_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.0078206234826798,
+          "relative_rms": 1.0832746382753324
+        },
+        "VP": {
+          "paired_cell_mean_rms": 0.0008785344795618165,
+          "relative_rms": 0.34958803265867106
+        },
+        "DN": {
+          "paired_cell_mean_rms": 4.758493983186547e-05,
+          "relative_rms": 0.11967102148959764
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.03644515946507454,
+          "null": 0.018111981451511383,
+          "preference_index": 0.33603626775928885
+        },
+        "T4a_right": {
+          "preferred": 0.050585802644491196,
+          "null": 0.018069162964820862,
+          "preference_index": 0.47362400360428253
+        },
+        "T4b_left": {
+          "preferred": 0.037310998886823654,
+          "null": 0.01509049255400896,
+          "preference_index": 0.42404339497627064
+        },
+        "T4b_right": {
+          "preferred": 0.05016284063458443,
+          "null": 0.014462662860751152,
+          "preference_index": 0.5524162419230909
+        },
+        "T5a_left": {
+          "preferred": 0.002316125202924013,
+          "null": 0.0017287422670051455,
+          "preference_index": 0.14521685571664428
+        },
+        "T5a_right": {
+          "preferred": 0.005355339031666517,
+          "null": 0.002432822482660413,
+          "preference_index": 0.3752511479448206
+        },
+        "T5b_left": {
+          "preferred": 0.0014919232344254851,
+          "null": 0.0010382012696936727,
+          "preference_index": 0.17932791995564035
+        },
+        "T5b_right": {
+          "preferred": 0.002879038220271468,
+          "null": 0.0015621038619428873,
+          "preference_index": 0.2965305621060937
+        }
+      },
+      "raw_input_sequence_rms": 0.218820085087116,
+      "actual_yaw": [
+        336.1816407032734,
+        -449.9395751324343
+      ]
+    },
+    {
+      "left": "optic_p0_d1_s120_graded-t4t5_bci",
+      "right": "optic_p0_d-1_s120_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.0078206234826798,
+          "relative_rms": 1.0832746382753324
+        },
+        "VP": {
+          "paired_cell_mean_rms": 0.0008785344795618165,
+          "relative_rms": 0.34958803265867106
+        },
+        "DN": {
+          "paired_cell_mean_rms": 4.758493983186547e-05,
+          "relative_rms": 0.11967102148959764
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.03644515946507454,
+          "null": 0.018111981451511383,
+          "preference_index": 0.33603626775928885
+        },
+        "T4a_right": {
+          "preferred": 0.050585802644491196,
+          "null": 0.018069162964820862,
+          "preference_index": 0.47362400360428253
+        },
+        "T4b_left": {
+          "preferred": 0.037310998886823654,
+          "null": 0.01509049255400896,
+          "preference_index": 0.42404339497627064
+        },
+        "T4b_right": {
+          "preferred": 0.05016284063458443,
+          "null": 0.014462662860751152,
+          "preference_index": 0.5524162419230909
+        },
+        "T5a_left": {
+          "preferred": 0.002316125202924013,
+          "null": 0.0017287422670051455,
+          "preference_index": 0.14521685571664428
+        },
+        "T5a_right": {
+          "preferred": 0.005355339031666517,
+          "null": 0.002432822482660413,
+          "preference_index": 0.3752511479448206
+        },
+        "T5b_left": {
+          "preferred": 0.0014919232344254851,
+          "null": 0.0010382012696936727,
+          "preference_index": 0.17932791995564035
+        },
+        "T5b_right": {
+          "preferred": 0.002879038220271468,
+          "null": 0.0015621038619428873,
+          "preference_index": 0.2965305621060937
+        }
+      },
+      "raw_input_sequence_rms": 0.218820085087116,
+      "actual_yaw": [
+        44.71435547916087,
+        4.2956542978751315
+      ]
+    },
+    {
+      "left": "optic_p10_d1_s30_original_biological",
+      "right": "optic_p10_d-1_s30_original_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.00010657428812441923,
+          "relative_rms": 0.017309470734147927
+        },
+        "VP": {
+          "paired_cell_mean_rms": 3.7080048813718296e-05,
+          "relative_rms": 0.015373820528894582
+        },
+        "DN": {
+          "paired_cell_mean_rms": 1.3178556897130798e-06,
+          "relative_rms": 0.0029844942365576626
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.003040132811293006,
+          "null": 0.0030024792067706585,
+          "preference_index": 0.006231345716646239
+        },
+        "T4a_right": {
+          "preferred": 0.003193400101736188,
+          "null": 0.0031338995322585106,
+          "preference_index": 0.009403785644763005
+        },
+        "T4b_left": {
+          "preferred": 0.003115235362201929,
+          "null": 0.0030571240931749344,
+          "preference_index": 0.009414757749884135
+        },
+        "T4b_right": {
+          "preferred": 0.003028419567272067,
+          "null": 0.002975620562210679,
+          "preference_index": 0.008793912751069968
+        },
+        "T5a_left": {
+          "preferred": 0.012035833671689034,
+          "null": 0.012015227228403091,
+          "preference_index": 0.0008567789741452265
+        },
+        "T5a_right": {
+          "preferred": 0.012574339285492897,
+          "null": 0.012531345710158348,
+          "preference_index": 0.0017125035759941905
+        },
+        "T5b_left": {
+          "preferred": 0.012393536046147346,
+          "null": 0.012390512973070145,
+          "preference_index": 0.00012197656140591812
+        },
+        "T5b_right": {
+          "preferred": 0.012445365078747272,
+          "null": 0.012411544099450111,
+          "preference_index": 0.0013606269006874636
+        }
+      },
+      "raw_input_sequence_rms": 0.22042700451851585,
+      "actual_yaw": [
+        -51.745605396978874,
+        -50.0482177012712
+      ]
+    },
+    {
+      "left": "optic_p10_d1_s30_original_bci",
+      "right": "optic_p10_d-1_s30_original_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.00010657428812441923,
+          "relative_rms": 0.017309470734147927
+        },
+        "VP": {
+          "paired_cell_mean_rms": 3.7080048813718296e-05,
+          "relative_rms": 0.015373820528894582
+        },
+        "DN": {
+          "paired_cell_mean_rms": 1.3178556897130798e-06,
+          "relative_rms": 0.0029844942365576626
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.003040132811293006,
+          "null": 0.0030024792067706585,
+          "preference_index": 0.006231345716646239
+        },
+        "T4a_right": {
+          "preferred": 0.003193400101736188,
+          "null": 0.0031338995322585106,
+          "preference_index": 0.009403785644763005
+        },
+        "T4b_left": {
+          "preferred": 0.003115235362201929,
+          "null": 0.0030571240931749344,
+          "preference_index": 0.009414757749884135
+        },
+        "T4b_right": {
+          "preferred": 0.003028419567272067,
+          "null": 0.002975620562210679,
+          "preference_index": 0.008793912751069968
+        },
+        "T5a_left": {
+          "preferred": 0.012035833671689034,
+          "null": 0.012015227228403091,
+          "preference_index": 0.0008567789741452265
+        },
+        "T5a_right": {
+          "preferred": 0.012574339285492897,
+          "null": 0.012531345710158348,
+          "preference_index": 0.0017125035759941905
+        },
+        "T5b_left": {
+          "preferred": 0.012393536046147346,
+          "null": 0.012390512973070145,
+          "preference_index": 0.00012197656140591812
+        },
+        "T5b_right": {
+          "preferred": 0.012445365078747272,
+          "null": 0.012411544099450111,
+          "preference_index": 0.0013606269006874636
+        }
+      },
+      "raw_input_sequence_rms": 0.22042700451851585,
+      "actual_yaw": [
+        26.015625006057235,
+        25.751953130995844
+      ]
+    },
+    {
+      "left": "optic_p10_d1_s30_graded-t4t5_biological",
+      "right": "optic_p10_d-1_s30_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.006262594223551105,
+          "relative_rms": 0.7438232527644966
+        },
+        "VP": {
+          "paired_cell_mean_rms": 0.0007203106568917404,
+          "relative_rms": 0.28738524194008686
+        },
+        "DN": {
+          "paired_cell_mean_rms": 3.799581824933083e-05,
+          "relative_rms": 0.08585034377979966
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.03864293172955513,
+          "null": 0.027069665491580963,
+          "preference_index": 0.17611944630420984
+        },
+        "T4a_right": {
+          "preferred": 0.05168970674276352,
+          "null": 0.03244147449731827,
+          "preference_index": 0.22878832748453337
+        },
+        "T4b_left": {
+          "preferred": 0.03912530839443207,
+          "null": 0.025967257097363472,
+          "preference_index": 0.20214368872163951
+        },
+        "T4b_right": {
+          "preferred": 0.0521276481449604,
+          "null": 0.03049813210964203,
+          "preference_index": 0.2617768445684576
+        },
+        "T5a_left": {
+          "preferred": 0.003159881569445133,
+          "null": 0.0028208617586642504,
+          "preference_index": 0.056685229933010284
+        },
+        "T5a_right": {
+          "preferred": 0.0062301382422447205,
+          "null": 0.004398489370942116,
+          "preference_index": 0.17233164410217588
+        },
+        "T5b_left": {
+          "preferred": 0.001979707507416606,
+          "null": 0.0017269784584641457,
+          "preference_index": 0.06818194236323093
+        },
+        "T5b_right": {
+          "preferred": 0.0038333535194396973,
+          "null": 0.0029265235643833876,
+          "preference_index": 0.13414888224702723
+        }
+      },
+      "raw_input_sequence_rms": 0.22042700451851585,
+      "actual_yaw": [
+        152.46826175424934,
+        -420.5181884068338
+      ]
+    },
+    {
+      "left": "optic_p10_d1_s30_graded-t4t5_bci",
+      "right": "optic_p10_d-1_s30_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.006262594223551105,
+          "relative_rms": 0.7438232527644966
+        },
+        "VP": {
+          "paired_cell_mean_rms": 0.0007203106568917404,
+          "relative_rms": 0.28738524194008686
+        },
+        "DN": {
+          "paired_cell_mean_rms": 3.799581824933083e-05,
+          "relative_rms": 0.08585034377979966
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.03864293172955513,
+          "null": 0.027069665491580963,
+          "preference_index": 0.17611944630420984
+        },
+        "T4a_right": {
+          "preferred": 0.05168970674276352,
+          "null": 0.03244147449731827,
+          "preference_index": 0.22878832748453337
+        },
+        "T4b_left": {
+          "preferred": 0.03912530839443207,
+          "null": 0.025967257097363472,
+          "preference_index": 0.20214368872163951
+        },
+        "T4b_right": {
+          "preferred": 0.0521276481449604,
+          "null": 0.03049813210964203,
+          "preference_index": 0.2617768445684576
+        },
+        "T5a_left": {
+          "preferred": 0.003159881569445133,
+          "null": 0.0028208617586642504,
+          "preference_index": 0.056685229933010284
+        },
+        "T5a_right": {
+          "preferred": 0.0062301382422447205,
+          "null": 0.004398489370942116,
+          "preference_index": 0.17233164410217588
+        },
+        "T5b_left": {
+          "preferred": 0.001979707507416606,
+          "null": 0.0017269784584641457,
+          "preference_index": 0.06818194236323093
+        },
+        "T5b_right": {
+          "preferred": 0.0038333535194396973,
+          "null": 0.0029265235643833876,
+          "preference_index": 0.13414888224702723
+        }
+      },
+      "raw_input_sequence_rms": 0.22042700451851585,
+      "actual_yaw": [
+        39.331054696657475,
+        9.206542970893622
+      ]
+    },
+    {
+      "left": "optic_p10_d1_s120_original_biological",
+      "right": "optic_p10_d-1_s120_original_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.00016474994197890428,
+          "relative_rms": 0.02642930319870586
+        },
+        "VP": {
+          "paired_cell_mean_rms": 4.953686361475547e-05,
+          "relative_rms": 0.020147848673113533
+        },
+        "DN": {
+          "paired_cell_mean_rms": 3.397411385284715e-06,
+          "relative_rms": 0.0074936259995637775
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.0028336241375654936,
+          "null": 0.002707290928810835,
+          "preference_index": 0.022800062303513807
+        },
+        "T4a_right": {
+          "preferred": 0.002946787280961871,
+          "null": 0.0027478572446852922,
+          "preference_index": 0.034932827737660904
+        },
+        "T4b_left": {
+          "preferred": 0.0029061518143862486,
+          "null": 0.0027392643969506025,
+          "preference_index": 0.029561579015369894
+        },
+        "T4b_right": {
+          "preferred": 0.0028724863659590483,
+          "null": 0.0026752424892038107,
+          "preference_index": 0.0355539864815353
+        },
+        "T5a_left": {
+          "preferred": 0.011450884863734245,
+          "null": 0.011418254114687443,
+          "preference_index": 0.0014268464184928262
+        },
+        "T5a_right": {
+          "preferred": 0.011992859654128551,
+          "null": 0.011842595413327217,
+          "preference_index": 0.006304232093315329
+        },
+        "T5b_left": {
+          "preferred": 0.011756549589335918,
+          "null": 0.011769893579185009,
+          "preference_index": -0.0005671911284225929
+        },
+        "T5b_right": {
+          "preferred": 0.011831476353108883,
+          "null": 0.011715670116245747,
+          "preference_index": 0.004918058203312829
+        }
+      },
+      "raw_input_sequence_rms": 0.21932396702207688,
+      "actual_yaw": [
+        -52.12463371737965,
+        -50.185546802865645
+      ]
+    },
+    {
+      "left": "optic_p10_d1_s120_original_bci",
+      "right": "optic_p10_d-1_s120_original_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.00016474994197890428,
+          "relative_rms": 0.02642930319870586
+        },
+        "VP": {
+          "paired_cell_mean_rms": 4.953686361475547e-05,
+          "relative_rms": 0.020147848673113533
+        },
+        "DN": {
+          "paired_cell_mean_rms": 3.397411385284715e-06,
+          "relative_rms": 0.0074936259995637775
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.0028336241375654936,
+          "null": 0.002707290928810835,
+          "preference_index": 0.022800062303513807
+        },
+        "T4a_right": {
+          "preferred": 0.002946787280961871,
+          "null": 0.0027478572446852922,
+          "preference_index": 0.034932827737660904
+        },
+        "T4b_left": {
+          "preferred": 0.0029061518143862486,
+          "null": 0.0027392643969506025,
+          "preference_index": 0.029561579015369894
+        },
+        "T4b_right": {
+          "preferred": 0.0028724863659590483,
+          "null": 0.0026752424892038107,
+          "preference_index": 0.0355539864815353
+        },
+        "T5a_left": {
+          "preferred": 0.011450884863734245,
+          "null": 0.011418254114687443,
+          "preference_index": 0.0014268464184928262
+        },
+        "T5a_right": {
+          "preferred": 0.011992859654128551,
+          "null": 0.011842595413327217,
+          "preference_index": 0.006304232093315329
+        },
+        "T5b_left": {
+          "preferred": 0.011756549589335918,
+          "null": 0.011769893579185009,
+          "preference_index": -0.0005671911284225929
+        },
+        "T5b_right": {
+          "preferred": 0.011831476353108883,
+          "null": 0.011715670116245747,
+          "preference_index": 0.004918058203312829
+        }
+      },
+      "raw_input_sequence_rms": 0.21932396702207688,
+      "actual_yaw": [
+        20.692749028255406,
+        21.511230473758474
+      ]
+    },
+    {
+      "left": "optic_p10_d1_s120_graded-t4t5_biological",
+      "right": "optic_p10_d-1_s120_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.00788606582593339,
+          "relative_rms": 1.088133349447591
+        },
+        "VP": {
+          "paired_cell_mean_rms": 0.0008725931118092751,
+          "relative_rms": 0.34494823899244853
+        },
+        "DN": {
+          "paired_cell_mean_rms": 4.694348208165048e-05,
+          "relative_rms": 0.10346666087658771
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.03643038123846054,
+          "null": 0.017973583191633224,
+          "preference_index": 0.3392546524840865
+        },
+        "T4a_right": {
+          "preferred": 0.05077056586742401,
+          "null": 0.01804952695965767,
+          "preference_index": 0.47545763981321876
+        },
+        "T4b_left": {
+          "preferred": 0.03740425780415535,
+          "null": 0.015242698602378368,
+          "preference_index": 0.4209466361213179
+        },
+        "T4b_right": {
+          "preferred": 0.04977332055568695,
+          "null": 0.014308232814073563,
+          "preference_index": 0.5534367673083841
+        },
+        "T5a_left": {
+          "preferred": 0.0023336787708103657,
+          "null": 0.0017610013019293547,
+          "preference_index": 0.13985890437539794
+        },
+        "T5a_right": {
+          "preferred": 0.005404904950410128,
+          "null": 0.0024913304951041937,
+          "preference_index": 0.3689827228482769
+        },
+        "T5b_left": {
+          "preferred": 0.0015061787562444806,
+          "null": 0.0010212806519120932,
+          "preference_index": 0.1918519848729046
+        },
+        "T5b_right": {
+          "preferred": 0.0028275717049837112,
+          "null": 0.0015666269464418292,
+          "preference_index": 0.2869567032081849
+        }
+      },
+      "raw_input_sequence_rms": 0.21932396702207688,
+      "actual_yaw": [
+        340.75744636840125,
+        -477.6361083420079
+      ]
+    },
+    {
+      "left": "optic_p10_d1_s120_graded-t4t5_bci",
+      "right": "optic_p10_d-1_s120_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.00788606582593339,
+          "relative_rms": 1.088133349447591
+        },
+        "VP": {
+          "paired_cell_mean_rms": 0.0008725931118092751,
+          "relative_rms": 0.34494823899244853
+        },
+        "DN": {
+          "paired_cell_mean_rms": 4.694348208165048e-05,
+          "relative_rms": 0.10346666087658771
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.03643038123846054,
+          "null": 0.017973583191633224,
+          "preference_index": 0.3392546524840865
+        },
+        "T4a_right": {
+          "preferred": 0.05077056586742401,
+          "null": 0.01804952695965767,
+          "preference_index": 0.47545763981321876
+        },
+        "T4b_left": {
+          "preferred": 0.03740425780415535,
+          "null": 0.015242698602378368,
+          "preference_index": 0.4209466361213179
+        },
+        "T4b_right": {
+          "preferred": 0.04977332055568695,
+          "null": 0.014308232814073563,
+          "preference_index": 0.5534367673083841
+        },
+        "T5a_left": {
+          "preferred": 0.0023336787708103657,
+          "null": 0.0017610013019293547,
+          "preference_index": 0.13985890437539794
+        },
+        "T5a_right": {
+          "preferred": 0.005404904950410128,
+          "null": 0.0024913304951041937,
+          "preference_index": 0.3689827228482769
+        },
+        "T5b_left": {
+          "preferred": 0.0015061787562444806,
+          "null": 0.0010212806519120932,
+          "preference_index": 0.1918519848729046
+        },
+        "T5b_right": {
+          "preferred": 0.0028275717049837112,
+          "null": 0.0015666269464418292,
+          "preference_index": 0.2869567032081849
+        }
+      },
+      "raw_input_sequence_rms": 0.21932396702207688,
+      "actual_yaw": [
+        39.215698251318116,
+        -0.8294676898114801
+      ]
+    },
+    {
+      "left": "optic_p20_d1_s30_original_biological",
+      "right": "optic_p20_d-1_s30_original_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.00011143670515367934,
+          "relative_rms": 0.018112882637183268
+        },
+        "VP": {
+          "paired_cell_mean_rms": 3.435287990202967e-05,
+          "relative_rms": 0.014289935419771515
+        },
+        "DN": {
+          "paired_cell_mean_rms": 9.747358797525312e-07,
+          "relative_rms": 0.002252249730583991
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.003041462739929557,
+          "null": 0.003000144846737385,
+          "preference_index": 0.00683889057550121
+        },
+        "T4a_right": {
+          "preferred": 0.003199196420609951,
+          "null": 0.0031347512267529964,
+          "preference_index": 0.0101745700208954
+        },
+        "T4b_left": {
+          "preferred": 0.003119559958577156,
+          "null": 0.0030618738383054733,
+          "preference_index": 0.009332158550568377
+        },
+        "T4b_right": {
+          "preferred": 0.003033530432730913,
+          "null": 0.0029768904205411673,
+          "preference_index": 0.009423634977155947
+        },
+        "T5a_left": {
+          "preferred": 0.01205374114215374,
+          "null": 0.012037918902933598,
+          "preference_index": 0.0006567517219599823
+        },
+        "T5a_right": {
+          "preferred": 0.012572442181408405,
+          "null": 0.012524649500846863,
+          "preference_index": 0.0019043115100635226
+        },
+        "T5b_left": {
+          "preferred": 0.012396161444485188,
+          "null": 0.01238902285695076,
+          "preference_index": 0.00028801833576545344
+        },
+        "T5b_right": {
+          "preferred": 0.012431813403964043,
+          "null": 0.012398683466017246,
+          "preference_index": 0.0013342438582255862
+        }
+      },
+      "raw_input_sequence_rms": 0.22114913211199486,
+      "actual_yaw": [
+        -49.77355949808228,
+        -48.99902336508944
+      ]
+    },
+    {
+      "left": "optic_p20_d1_s30_original_bci",
+      "right": "optic_p20_d-1_s30_original_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.00011143670515367934,
+          "relative_rms": 0.018112882637183268
+        },
+        "VP": {
+          "paired_cell_mean_rms": 3.435287990202967e-05,
+          "relative_rms": 0.014289935419771515
+        },
+        "DN": {
+          "paired_cell_mean_rms": 9.747358797525312e-07,
+          "relative_rms": 0.002252249730583991
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.003041462739929557,
+          "null": 0.003000144846737385,
+          "preference_index": 0.00683889057550121
+        },
+        "T4a_right": {
+          "preferred": 0.003199196420609951,
+          "null": 0.0031347512267529964,
+          "preference_index": 0.0101745700208954
+        },
+        "T4b_left": {
+          "preferred": 0.003119559958577156,
+          "null": 0.0030618738383054733,
+          "preference_index": 0.009332158550568377
+        },
+        "T4b_right": {
+          "preferred": 0.003033530432730913,
+          "null": 0.0029768904205411673,
+          "preference_index": 0.009423634977155947
+        },
+        "T5a_left": {
+          "preferred": 0.01205374114215374,
+          "null": 0.012037918902933598,
+          "preference_index": 0.0006567517219599823
+        },
+        "T5a_right": {
+          "preferred": 0.012572442181408405,
+          "null": 0.012524649500846863,
+          "preference_index": 0.0019043115100635226
+        },
+        "T5b_left": {
+          "preferred": 0.012396161444485188,
+          "null": 0.01238902285695076,
+          "preference_index": 0.00028801833576545344
+        },
+        "T5b_right": {
+          "preferred": 0.012431813403964043,
+          "null": 0.012398683466017246,
+          "preference_index": 0.0013342438582255862
+        }
+      },
+      "raw_input_sequence_rms": 0.22114913211199486,
+      "actual_yaw": [
+        24.785156255770715,
+        24.406127935369994
+      ]
+    },
+    {
+      "left": "optic_p20_d1_s30_graded-t4t5_biological",
+      "right": "optic_p20_d-1_s30_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.006249203244370814,
+          "relative_rms": 0.7389664562806578
+        },
+        "VP": {
+          "paired_cell_mean_rms": 0.0007272935640874398,
+          "relative_rms": 0.29050960594133596
+        },
+        "DN": {
+          "paired_cell_mean_rms": 3.863799249235604e-05,
+          "relative_rms": 0.08905916170156797
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.03864503651857376,
+          "null": 0.027147343382239342,
+          "preference_index": 0.1747572158583302
+        },
+        "T4a_right": {
+          "preferred": 0.05200294777750969,
+          "null": 0.032459914684295654,
+          "preference_index": 0.23138018915496902
+        },
+        "T4b_left": {
+          "preferred": 0.03911496698856354,
+          "null": 0.025906624272465706,
+          "preference_index": 0.20313779561114995
+        },
+        "T4b_right": {
+          "preferred": 0.052264031022787094,
+          "null": 0.03065006248652935,
+          "preference_index": 0.2606790669859818
+        },
+        "T5a_left": {
+          "preferred": 0.0031258934177458286,
+          "null": 0.0028001980390399694,
+          "preference_index": 0.05495955994367166
+        },
+        "T5a_right": {
+          "preferred": 0.006292122881859541,
+          "null": 0.0043372586369514465,
+          "preference_index": 0.18391138198065693
+        },
+        "T5b_left": {
+          "preferred": 0.001971903955563903,
+          "null": 0.0017210828373208642,
+          "preference_index": 0.06791822777659927
+        },
+        "T5b_right": {
+          "preferred": 0.0038250386714935303,
+          "null": 0.002930734073743224,
+          "preference_index": 0.13237635890705038
+        }
+      },
+      "raw_input_sequence_rms": 0.22114913211199486,
+      "actual_yaw": [
+        147.30468753429705,
+        -419.83703606292534
+      ]
+    },
+    {
+      "left": "optic_p20_d1_s30_graded-t4t5_bci",
+      "right": "optic_p20_d-1_s30_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.006249203244370814,
+          "relative_rms": 0.7389664562806578
+        },
+        "VP": {
+          "paired_cell_mean_rms": 0.0007272935640874398,
+          "relative_rms": 0.29050960594133596
+        },
+        "DN": {
+          "paired_cell_mean_rms": 3.863799249235604e-05,
+          "relative_rms": 0.08905916170156797
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.03864503651857376,
+          "null": 0.027147343382239342,
+          "preference_index": 0.1747572158583302
+        },
+        "T4a_right": {
+          "preferred": 0.05200294777750969,
+          "null": 0.032459914684295654,
+          "preference_index": 0.23138018915496902
+        },
+        "T4b_left": {
+          "preferred": 0.03911496698856354,
+          "null": 0.025906624272465706,
+          "preference_index": 0.20313779561114995
+        },
+        "T4b_right": {
+          "preferred": 0.052264031022787094,
+          "null": 0.03065006248652935,
+          "preference_index": 0.2606790669859818
+        },
+        "T5a_left": {
+          "preferred": 0.0031258934177458286,
+          "null": 0.0028001980390399694,
+          "preference_index": 0.05495955994367166
+        },
+        "T5a_right": {
+          "preferred": 0.006292122881859541,
+          "null": 0.0043372586369514465,
+          "preference_index": 0.18391138198065693
+        },
+        "T5b_left": {
+          "preferred": 0.001971903955563903,
+          "null": 0.0017210828373208642,
+          "preference_index": 0.06791822777659927
+        },
+        "T5b_right": {
+          "preferred": 0.0038250386714935303,
+          "null": 0.002930734073743224,
+          "preference_index": 0.13237635890705038
+        }
+      },
+      "raw_input_sequence_rms": 0.22114913211199486,
+      "actual_yaw": [
+        37.29309082899542,
+        9.898681642929688
+      ]
+    },
+    {
+      "left": "optic_p20_d1_s120_original_biological",
+      "right": "optic_p20_d-1_s120_original_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.00017604394367532736,
+          "relative_rms": 0.02807863349138208
+        },
+        "VP": {
+          "paired_cell_mean_rms": 4.922234061631731e-05,
+          "relative_rms": 0.020192250406983657
+        },
+        "DN": {
+          "paired_cell_mean_rms": 1.9883377482480276e-06,
+          "relative_rms": 0.004297447653738061
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.0028163918759673834,
+          "null": 0.002690558787435293,
+          "preference_index": 0.02284986668674631
+        },
+        "T4a_right": {
+          "preferred": 0.002980079734697938,
+          "null": 0.002769885351881385,
+          "preference_index": 0.0365557667942368
+        },
+        "T4b_left": {
+          "preferred": 0.002921485574916005,
+          "null": 0.0027397836092859507,
+          "preference_index": 0.032095623734869724
+        },
+        "T4b_right": {
+          "preferred": 0.0028492838609963655,
+          "null": 0.0026608973275870085,
+          "preference_index": 0.03418880921111798
+        },
+        "T5a_left": {
+          "preferred": 0.011451859958469868,
+          "null": 0.011405384168028831,
+          "preference_index": 0.002033306823070719
+        },
+        "T5a_right": {
+          "preferred": 0.01203550398349762,
+          "null": 0.011890471912920475,
+          "preference_index": 0.006061699267731661
+        },
+        "T5b_left": {
+          "preferred": 0.01175985299050808,
+          "null": 0.01172731164842844,
+          "preference_index": 0.0013854946979980547
+        },
+        "T5b_right": {
+          "preferred": 0.011868183501064777,
+          "null": 0.011754674836993217,
+          "preference_index": 0.004805035124978287
+        }
+      },
+      "raw_input_sequence_rms": 0.21986507332778363,
+      "actual_yaw": [
+        -47.88391106014228,
+        -49.36157219329891
+      ]
+    },
+    {
+      "left": "optic_p20_d1_s120_original_bci",
+      "right": "optic_p20_d-1_s120_original_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.00017604394367532736,
+          "relative_rms": 0.02807863349138208
+        },
+        "VP": {
+          "paired_cell_mean_rms": 4.922234061631731e-05,
+          "relative_rms": 0.020192250406983657
+        },
+        "DN": {
+          "paired_cell_mean_rms": 1.9883377482480276e-06,
+          "relative_rms": 0.004297447653738061
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.0028163918759673834,
+          "null": 0.002690558787435293,
+          "preference_index": 0.02284986668674631
+        },
+        "T4a_right": {
+          "preferred": 0.002980079734697938,
+          "null": 0.002769885351881385,
+          "preference_index": 0.0365557667942368
+        },
+        "T4b_left": {
+          "preferred": 0.002921485574916005,
+          "null": 0.0027397836092859507,
+          "preference_index": 0.032095623734869724
+        },
+        "T4b_right": {
+          "preferred": 0.0028492838609963655,
+          "null": 0.0026608973275870085,
+          "preference_index": 0.03418880921111798
+        },
+        "T5a_left": {
+          "preferred": 0.011451859958469868,
+          "null": 0.011405384168028831,
+          "preference_index": 0.002033306823070719
+        },
+        "T5a_right": {
+          "preferred": 0.01203550398349762,
+          "null": 0.011890471912920475,
+          "preference_index": 0.006061699267731661
+        },
+        "T5b_left": {
+          "preferred": 0.01175985299050808,
+          "null": 0.01172731164842844,
+          "preference_index": 0.0013854946979980547
+        },
+        "T5b_right": {
+          "preferred": 0.011868183501064777,
+          "null": 0.011754674836993217,
+          "preference_index": 0.004805035124978287
+        }
+      },
+      "raw_input_sequence_rms": 0.21986507332778363,
+      "actual_yaw": [
+        24.197387700946365,
+        23.19763184133859
+      ]
+    },
+    {
+      "left": "optic_p20_d1_s120_graded-t4t5_biological",
+      "right": "optic_p20_d-1_s120_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.007792924614183058,
+          "relative_rms": 1.084872157890081
+        },
+        "VP": {
+          "paired_cell_mean_rms": 0.000866192589119256,
+          "relative_rms": 0.3454997458609652
+        },
+        "DN": {
+          "paired_cell_mean_rms": 4.669743943392929e-05,
+          "relative_rms": 0.10086178801950109
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.03643365204334259,
+          "null": 0.018097050487995148,
+          "preference_index": 0.3362619717667032
+        },
+        "T4a_right": {
+          "preferred": 0.0508587472140789,
+          "null": 0.01799357496201992,
+          "preference_index": 0.4773284504119509
+        },
+        "T4b_left": {
+          "preferred": 0.037468794733285904,
+          "null": 0.015133396722376347,
+          "preference_index": 0.4246096482370166
+        },
+        "T4b_right": {
+          "preferred": 0.049651626497507095,
+          "null": 0.014315866865217686,
+          "preference_index": 0.5524018180823059
+        },
+        "T5a_left": {
+          "preferred": 0.0023850100114941597,
+          "null": 0.0017877118661999702,
+          "preference_index": 0.1431435314066789
+        },
+        "T5a_right": {
+          "preferred": 0.005340246483683586,
+          "null": 0.0024121892638504505,
+          "preference_index": 0.3776951289647028
+        },
+        "T5b_left": {
+          "preferred": 0.0015398310497403145,
+          "null": 0.001025695470161736,
+          "preference_index": 0.20040158438814584
+        },
+        "T5b_right": {
+          "preferred": 0.0028076800517737865,
+          "null": 0.001571193104609847,
+          "preference_index": 0.2823756027458757
+        }
+      },
+      "raw_input_sequence_rms": 0.21986507332778363,
+      "actual_yaw": [
+        341.04309089971775,
+        -434.60815423042703
+      ]
+    },
+    {
+      "left": "optic_p20_d1_s120_graded-t4t5_bci",
+      "right": "optic_p20_d-1_s120_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "layers": {
+        "T4T5": {
+          "paired_cell_mean_rms": 0.007792924614183058,
+          "relative_rms": 1.084872157890081
+        },
+        "VP": {
+          "paired_cell_mean_rms": 0.000866192589119256,
+          "relative_rms": 0.3454997458609652
+        },
+        "DN": {
+          "paired_cell_mean_rms": 4.669743943392929e-05,
+          "relative_rms": 0.10086178801950109
+        }
+      },
+      "horizontal_subtypes": {
+        "T4a_left": {
+          "preferred": 0.03643365204334259,
+          "null": 0.018097050487995148,
+          "preference_index": 0.3362619717667032
+        },
+        "T4a_right": {
+          "preferred": 0.0508587472140789,
+          "null": 0.01799357496201992,
+          "preference_index": 0.4773284504119509
+        },
+        "T4b_left": {
+          "preferred": 0.037468794733285904,
+          "null": 0.015133396722376347,
+          "preference_index": 0.4246096482370166
+        },
+        "T4b_right": {
+          "preferred": 0.049651626497507095,
+          "null": 0.014315866865217686,
+          "preference_index": 0.5524018180823059
+        },
+        "T5a_left": {
+          "preferred": 0.0023850100114941597,
+          "null": 0.0017877118661999702,
+          "preference_index": 0.1431435314066789
+        },
+        "T5a_right": {
+          "preferred": 0.005340246483683586,
+          "null": 0.0024121892638504505,
+          "preference_index": 0.3776951289647028
+        },
+        "T5b_left": {
+          "preferred": 0.0015398310497403145,
+          "null": 0.001025695470161736,
+          "preference_index": 0.20040158438814584
+        },
+        "T5b_right": {
+          "preferred": 0.0028076800517737865,
+          "null": 0.001571193104609847,
+          "preference_index": 0.2823756027458757
+        }
+      },
+      "raw_input_sequence_rms": 0.21986507332778363,
+      "actual_yaw": [
+        48.98803712078086,
+        13.32092285466399
+      ]
+    }
+  ],
+  "feedback": [],
+  "comparisons": [
+    {
+      "original": "optic_p0_d0_s0_original_biological",
+      "candidate": "optic_p0_d0_s0_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        104.29267357998252,
+        99.65565156995562
+      ],
+      "yaw": [
+        -71.90002434698403,
+        -596.1071777055288
+      ]
+    },
+    {
+      "original": "optic_p0_d0_s0_original_bci",
+      "candidate": "optic_p0_d0_s0_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        19.37438965294845,
+        23.24707031791263
+      ]
+    },
+    {
+      "original": "optic_p0_d-1_s30_original_biological",
+      "candidate": "optic_p0_d-1_s30_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        78.08800073446571,
+        74.85291893149277
+      ],
+      "yaw": [
+        -52.4597167252702,
+        -441.23291009134454
+      ]
+    },
+    {
+      "original": "optic_p0_d-1_s30_original_bci",
+      "candidate": "optic_p0_d-1_s30_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        24.845581060472284,
+        7.036743165700983
+      ]
+    },
+    {
+      "original": "optic_p0_d1_s30_original_biological",
+      "candidate": "optic_p0_d1_s30_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        78.49548469467963,
+        68.27573961344328
+      ],
+      "yaw": [
+        -50.597534107649096,
+        157.79663089611486
+      ]
+    },
+    {
+      "original": "optic_p0_d1_s30_original_bci",
+      "candidate": "optic_p0_d1_s30_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        26.081542974822582,
+        41.19323731427855
+      ]
+    },
+    {
+      "original": "optic_p0_d-1_s120_original_biological",
+      "candidate": "optic_p0_d-1_s120_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        78.39395596510424,
+        76.74952973310552
+      ],
+      "yaw": [
+        -63.06701653242743,
+        -449.9395751324343
+      ]
+    },
+    {
+      "original": "optic_p0_d-1_s120_original_bci",
+      "candidate": "optic_p0_d-1_s120_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        21.835327153521405,
+        4.2956542978751315
+      ]
+    },
+    {
+      "original": "optic_p0_d1_s120_original_biological",
+      "candidate": "optic_p0_d1_s120_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        77.49034987363235,
+        67.82270181361352
+      ],
+      "yaw": [
+        -59.117431570570375,
+        336.1816407032734
+      ]
+    },
+    {
+      "original": "optic_p0_d1_s120_original_bci",
+      "candidate": "optic_p0_d1_s120_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        23.63159180237716,
+        44.71435547916087
+      ]
+    },
+    {
+      "original": "optic_p10_d0_s0_original_biological",
+      "candidate": "optic_p10_d0_s0_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        16.080083328555062,
+        11.31690238149904
+      ],
+      "yaw": [
+        -91.36779778901666,
+        -573.5687255518435
+      ]
+    },
+    {
+      "original": "optic_p10_d0_s0_original_bci",
+      "candidate": "optic_p10_d0_s0_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        68.13171388305065,
+        106.13342287627361
+      ]
+    },
+    {
+      "original": "optic_p10_d-1_s30_original_biological",
+      "candidate": "optic_p10_d-1_s30_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        79.81601658432693,
+        76.53688790979835
+      ],
+      "yaw": [
+        -50.0482177012712,
+        -420.5181884068338
+      ]
+    },
+    {
+      "original": "optic_p10_d-1_s30_original_bci",
+      "candidate": "optic_p10_d-1_s30_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        25.751953130995844,
+        9.206542970893622
+      ]
+    },
+    {
+      "original": "optic_p10_d1_s30_original_biological",
+      "candidate": "optic_p10_d1_s30_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        80.40635336272793,
+        70.55611258942919
+      ],
+      "yaw": [
+        -51.745605396978874,
+        152.46826175424934
+      ]
+    },
+    {
+      "original": "optic_p10_d1_s30_original_bci",
+      "candidate": "optic_p10_d1_s30_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        26.015625006057235,
+        39.331054696657475
+      ]
+    },
+    {
+      "original": "optic_p10_d-1_s120_original_biological",
+      "candidate": "optic_p10_d-1_s120_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        79.47819981118617,
+        77.89985809177769
+      ],
+      "yaw": [
+        -50.185546802865645,
+        -477.6361083420079
+      ]
+    },
+    {
+      "original": "optic_p10_d-1_s120_original_bci",
+      "candidate": "optic_p10_d-1_s120_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        21.511230473758474,
+        -0.8294676898114801
+      ]
+    },
+    {
+      "original": "optic_p10_d1_s120_original_biological",
+      "candidate": "optic_p10_d1_s120_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        80.06955953648816,
+        71.12411071293444
+      ],
+      "yaw": [
+        -52.12463371737965,
+        340.75744636840125
+      ]
+    },
+    {
+      "original": "optic_p10_d1_s120_original_bci",
+      "candidate": "optic_p10_d1_s120_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        20.692749028255406,
+        39.215698251318116
+      ]
+    },
+    {
+      "original": "optic_p20_d0_s0_original_biological",
+      "candidate": "optic_p20_d0_s0_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        92.66869062730294,
+        88.26879957925571
+      ],
+      "yaw": [
+        -48.229980396160386,
+        308.75976569688873
+      ]
+    },
+    {
+      "original": "optic_p20_d0_s0_original_bci",
+      "candidate": "optic_p20_d0_s0_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        -40.18249504272421,
+        -87.76977532724152
+      ]
+    },
+    {
+      "original": "optic_p20_d-1_s30_original_biological",
+      "candidate": "optic_p20_d-1_s30_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        78.25044628277016,
+        74.59344821597784
+      ],
+      "yaw": [
+        -48.99902336508944,
+        -419.83703606292534
+      ]
+    },
+    {
+      "original": "optic_p20_d-1_s30_original_bci",
+      "candidate": "optic_p20_d-1_s30_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        24.406127935369994,
+        9.898681642929688
+      ]
+    },
+    {
+      "original": "optic_p20_d1_s30_original_biological",
+      "candidate": "optic_p20_d1_s30_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        78.80884107401808,
+        68.86420590411115
+      ],
+      "yaw": [
+        -49.77355949808228,
+        147.30468753429705
+      ]
+    },
+    {
+      "original": "optic_p20_d1_s30_original_bci",
+      "candidate": "optic_p20_d1_s30_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        24.785156255770715,
+        37.29309082899542
+      ]
+    },
+    {
+      "original": "optic_p20_d-1_s120_original_biological",
+      "candidate": "optic_p20_d-1_s120_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        80.08268218610797,
+        78.3824129888141
+      ],
+      "yaw": [
+        -49.36157219329891,
+        -434.60815423042703
+      ]
+    },
+    {
+      "original": "optic_p20_d-1_s120_original_bci",
+      "candidate": "optic_p20_d-1_s120_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        23.19763184133859,
+        13.32092285466399
+      ]
+    },
+    {
+      "original": "optic_p20_d1_s120_original_biological",
+      "candidate": "optic_p20_d1_s120_graded-t4t5_biological",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        81.62223014061703,
+        72.54940937511714
+      ],
+      "yaw": [
+        -47.88391106014228,
+        341.04309089971775
+      ]
+    },
+    {
+      "original": "optic_p20_d1_s120_original_bci",
+      "candidate": "optic_p20_d1_s120_graded-t4t5_bci",
+      "matched": {
+        "map_equal": true,
+        "main_state_equal": true,
+        "position_error": 0.0,
+        "yaw_error": 0.0,
+        "pitch_error": 0.0
+      },
+      "motion": [
+        0.0,
+        0.0
+      ],
+      "yaw": [
+        24.197387700946365,
+        48.98803712078086
+      ]
+    }
+  ],
+  "behavior": []
+}

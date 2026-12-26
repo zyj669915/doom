@@ -1,0 +1,7 @@
+{
+  "status": "BLOCKED_OR_FAILED",
+  "training_steps": 0,
+  "adapter": {},
+  "loops": {},
+  "error": "Failed to create message queues: \u62d2\u7edd\u8bbf\u95ee\u3002"
+}

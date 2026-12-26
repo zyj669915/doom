@@ -1,0 +1,51 @@
+{
+  "schema": "named-activation-v2",
+  "baseline": 0.3764705882352941,
+  "substeps": 5,
+  "graph_manifest_sha256": "6b77b2e91c4e01baafaea01793d1f22475773af4b479284ac3539bed41f6117e",
+  "training_steps": 0,
+  "method": "fixed visual stimulus bank, no actions/rewards/targets",
+  "modes": {
+    "biological": {
+      "turn_scale": 0.0001059998852724675,
+      "move_scale": 0.0028242833017429777,
+      "attack_threshold": 3.828406875072687e-06
+    },
+    "bci": {
+      "turn_scale": 0.0011003886029357084,
+      "move_scale": 0.00025083611872105387,
+      "attack_threshold": 0.00022689413344778586
+    }
+  },
+  "audit": {
+    "biological": {
+      "calibration_samples": 24,
+      "heldout": 24,
+      "turn_saturation": 0.08333333333333333,
+      "move_saturation": 0.08333333333333333,
+      "attack_positive_dev": 9,
+      "attack_above_threshold_heldout": 7,
+      "neutral_raw": {
+        "left": -1.0836492293775368e-11,
+        "right": -1.1594130169823025e-11,
+        "forward": -1.2334884502696042e-10,
+        "back": -1.2759092827413498e-11,
+        "attack": 7.975776665497666e-14
+      }
+    },
+    "bci": {
+      "calibration_samples": 24,
+      "heldout": 24,
+      "turn_saturation": 0.08333333333333333,
+      "move_saturation": 0.16666666666666666,
+      "attack_positive_dev": 8,
+      "attack_above_threshold_heldout": 5,
+      "neutral_raw": {
+        "left": -3.4315529584549864e-11,
+        "right": -3.2853726683601536e-11,
+        "forward": 1.8563750363298492e-11,
+        "attack": 1.8563750363298492e-11
+      }
+    }
+  }
+}

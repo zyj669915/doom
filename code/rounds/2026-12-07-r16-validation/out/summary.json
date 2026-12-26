@@ -1,0 +1,145 @@
+[
+  {
+    "test_id": "T00",
+    "status": "PASS",
+    "expected": "环境参数完整落盘；named-only 不加载 trained 读出即跑通，毒化后状态哈希不变",
+    "observed": "{\"plain_sha\": \"29ffb79517921982\", \"poison_sha\": \"29ffb79517921982\", \"max_abs\": 0.7159949541091919, \"codes\": [0, 0], \"source_readout_refs\": [\"tests/t00_named_only.py:5\"]}",
+    "n": 2,
+    "tolerance": "状态哈希完全一致",
+    "run_id": "20261206T223608",
+    "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\baseline\\environment.json;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\logs\\T00_named_only_poison.log",
+    "reason": ""
+  },
+  {
+    "test_id": "T01",
+    "status": "PASS",
+    "expected": "14 个具名细胞 index/body_id/type/side 全部一致；5 组共 10 个细胞互不重叠；空组抛异常",
+    "observed": "{\"neurons\": 166700, \"readouts_declared\": 14, \"readout_rows_checked\": 14, \"all_index_ok\": true, \"all_id_match\": true, \"all_type_match\": true, \"all_side_match\": true, \"groups\": {\"attack\": {\"n\": 2, \"indices\": [306, 6367]}, \"left\": {\"n\": 1, \"indices\": [131957]}, \"right\": {\"n\": 1, \"indices\": [332]}, \"forward\": {\"n\": 2, \"indices\": [489, 142493]}, \"back\": {\"n\": 4, \"indices\": [706, 1196, 1240, 2194]}}, \"group_ok\": true, \"disjoint\": true, \"action_cells\": 10, \"extra_display_cells\": 4, \"manifest_fields\": [\"id\", \"index\", \"side\", \"type\"], \"motor_interface\": \"Two fixed readout modes: biological-role comparison (DNa02 turn; DNp09/MDN motion; MN9 attack) and explicit visual-neuron BCI (DNp20 R-L turns; DNpe017 summed rate moves forward; DNpe017 spikes press attack). BCI gains are chosen engineering mappings, not natural fly behaviors. No aiming, target coordinates, auto-fire, stuck recovery, or game policy.\", \"source\": \"compiled/neuron_body_id.bin + manifest.readouts（上游 doomfly manifest v1）\", \"compiled_manifest_sha256\": \"6b77b2e91c4e01baafaea01793d1f22475773af4b479284ac3539bed41f6117e\", \"empty_group_raises\": true, \"empty_group_error\": \"ValueError: 动作通道缺少具名细胞: ['right']\"}",
+    "n": 14,
+    "tolerance": "逐值相等，无容差",
+    "run_id": "20261206T223645",
+    "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T01_readouts.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T01_summary.json",
+    "reason": ""
+  },
+  {
+    "test_id": "T02",
+    "status": "PASS",
+    "expected": "结构完全一致；max_rel<=1e-5；转置/换ID/翻符号三种负对照都必须被检出",
+    "observed": "{\"max_abs\": 8.65275907591112e-08, \"max_rel\": 9.614176751012354e-08, \"rms\": 2.752330229668948e-09, \"missing\": 0, \"extra\": 0, \"transpose_ratio\": 20802612.904931773, \"nnz_ref\": 6197663, \"nnz_prod\": 6197663}",
+    "n": 6197663,
+    "tolerance": "max_rel<=1e-5",
+    "run_id": "20261206T223655",
+    "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T02_edge_diff.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T02_matrix_summary.json;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T02_negative_controls.json",
+    "reason": ""
+  },
+  {
+    "test_id": "T03",
+    "status": "PASS",
+    "expected": "A: 6 种均匀色 + 单柱/单眼/带/掩码/亮点/条纹的注入与生产公式逐值一致(<=1e-6)且 S 外为 0；颜色通道顺序正确；B: 真机 sweep 注入一致",
+    "observed": "{\"max_inj_diff\": 7.152557373046875e-07, \"leak_max\": 2.718478597785179e-08, \"colour\": {\"blue_on_R8p\": 3.5321173667907715, \"green_on_R8p\": -0.4678826630115509, \"green_on_R8y\": 3.5321168899536133, \"blue_on_R8y\": -0.4678826630115509, \"black_l1\": -0.4678826630115509, \"white_l1\": 3.5321176052093506, \"red_l1\": -0.4678826630115509, \"green_l1\": 2.132117509841919, \"blue_l1\": 0.9321174025535583, \"neutral_l1\": -0.0012238139752298594, \"blue_channel_ok\": true, \"green_channel_ok\": true, \"white_positive_black_negative\": true}, \"propagation\": {\"du_max\": 3.5321173667907715, \"du_nonzero\": 2991, \"h1_l2\": 40.94743336482666, \"h12_l2\": 63.35325848205775, \"h1_max\": 0.7487183519637686, \"h12_max\": 0.99971539353477, \"note\": \"左眼单独驱动；Δu 只出现在左眼柱对应细胞，h12 的对侧活动属于循环传播而非注入串线\"}, \"engine\": {\"covered\": 1762, \"columns\": 1771, \"max_abs_diff_vs_prod\": 7.152557373046875e-07, \"goal_drive_mean\": 0.06889095902442932, \"yaw_error\": 0.0, \"drift\": 0.0}, \"n_conditions\": 13}",
+    "n": 13,
+    "tolerance": "|Δu|<=1e-6；S 外<=1e-6（float32 舍入）",
+    "run_id": "20261206T224002",
+    "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T03_summary.json;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T03_injection.npz;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\figures\\T03_input_heatmaps.png",
+    "reason": ""
+  },
+  {
+    "test_id": "T04",
+    "status": "PASS",
+    "expected": "玩具网络手算一致(1e-12)；真实网络 1/2/5/12/15 子步 rel<1e-3、无 NaN、饱和<5%；视觉刺激对 DN 产生远超数值噪声的可重复响应；切断 DN 入边使响应<5%",
+    "observed": "{\"toy_ok\": true, \"oracle\": [{\"step\": 1, \"max_abs_all\": 4.274033127416032e-08, \"max_abs_pick\": 4.274033127416032e-08, \"rmse_pick\": 1.1224160877705664e-08, \"rel\": 5.708465673131109e-08}, {\"step\": 2, \"max_abs_all\": 2.7541636438144224e-07, \"max_abs_pick\": 5.34254140927004e-08, \"rmse_pick\": 1.403020109713208e-08, \"rel\": 5.702686807546868e-08}, {\"step\": 5, \"max_abs_all\": 1.889988067160786e-07, \"max_abs_pick\": 5.252964633403636e-08, \"rmse_pick\": 1.3363488159224182e-08, \"rel\": 5.25964998800098e-08}, {\"step\": 12, \"max_abs_all\": 2.1369456615349947e-07, \"max_abs_pick\": 5.2289719410014755e-08, \"rmse_pick\": 1.3445724641436612e-08, \"rel\": 5.230460333542311e-08}, {\"step\": 15, \"max_abs_all\": 2.5556263794079825e-07, \"max_abs_pick\": 5.228842226649694e-08, \"rmse_pick\": 1.3440720546948707e-08, \"rel\": 5.230330268300105e-08}], \"finite\": true, \"sat\": 0.00017396520695860828, \"causal\": {\"steps\": 15, \"dn_delta_l2\": 0.14332062120197972, \"dn_delta_max\": 0.13342127869447634, \"named_delta\": 0.0020101395471955243, \"motors_delta_l2\": 0.0010850959149321293, \"whole_delta_l2\": 63.35410448194898, \"latency_first_nonzero\": 2, \"det_repeat_max_diff\": 0.0, \"numerical_noise\": 1e-15, \"snr\": 143320621201979.72}, \"ablation\": [{\"condition\": \"normal\", \"dn_l2\": 0.14332062460445744}, {\"condition\": \"ablate_all_DN_inputs\", \"dn_l2\": 0.0}, {\"condition\": \"random_ablate_same_nnz\", \"dn_l2\": 0.09931405075394749}], \"ablation_ok\": true}",
+    "n": 5,
+    "tolerance": "rel<1e-3；SNR>100；消融<5%",
+    "run_id": "20261206T224232",
+    "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T04_oracle_diff.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T04_states.npz;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\figures\\T04_response_traces.png;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T04_ablation.csv",
+    "reason": ""
+  },
+  {
+    "test_id": "T05",
+    "status": "PASS",
+    "expected": "8 组向量、5 通道单调性、越界/NaN/缺标尺/空组异常、真实 index 注入全链路均符合预注册规则",
+    "observed": "{\"cases\": 27, \"failed\": 0, \"first_fail\": null, \"edge\": {\"clip_right_3\": true, \"clip_forward_neg\": true, \"clip_attack_2\": true, \"nan_raises\": true, \"missing_scale_raises\": true, \"empty_group_raises\": true}}",
+    "n": 27,
+    "tolerance": "逐值相等",
+    "run_id": "20261206T224312",
+    "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T05_decoder_cases.csv",
+    "reason": ""
+  },
+  {
+    "test_id": "T06",
+    "status": "PASS",
+    "expected": "零指令静止；±转向反向且|Δyaw|>1°；前进/后退位移方向正确；同一 tic 可并行；act() 标度约 15°/19 单位；右转命令使 yaw 减小；攻击按钮如实报告",
+    "observed": "{\"checks\": {\"zero_static\": true, \"turn_moves\": true, \"turn_reverses\": true, \"forward_moves\": true, \"back_moves\": true, \"parallel_both\": true, \"act_turn_scale\": true, \"act_forward_scale\": true, \"right_command_decreases_yaw\": true, \"attack_button\": \"OK\"}, \"failed\": [], \"buttons\": [\"TURN_LEFT_RIGHT_DELTA\", \"LOOK_UP_DOWN_DELTA\", \"MOVE_FORWARD_BACKWARD_DELTA\"], \"turn_pos\": {\"label\": \"turn_+20\", \"turn\": 20.0, \"pitch\": 0.0, \"forward\": 0.0, \"tics\": 1, \"yaw0\": 0.01647949219133693, \"yaw1\": 340.0213623838549, \"delta_yaw\": -19.995117108336444, \"displacement\": 0.0, \"forward_component\": 0.0, \"lateral_component\": 0.0, \"pose_changed\": true}, \"turn_neg\": {\"label\": \"turn_-20\", \"turn\": -20.0, \"pitch\": 0.0, \"forward\": 0.0, \"tics\": 3, \"yaw0\": 340.0213623838549, \"yaw1\": 40.023193368693626, \"delta_yaw\": 60.001830984838705, \"displacement\": 0.0, \"forward_component\": 0.0, \"lateral_component\": 0.0, \"pose_changed\": true}, \"forward\": {\"label\": \"forward_+20\", \"turn\": 0.0, \"pitch\": 0.0, \"forward\": 20.0, \"tics\": 1, \"yaw0\": 40.023193368693626, \"yaw1\": 40.023193368693626, \"delta_yaw\": 0.0, \"displacement\": 5.898560018245934, \"forward_component\": 5.898559808293097, \"lateral_component\": -0.0015737975651006764, \"pose_changed\": true}, \"back\": {\"label\": \"forward_-20\", \"turn\": 0.0, \"pitch\": 0.0, \"forward\": -20.0, \"tics\": 3, \"yaw0\": 40.023193368693626, \"yaw1\": 40.023193368693626, \"delta_yaw\": 0.0, \"displacement\": 19.216846768929884, \"forward_component\": -19.216846245400966, \"lateral_component\": 0.004485660455703311, \"pose_changed\": true}, \"both\": {\"label\": \"turn+forward\", \"turn\": 20.0, \"pitch\": 0.0, \"forward\": 20.0, \"tics\": 1, \"yaw0\": 40.023193368693626, \"yaw1\": 20.02807617653815, \"delta_yaw\": -19.995117192155476, \"displacement\": 6.035819990886526, \"forward_component\": 5.670675286738712, \"lateral_component\": -2.0675020567719473, \"pose_changed\": true}, \"act\": {\"turn_deg_at_action1\": 15.001830974361383, \"forward_units_at_action1\": 18.288048165732683}, \"attack\": {\"button_available\": false, \"weapon\": 2.0, \"ammo\": 50.0, \"ammo_after\": [0.0, 0.0, 49.0, 0.0], \"note\": \"ATTACK 按钮可发送且弹药减少\", \"attack_button_enabled\": true, \"ammo_before\": [0.0, 0.0, 50.0, 0.0], \"ammo_decreased\": true}}",
+    "n": 7,
+    "tolerance": "位移>3 单位、|Δyaw|>1°",
+    "run_id": "20261206T224438",
+    "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T06_engine_actions.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T06_engine_info.json;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\figures\\T06_trajectories.png",
+    "reason": ""
+  },
+  {
+    "test_id": "T07",
+    "status": "PASS",
+    "expected": "A 方案在等量 L=R 时产生非零偏置、镜像不对称；B 方案零偏置、镜像对称、留出集饱和<20%；反例复现",
+    "observed": "{\"equal_activity\": {\"A\": 0.1769714189055691, \"B\": 0.0, \"C\": 0.0}, \"mirror\": {\"A\": {\"original\": 0.05784903599096003, \"mirrored\": 0.1756179064920902, \"symmetric\": false, \"sign_flips\": false}, \"B\": {\"original\": -0.11776887050113016, \"mirrored\": 0.11776887050113016, \"symmetric\": true, \"sign_flips\": true}, \"C\": {\"original\": -5.000000000000006e-06, \"mirrored\": 5.000000000000006e-06, \"symmetric\": true, \"sign_flips\": true}}, \"counterexample\": {\"sL\": 8e-05, \"sR\": 4e-05, \"rL\": 4e-05, \"rR\": 3.5e-05, \"raw_turn\": -5.000000000000006e-06, \"modeA_turn\": 0.3749999999999999, \"modeB_turn\": -0.06250000000000007, \"direction_inverted_in_A\": true}, \"sign_flips_A_vs_B\": 0, \"saturation\": {\"A\": 0.4375, \"B\": 0.3125, \"C\": 0.0}, \"heldout_saturation\": {\"A\": 0.0, \"B\": 0.0, \"C\": 0.0}, \"per_channel_ratio\": 1.3539428378111382}",
+    "n": 8,
+    "tolerance": "|bias|<=1e-12；饱和<20%",
+    "run_id": "20261206T224600",
+    "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T07_calibration.json;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T07_heldout.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\figures\\T07_scale_comparison.png",
+    "reason": "标尺算术正确；但全集饱和率 B=0.31，功能量程不足（L/R 同时饱和导致 turn 恒为 0）"
+  },
+  {
+    "test_id": "T08",
+    "status": "FAIL",
+    "expected": "左右各 30 相位：turn 方向正确率≥0.90；静止组无明显诱发转向",
+    "observed": "{\"accuracy_turn\": 0.38333333333333336, \"accuracy_raw\": 0.5, \"per_condition\": {\"left_v30\": {\"condition\": \"left_v30\", \"v_deg_per_s\": 30.0, \"v_deg_per_step\": 6.0, \"trials\": 30, \"base_turn\": 0.016837168484926224, \"stim_turn_mean\": 0.0, \"delta_turn_mean\": -0.016837168484926224, \"delta_turn_ci95\": 0.004744928550873872, \"raw_R_minus_L_mean\": 2.4399609173997305e-05, \"raw_R_minus_L_ci95\": 1.6389166531576957e-07, \"raw_left_mean\": 0.00012129110837122425, \"raw_right_mean\": 0.00014569070481229573, \"frac_saturated\": 0.0, \"stim_turn_std\": 0.0, \"correct_frac_turn\": 0.7666666666666667, \"correct_frac_raw\": 0.0}, \"right_v30\": {\"condition\": \"right_v30\", \"v_deg_per_s\": -30.0, \"v_deg_per_step\": -6.0, \"trials\": 30, \"base_turn\": 0.016837168484926224, \"stim_turn_mean\": 0.0, \"delta_turn_mean\": -0.016837168484926224, \"delta_turn_ci95\": 0.004744928550873872, \"raw_R_minus_L_mean\": 2.363091698498465e-05, \"raw_R_minus_L_ci95\": 1.8381285800529763e-07, \"raw_left_mean\": 0.00012162495841039345, \"raw_right_mean\": 0.0001452558790333569, \"frac_saturated\": 0.0, \"stim_turn_std\": 0.0, \"correct_frac_turn\": 0.0, \"correct_frac_raw\": 1.0}, \"left_v120\": {\"condition\": \"left_v120\", \"v_deg_per_s\": 120.0, \"v_deg_per_step\": 24.0, \"trials\": 30, \"base_turn\": 0.016837168484926224, \"stim_turn_mean\": 0.0, \"delta_turn_mean\": -0.016837168484926224, \"delta_turn_ci95\": 0.004744928550873872, \"raw_R_minus_L_mean\": 2.363091698498465e-05, \"raw_R_minus_L_ci95\": 1.8381426154507544e-07, \"raw_left_mean\": 0.00012162496568635106, \"raw_right_mean\": 0.00014525589358527213, \"frac_saturated\": 0.0, \"stim_turn_std\": 0.0, \"correct_frac_turn\": 0.7666666666666667, \"correct_frac_raw\": 0.0}, \"right_v120\": {\"condition\": \"right_v120\", \"v_deg_per_s\": -120.0, \"v_deg_per_step\": -24.0, \"trials\": 30, \"base_turn\": 0.016837168484926224, \"stim_turn_mean\": 0.0, \"delta_turn_mean\": -0.016837168484926224, \"delta_turn_ci95\": 0.004744928550873872, \"raw_R_minus_L_mean\": 2.439961099298671e-05, \"raw_R_minus_L_ci95\": 1.6389571320585346e-07, \"raw_left_mean\": 0.00012129110109526664, \"raw_right_mean\": 0.00014569070481229573, \"frac_saturated\": 0.0, \"stim_turn_std\": 0.0, \"correct_frac_turn\": 0.0, \"correct_frac_raw\": 1.0}, \"static\": {\"condition\": \"static\", \"v_deg_per_s\": 0.0, \"trials\": 30, \"delta_turn_mean\": 0.0, \"delta_turn_ci95\": 0.0, \"frac_saturated\": 0.0}}}",
+    "n": 120,
+    "tolerance": "方向正确率≥0.90",
+    "run_id": "20261206T230533",
+    "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T08_okr.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\figures\\T08_okr.png",
+    "reason": "turn 方向正确率 0.38（目标≥0.90）；raw DNa02 符号正确率 0.50；静止组 turn=0.000；饱和比例均值 0.00"
+  },
+  {
+    "test_id": "T09",
+    "status": "FAIL",
+    "expected": "单侧 DNa02 剂量单调同侧转向；MDN 钳制产生后退且引擎执行倒退；DNpe017 为 BCI 前进通道；MN9 为阈值化开火（非天然攻击）；真实位姿方向与命令一致",
+    "observed": "{\"checks\": {\"left_turns_left\": true, \"right_turns_right\": true, \"back_moves_back\": true, \"forward_moves_forward\": true, \"attack_zero_off\": true, \"attack_saturates_at_any_dose\": true}, \"engine_checks\": {\"left_dyaw_positive\": true, \"right_dyaw_negative\": true, \"forward_moves\": true, \"back_wired_in_act\": false, \"engine_supports_back\": true}, \"engine\": {\"left\": {\"dyaw\": 15.001831058180386, \"forward\": 10.226998160151224, \"requested_turn\": -1.0, \"requested_move\": 0.5834581292429564, \"channel\": \"left\"}, \"right\": {\"dyaw\": -14.996337894116607, \"forward\": 0.0, \"requested_turn\": 1.0, \"requested_move\": 0.0, \"channel\": \"right\"}, \"forward\": {\"dyaw\": 0.0, \"forward\": 18.289305295733964, \"requested_turn\": 0.0, \"requested_move\": 1.0, \"channel\": \"forward\"}, \"back\": {\"dyaw\": -14.996337810297518, \"forward\": 0.0, \"requested_turn\": 1.0, \"requested_move\": -1.0, \"channel\": \"back\"}, \"back_raw_button\": {\"forward\": -19.417680004877134}}, \"back_note\": \"arena.act 把 action[1] clip 到 [0,1]，后退无法通过生产接口执行\"}",
+    "n": 30,
+    "tolerance": "方向单调、|Δyaw|>1°、位移>3",
+    "run_id": "20261206T230817",
+    "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T09_interventions.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T09_summary.json;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\figures\\T09_dose.png",
+    "reason": "未通过: back_wired_in_act,attack_saturates_at_any_dose"
+  },
+  {
+    "test_id": "T10",
+    "status": "FAIL",
+    "expected": "至少一个非零具名输出经真实引擎执行，造成可测位姿与输入变化，并使后续神经状态与冻结输入组出现可测差异",
+    "observed": "{\"steps\": 20, \"forced_steps\": 10, \"command_stats\": {\"mean_abs_turn\": 0.05398181573183873, \"mean_abs_move\": 0.05642495013320307, \"nonzero_steps\": 20, \"max_abs\": 0.05959717023130577}, \"pose\": {\"move\": 0.0, \"dyaw\": 0.0}, \"frames\": {\"unique\": 1, \"changed\": false}, \"frozen_vs_normal_max_turn_diff\": 0.0, \"forced\": {\"total_move\": 108.71139825232396, \"total_dyaw\": -74.9761962227002}, \"noact_pose_drift\": 0.0, \"replay\": \"用记录的 20 步眼柱列向量离线重算，命令最大偏差 0.000e+00\", \"replay_max_diff\": 0.0, \"deadzone_probe\": [{\"mag\": 0.03, \"dyaw\": 0.0, \"dx\": 0.4169921875}, {\"mag\": 0.06, \"dyaw\": 0.0, \"dx\": 0.9821014404296875}, {\"mag\": 0.08, \"dyaw\": 0.0, \"dx\": 1.379180908203125}, {\"mag\": 0.1, \"dyaw\": -1.4996337055926006, \"dx\": 1.756922042797683}, {\"mag\": 0.2, \"dyaw\": -2.9992675788233214, \"dx\": 3.6366560062548934}, {\"mag\": 0.5, \"dyaw\": -7.498168947058275, \"dx\": 9.040048034188997}, {\"mag\": 1.0, \"dyaw\": -15.007324222244165, \"dx\": 18.109042650553732}], \"command_below_deadzone\": true, \"natural_loop\": false}",
+    "n": 20,
+    "tolerance": "|命令|>0.01 且位姿变化>0.5/1°",
+    "run_id": "20261206T231107",
+    "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T10_trace.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T10_summary.json;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\figures\\T10_closed_loop.png",
+    "reason": "真实命令非零步数 20/20，位姿位移 0.00、Δyaw 0.00；强制动作位移 108.71（接口通路正常）"
+  },
+  {
+    "test_id": "T11",
+    "status": "PASS",
+    "expected": "未训练果蝇无策略时：90 次 episode 平移≈0、无开火事件；朝向偏置若存在须可复现且与起始 yaw 无关",
+    "observed": "{\"fields\": {\"empty\": {\"n\": 30, \"path_sum\": 0.0, \"path_mean\": 0.0, \"net_mean\": 0.0, \"net_max\": 0.0, \"stall_episodes\": 30, \"mean_abs_turn\": 0.047701556414361974, \"max_abs_turn\": 0.04770155641436199, \"dyaw_mean\": 0.0, \"dyaw_std\": 0.0, \"attack_total\": 0, \"covered_mean\": 1762.0}, \"textured\": {\"n\": 30, \"path_sum\": 0.0, \"path_mean\": 0.0, \"net_mean\": 0.0, \"net_max\": 0.0, \"stall_episodes\": 30, \"mean_abs_turn\": 0.20882397121808802, \"max_abs_turn\": 0.23830992603511927, \"dyaw_mean\": 15.3435058322138, \"dyaw_std\": 1.3978581825778342, \"attack_total\": 0, \"covered_mean\": 1762.0}, \"obstacle\": {\"n\": 30, \"path_sum\": 1.5485108328007289, \"path_mean\": 0.051617027760024296, \"net_mean\": 0.051617027760024296, \"net_max\": 0.119140625, \"stall_episodes\": 30, \"mean_abs_turn\": 0.0, \"max_abs_turn\": 0.0, \"dyaw_mean\": 0.0, \"dyaw_std\": 0.0, \"attack_total\": 0, \"covered_mean\": 1762.0}}, \"tests\": {\"total_distance_lt_30\": true, \"per_episode_displacement_lt_1\": true, \"no_attack_events\": true, \"deterministic_replay\": null}, \"total_path\": 1.5485108328007289, \"note\": \"未训练基线：平移恒零（命令被 act 的 clip 与死区吞掉）；textured 场存在约 +15°/episode 的单向朝向偏置，方向一致、不随起始 yaw 改变，属于开环反射而非策略\"}",
+    "n": 90,
+    "tolerance": "总位移<30 单位、单次净位移<1、开火 0 次",
+    "run_id": "20261206T231836",
+    "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T11_baseline.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T11_summary.json;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\figures\\T11_baseline.png",
+    "reason": "总位移 1.55，最大单次净位移 0.12"
+  },
+  {
+    "test_id": "T12",
+    "status": "PASS",
+    "expected": "7 项注入错误全部被对应测试判定为 FAIL（退出码非 0）",
+    "observed": "{\"cases\": [{\"test\": \"t00_named_only.py\", \"corrupt\": \"trained\", \"description\": \"具名模式回退训练读出\", \"exit_code\": 1, \"reported_status\": null, \"detected\": true, \"reason\": \"poison-guard 拦截\"}, {\"test\": \"t01_identity.py\", \"corrupt\": \"index\", \"description\": \"互换两个具名细胞的 index\", \"exit_code\": 1, \"reported_status\": \"FAIL\", \"detected\": true, \"reason\": \"未通过项: all_id_match; 动作细胞数=10\"}, {\"test\": \"t02_matrix.py\", \"corrupt\": \"sign\", \"description\": \"翻转 0.1% 边的符号\", \"exit_code\": 1, \"reported_status\": \"FAIL\", \"detected\": true, \"reason\": \"缺边=0 多边=0 max_rel=1.959e-01 负对照检出=False\"}, {\"test\": \"t02_matrix.py\", \"corrupt\": \"transpose\", \"description\": \"W 转置（post/pre 颠倒）\", \"exit_code\": 1, \"reported_status\": \"FAIL\", \"detected\": true, \"reason\": \"缺边=5241418 多边=5241418 max_rel=2.000e+00 负对照检出=False\"}, {\"test\": \"t03_vision.py\", \"corrupt\": \"lr\", \"description\": \"左右眼列镜像\", \"exit_code\": 1, \"reported_status\": \"FAIL\", \"detected\": true, \"reason\": \"注入不一致或串线：max_inj_diff=3.53e+00 leak=3.53e+00\"}, {\"test\": \"t03_vision.py\", \"corrupt\": \"truncate\", \"description\": \"只保留前 10% 视野列\", \"exit_code\": 1, \"reported_status\": \"FAIL\", \"detected\": true, \"reason\": \"注入不一致或串线：max_inj_diff=3.53e+00 leak=2.72e-08\"}, {\"test\": \"t05_decoder.py\", \"corrupt\": \"action\", \"description\": \"解码时交换 L/R\", \"exit_code\": 1, \"reported_status\": \"FAIL\", \"detected\": true, \"reason\": \"9 条不符合\"}], \"blocked\": [{\"test\": \"t10_closedloop.py\", \"corrupt\": \"frozen_feedback\", \"description\": \"闭环反馈冻结（每步复用同一帧），本应使 natural_loop=False\", \"detected\": null, \"reason\": \"每轮需重启 Doom 约 6 分钟，未在本次自动执行；T10 已单独记录 frozen_input 组，可人工比对\"}], \"all_detected\": true, \"n\": 7, \"note\": \"每条注入错误都必须被对应测试判为 FAIL；否则验收器无效\"}",
+    "n": 7,
+    "tolerance": "100% 检出，无漏检",
+    "run_id": "20261206T232327",
+    "artifact_path": "D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T12_negative_controls.csv;D:\\doom\\code\\rounds\\2026-12-07-r16-validation\\out\\T12_summary.json",
+    "reason": "检出 7/7；1 项（frozen_feedback）标 BLOCKED"
+  }
+]

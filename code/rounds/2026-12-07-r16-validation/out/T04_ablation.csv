@@ -1,0 +1,4 @@
+﻿condition,dn_l2
+normal,0.14332062460445744
+ablate_all_DN_inputs,0.0
+random_ablate_same_nnz,0.09931405075394749

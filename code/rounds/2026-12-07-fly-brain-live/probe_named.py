@@ -50,8 +50,8 @@ def main(args):
             peak = {k: 0.0 for k in g}
             last = {}
             for t in range(args.steps):
-                rgb, _ = sweep(arena, net.directions)
-                state = brain.step(rgb, state, blank=scene.blank)
+                rgb, stats = sweep(arena, net.directions)
+                state = brain.step(rgb, state, blank=scene.blank,visible=stats['visible_mask'])
                 for k, idx in g.items():
                     v = float(np.mean(state[idx]))
                     peak[k] = max(peak[k], abs(v))
