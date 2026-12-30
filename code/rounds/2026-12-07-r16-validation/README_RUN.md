@@ -48,14 +48,14 @@ $py = "D:\fly\doomfly\.venv-neural\Scripts\python.exe"
 | `tests/` | T00–T12 全部测试代码 |
 | `out/` | 每项原始数据 + `summary.csv/json` |
 | `out_t12/` | 验收器负对照的隔离结果（7 项注入） |
-| `figures/` | 本轮实测图；`figures/r15_original/` 为**历史结果**（R15，非本轮） |
+| `figures/` | 本轮实测图；`../2026-12-07-fly-brain-live/` 为**历史结果**（R15，非本轮） |
 | `figures/R16_实测_T10_闭环_named-only.gif` | 本轮实测动图，含 run_id/模式/条件 |
 | `logs/` | 每次运行日志 |
 | `REPORT.md` | 验收报告 |
 | `learning_gate.json` | 进入学习阶段的判定 |
 
 ## 6. 关于“历史结果 vs 本轮实测”
-- `figures/r15_original/R15_七场景.gif` 等是 **R15 历史结果**，仅作基线参考，不作为
+- `../2026-12-07-fly-brain-live/fly_brain_scenes.gif` 等是 **R15 历史结果**，仅作基线参考，不作为
   R16 任何 PASS/FAIL 的依据。
 - 本轮唯一新 GIF 是 `figures/R16_实测_T10_闭环_named-only.gif`，标题内嵌
   `run_id / 模式(named-only) / 条件(closed-loop) / step / 真实动作`，随图动画显示位姿。

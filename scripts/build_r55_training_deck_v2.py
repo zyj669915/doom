@@ -4,9 +4,60 @@ from pptx import Presentation
 from pptx.util import Inches, Pt
 from pptx.dml.color import RGBColor
 
-ROOT=Path('D:/doom')
+ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'docs/R55-training-plan-v2.pptx'
 ASSET=ROOT/'runs/r55-presentation-assets'
+
+def prepare_media():
+    clip = ASSET / 'R34-existing-demo-silent.mp4'
+    poster = ASSET / 'R34-poster.png'
+    if clip.is_file() and poster.is_file():
+        return
+    source = ROOT / 'runs/r34-final/R34-live.mp4'
+    if not source.is_file():
+        raise FileNotFoundError(f'需要历史 R34 视频或已生成的素材目录 {ASSET}')
+    import cv2
+    ASSET.mkdir(parents=True, exist_ok=True)
+    cap = cv2.VideoCapture(str(source))
+    try:
+        fps = cap.get(cv2.CAP_PROP_FPS)
+        if not cap.isOpened() or fps <= 0:
+            raise OSError(source)
+        cap.set(cv2.CAP_PROP_POS_MSEC, 18000)
+        ok, frame = cap.read()
+        if not ok:
+            raise OSError('无法读取 R34 视频第 18 秒')
+        h, w = frame.shape[:2]
+        scale = min(1, 1280 / w)
+        size = tuple(int(v * scale) // 2 * 2 for v in (w, h))
+        if not clip.exists():
+            temp = clip.with_suffix('.partial.mp4')
+            writer = cv2.VideoWriter(str(temp), cv2.VideoWriter_fourcc(*'mp4v'), fps, size)
+            try:
+                if not writer.isOpened():
+                    raise OSError(temp)
+                for i in range(int(fps * 22)):
+                    if i:
+                        ok, frame = cap.read()
+                        if not ok:
+                            raise OSError('R34 视频长度不足 40 秒')
+                    writer.write(cv2.resize(frame, size))
+            finally:
+                writer.release()
+            temp.rename(clip)
+    finally:
+        cap.release()
+    if not poster.exists():
+        cap = cv2.VideoCapture(str(clip))
+        try:
+            ok, frame = cap.read()
+            if not ok or not cv2.imwrite(str(poster), frame):
+                raise OSError(poster)
+        finally:
+            cap.release()
+
+prepare_media()
+
 prs=Presentation();prs.slide_width=Inches(13.333);prs.slide_height=Inches(7.5)
 BG='101923';PANEL='192735';TEXT='F2F6F9';MUTED='B4C3D0';ACCENT='65DBBC'
 def text(s,x,y,w,h,value,size=18,color=TEXT,bold=False):
